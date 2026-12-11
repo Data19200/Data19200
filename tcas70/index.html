@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ขั้นตอนสมัคร TCAS70</title>
-<meta name="claude:search" content="อินโฟกราฟิกขั้นตอนการสมัครเข้ามหาวิทยาลัยระบบ TCAS70 ปีการศึกษา 2570 ครบทุกรอบ ตั้งแต่ลงทะเบียน myTCAS สอบ TGAT/TPAT และ A-Level ไปจนถึงรอบ Portfolio, Quota, Admission และ Direct Admission พร้อมไทม์ไลน์รายเดือน แผนผังการยืนยันสิทธิ์และสละสิทธิ์ และเช็กลิสต์เอกสาร ลักษณะเป็นโปสเตอร์ไทม์ไลน์สีสด">
+<meta name="claude:search" content="อินโฟกราฟิกขั้นตอนการสมัครเข้ามหาวิทยาลัยระบบ TCAS70 ปีการศึกษา 2570 ครบทุกรอบ ตั้งแต่ลงทะเบียน myTCAS สอบ TGAT/TPAT และ A-Level ไปจนถึงรอบ Portfolio, Quota, Admission และ Direct Admission พร้อมไทม์ไลน์รายเดือน แผนผังการยืนยันสิทธิ์และสละสิทธิ์ และเช็กลิสต์เอกสาร ลักษณะเป็นโปสเตอร์ไทม์ไลน์สีสดที่เต็มหน้าจอบนคอมพิวเตอร์ พร้อมปุ่มเต็มจอ">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@500;700;800&family=IBM+Plex+Sans+Thai:wght@400;600&display=swap" rel="stylesheet">
@@ -24,6 +24,8 @@ p{margin:.4em 0}
 a{color:inherit}
 .band{padding-block:clamp(32px,4.5vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .in{max-width:1240px;margin:0 auto}
+@media(min-width:900px){.in{max-width:1800px}.months,.row{grid-template-columns:300px 1fr}.hero{min-height:100vh;display:flex;align-items:center}.hero .in{width:100%}.row,.track{min-height:clamp(50px,6.2vh,72px);height:auto}.track{align-self:stretch}.bar{top:calc(50% - 11px)}.dot{top:calc(50% - 10px)}}
+.fs{float:right;min-height:44px;padding:0 18px;border:2px solid #fff;border-radius:99px;background:transparent;color:#fff;font:600 15px Prompt,sans-serif;cursor:pointer}.fs:hover{background:#fff2}.fs:focus-visible{outline:3px solid var(--y);outline-offset:2px}.fs[hidden]{display:none}
 .lead{font-size:18px;max-width:62ch;color:var(--mute)}
 /* hero */
 .hero{background:var(--hero);color:#fff}
@@ -101,6 +103,7 @@ footer a{color:#fff}
 
 <header class="band hero">
 <div class="in">
+<button class="fs" id="fs" type="button" hidden>เต็มจอ</button>
 <span class="tag">Dek70 · ปีการศึกษา 2570</span>
 <h1>เส้นทาง TCAS70 ครบทุกขั้น ตั้งแต่ลงทะเบียนจนได้ที่เรียน</h1>
 <p class="lead">มี 4 รอบรับสมัคร และ 3 ชุดข้อสอบกลาง ในแต่ละรอบยืนยันสิทธิ์ได้เพียงที่เดียว ถ้ายืนยันแล้วจะไปสมัครรอบถัดไปไม่ได้ จนกว่าจะสละสิทธิ์ในวันที่ระบบกำหนด</p>
@@ -277,6 +280,10 @@ const rows=[
  {n:'รอบ 4 Direct',t:'29 พ.ค.–15 มิ.ย.',c:'#19c2c2',b:[[D(2027,5,29),D(2027,6,15),1]]}
 ];
 const now=new Date(),np=pct(now);
+const fb=document.getElementById('fs');
+if(document.fullscreenEnabled){fb.hidden=false;
+fb.addEventListener('click',()=>{(document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()).catch(()=>{fb.hidden=true})});
+document.addEventListener('fullscreenchange',()=>{fb.textContent=document.fullscreenElement?'ออกจากเต็มจอ':'เต็มจอ'})}
 document.getElementById('rows').innerHTML=rows.map((r,ri)=>{
  const bars=(r.b||[]).map(([a,z,f])=>{const L=pct(a);return `<div class="bar${f?' soft':''}" style="left:${L}%;width:${pct(z)-L}%;background-color:${r.c}"></div>`}).join('');
  const dots=(r.p||[]).map(d=>`<div class="dot" style="left:${pct(d)}%;background:${r.c}"></div>`).join('');
