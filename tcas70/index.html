@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ขั้นตอนสมัคร TCAS70</title>
+<meta name="claude:search" content="อินโฟกราฟิกขั้นตอนการสมัครเข้ามหาวิทยาลัยระบบ TCAS70 ปีการศึกษา 2570 ครบทุกรอบ ตั้งแต่ลงทะเบียน myTCAS สอบ TGAT/TPAT และ A-Level ไปจนถึงรอบ Portfolio, Quota, Admission และ Direct Admission พร้อมไทม์ไลน์รายเดือน แผนผังการยืนยันสิทธิ์และสละสิทธิ์ และเช็กลิสต์เอกสาร ลักษณะเป็นโปสเตอร์ไทม์ไลน์สีสด">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@500;700;800&family=IBM+Plex+Sans+Thai:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0e1020);--ink:light-dark(#14162b,#eef0ff);--mute:light-dark(#4a4e6a,#b4b8d6);
+--blue:#2340d8;--hero:light-dark(#2340d8,#16216e);--line:light-dark(#e3e6f3,#262a48);--card:light-dark(#f4f6ff,#171a33);
+--r1:#ff5a5f;--r2:#ff9f1c;--r3:#3d6bff;--r4:#0fa3a3;--ex:#8a5cf6;--y:#ffd23f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 "IBM Plex Sans Thai",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Prompt,"IBM Plex Sans Thai",sans-serif;line-height:1.15;margin:0}
+h1{font-size:clamp(34px,5.4vw,56px);font-weight:800}
+h2{font-size:clamp(26px,3.4vw,38px);font-weight:700;margin-bottom:8px}
+h3{font-size:21px;font-weight:700}
+p{margin:.4em 0}
+a{color:inherit}
+.band{padding-block:clamp(32px,4.5vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.lead{font-size:18px;max-width:62ch;color:var(--mute)}
+/* hero */
+.hero{background:var(--hero);color:#fff}
+.hero .lead{color:#dfe5ff}
+.tag{display:inline-block;background:var(--y);color:#14162b;font:700 15px Prompt,sans-serif;padding:4px 14px;border-radius:99px;margin-bottom:14px}
+.road{margin-top:28px;background:#fff1;border-radius:18px;padding:18px clamp(12px,2vw,24px) 20px}
+.months{display:grid;grid-template-columns:190px 1fr;font-size:13.5px;color:#cfd6ff}
+.mgrid{position:relative;height:22px}
+.mgrid span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.row{display:grid;grid-template-columns:190px 1fr;align-items:center;min-height:50px;border-top:1px solid #ffffff1f}
+.row b{font:600 14.5px Prompt,sans-serif;padding:6px 8px 6px 0;line-height:1.25}.row small{display:block;font:400 13px 'IBM Plex Sans Thai',sans-serif;color:#dfe5ff}
+.track{position:relative;height:50px}
+.bar{position:absolute;top:14px;height:22px;border-radius:6px;min-width:8px}
+.bar.soft{opacity:.7;background-image:repeating-linear-gradient(45deg,#fff3 0 6px,transparent 6px 12px)}
+.dot{position:absolute;top:15px;width:20px;height:20px;border-radius:50%;transform:translateX(-50%);border:3px solid #fff}
+.now{position:absolute;top:0;bottom:0;width:2px;background:var(--y)}
+.nowtag{position:absolute;top:-2px;transform:translateX(-50%);background:var(--y);color:#14162b;font:700 13px Prompt,sans-serif;padding:0 8px;border-radius:6px;white-space:nowrap}
+.legend-note{font-size:13.5px;color:#cfd6ff;margin-top:10px}
+@media(max-width:620px){.months,.row{grid-template-columns:112px 1fr}.row b{font-size:13px}}
+/* nav */
+.nav{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg)}
+.nav a{flex:none;text-decoration:none;padding:9px 14px;border-radius:99px;background:var(--card);font:600 15px Prompt,sans-serif;min-height:44px;display:flex;align-items:center}
+.nav a:focus-visible{outline:3px solid var(--blue)}
+@media(min-width:900px){.nav{position:sticky;top:0;z-index:5}}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;margin-top:22px;counter-reset:s}
+.step{background:var(--card);border-radius:16px;padding:18px 18px 16px;position:relative}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--c,var(--blue));color:#fff;font:800 18px Prompt,sans-serif;margin-bottom:10px}
+.step h3{font-size:18px;margin-bottom:4px}
+.step p{font-size:15.5px;color:var(--mute);margin:0}
+.date{display:inline-block;font:700 15px Prompt,sans-serif;color:var(--c,var(--blue));margin-top:8px}
+/* exams */
+.exams{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:22px}
+.ex{border-radius:18px;padding:22px;color:#fff;background:var(--ex)}
+.ex:nth-child(2){background:#c2338a}.ex:nth-child(3){background:#5b3fd1}
+.ex h3{font-size:24px}
+.ex dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:14px 0 0;font-size:15.5px}
+.ex dt{opacity:.85}.ex dd{margin:0;font-weight:600}
+.ex p{font-size:15px;opacity:.92;margin-top:12px}
+/* rounds */
+.round{border-top:8px solid var(--c)}
+.rhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px}
+.big{font:800 clamp(52px,8vw,92px)/1 Prompt,sans-serif;color:var(--c)}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.facts span{background:var(--card);border-radius:10px;padding:6px 12px;font-size:15px}
+.facts b{color:var(--c)}
+.round .step::before{background:var(--c)}
+.round .date{color:var(--c)}
+.tip{margin-top:18px;border-left:5px solid var(--c);padding:10px 16px;background:var(--card);border-radius:0 12px 12px 0;font-size:15.5px}
+/* rules flow */
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:22px}
+.box{border-radius:16px;padding:18px;background:var(--card)}
+.box h3{font-size:18px;margin-bottom:6px}
+.box ul{margin:6px 0 0;padding-left:20px;font-size:15.5px}
+.yes{border:3px solid var(--r4)}.no{border:3px solid var(--r1)}
+.path{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:16px;font:600 15px Prompt,sans-serif}
+.path span{padding:8px 14px;border-radius:10px;background:var(--card)}
+.path i{font-style:normal;color:var(--mute)}
+/* checklist + fees */
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px}
+.check{list-style:none;padding:0;margin:14px 0 0}
+.check li{padding:9px 0 9px 34px;border-bottom:1px solid var(--line);position:relative}
+.check li::before{content:"";position:absolute;left:4px;top:13px;width:18px;height:18px;border-radius:5px;border:2.5px solid var(--blue)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;margin-top:14px;font-size:15.5px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{font-family:Prompt,sans-serif;font-weight:600}
+.small{font-size:14px;color:var(--mute)}
+footer{background:var(--hero);color:#dfe5ff;font-size:14.5px}
+footer a{color:#fff}
+@media(prefers-reduced-motion:no-preference){.bar,.dot{transition:filter .2s}.bar:hover,.dot:hover{filter:brightness(1.15)}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+<div class="in">
+<span class="tag">Dek70 · ปีการศึกษา 2570</span>
+<h1>เส้นทาง TCAS70 ครบทุกขั้น ตั้งแต่ลงทะเบียนจนได้ที่เรียน</h1>
+<p class="lead">มี 4 รอบรับสมัคร และ 3 ชุดข้อสอบกลาง ในแต่ละรอบยืนยันสิทธิ์ได้เพียงที่เดียว ถ้ายืนยันแล้วจะไปสมัครรอบถัดไปไม่ได้ จนกว่าจะสละสิทธิ์ในวันที่ระบบกำหนด</p>
+<div class="road" aria-label="ไทม์ไลน์ TCAS70 ก.ค. 2569 ถึง มิ.ย. 2570">
+<div class="months"><span></span><div class="mgrid" id="mg"></div></div>
+<div id="rows"></div>
+<p class="legend-note">แถบลายทาง = ช่วงที่แต่ละมหาวิทยาลัยกำหนดเอง · จุด = วันประกาศผลในระบบกลาง · เส้นเหลือง = วันนี้</p>
+</div>
+</div>
+</header>
+
+<nav class="nav" aria-label="ไปยังหัวข้อ">
+<a href="#prep">เตรียมตัว</a><a href="#exams">สนามสอบ</a><a href="#r1">รอบ 1</a><a href="#r2">รอบ 2</a><a href="#r3">รอบ 3</a><a href="#r4">รอบ 4</a><a href="#rules">ยืนยัน/สละสิทธิ์</a><a href="#docs">เอกสารและค่าใช้จ่าย</a>
+</nav>
+
+<section class="band" id="prep">
+<div class="in">
+<h2>เริ่มที่บัญชี myTCAS และการวางแผนคณะ</h2>
+<p class="lead">ทุกอย่างผูกกับบัญชีเดียวที่ student.mytcas.com ใช้ทั้งสมัครสอบ ดูคะแนน ยืนยันสิทธิ์ และสมัครรอบ 3</p>
+<div class="steps">
+<div class="step"><h3>สร้างบัญชี myTCAS</h3><p>ใช้เลขบัตรประชาชน (หรือ G-Code / Passport) ตั้งรหัสผ่าน ยืนยันอีเมลและเบอร์โทร</p><span class="date">เปิดตั้งแต่ 15 ก.ค. 69</span></div>
+<div class="step"><h3>กรอกข้อมูลการศึกษา</h3><p>โรงเรียน แผนการเรียน GPAX 5 ภาคเรียน (ม.6 ใช้ 6 ภาคเมื่อจบ) อัปโหลดรูปถ่ายหน้าตรง</p><span class="date">ทำให้เสร็จก่อนสมัครสอบ</span></div>
+<div class="step"><h3>ค้นหาคณะและเกณฑ์</h3><p>ดูที่ course.mytcas.com ว่าคณะที่อยากเข้าเปิดรอบไหน ใช้คะแนนวิชาอะไร สัดส่วนเท่าไร</p><span class="date">ก.ค.–ต.ค. 69</span></div>
+<div class="step"><h3>เลือกวิชาสอบให้ตรงเกณฑ์</h3><p>จดรายวิชา TGAT/TPAT และ A-Level ที่ทุกคณะเป้าหมายต้องใช้ แล้วสมัครครั้งเดียวให้ครบ</p><span class="date">ก่อน 4 พ.ย. 69</span></div>
+<div class="step"><h3>ทำพอร์ตโฟลิโอ</h3><p>ถ้าจะยื่นรอบ 1 เตรียมแฟ้มผลงานตามรูปแบบที่คณะกำหนด ส่วนใหญ่ไม่เกิน 10 หน้า</p><span class="date">ส.ค. 69 เป็นต้นไป</span></div>
+</div>
+</div>
+</section>
+
+<section class="band" id="exams" style="background:var(--card)">
+<div class="in">
+<h2>สนามสอบกลาง 3 ชุด สมัครผ่าน myTCAS</h2>
+<p class="lead">คะแนนใช้ได้ในรอบ 2 รอบ 3 และบางโครงการรอบ 1 และ 4 สอบได้ครั้งเดียวต่อปี จึงต้องสมัครให้ครบตั้งแต่แรก</p>
+<div class="exams">
+<div class="ex"><h3>TGAT / TPAT2–5</h3>
+<dl><dt>สมัคร</dt><dd>4–10 พ.ย. 69</dd><dt>สมัครล่าช้า</dt><dd>11–12 พ.ย. 69</dd><dt>วันสอบ</dt><dd>30 ม.ค.–1 ก.พ. 70</dd></dl>
+<p>TGAT ความถนัดทั่วไป (อังกฤษ เหตุผล สมรรถนะการทำงาน) · TPAT2 ศิลปกรรม · TPAT3 วิทย์-วิศวะ · TPAT4 สถาปัตย์ · TPAT5 ครุ</p></div>
+<div class="ex"><h3>TPAT1 (กสพท)</h3>
+<dl><dt>สมัคร</dt><dd>ผ่านระบบ กสพท ตามประกาศ</dd><dt>วันสอบ</dt><dd>13 ก.พ. 70</dd></dl>
+<p>เฉพาะผู้จะเข้าแพทย์ ทันตะ เภสัช และสัตวแพทย์ในกลุ่ม กสพท ต้องสอบ A-Level วิชาที่ กสพท กำหนดด้วย</p></div>
+<div class="ex"><h3>A-Level</h3>
+<dl><dt>สมัคร</dt><dd>14–20 ม.ค. 70</dd><dt>สมัครล่าช้า</dt><dd>21–22 ม.ค. 70</dd><dt>วันสอบ</dt><dd>13–15 มี.ค. 70</dd></dl>
+<p>คณิต 1–2 · ฟิสิกส์ เคมี ชีวะ · วิทย์ประยุกต์ · ไทย สังคม · อังกฤษ · ภาษาต่างประเทศอื่น</p></div>
+</div>
+<div class="steps" style="margin-top:26px">
+<div class="step"><h3>เลือกวิชาและสนามสอบ</h3><p>เลือกวิชา จังหวัดและศูนย์สอบในบัญชี myTCAS</p></div>
+<div class="step"><h3>ชำระเงิน</h3><p>ผ่าน QR / Mobile Banking / เคาน์เตอร์ ภายในเวลาที่ระบบแจ้ง มิฉะนั้นถือว่าไม่ได้สมัคร</p></div>
+<div class="step"><h3>พิมพ์บัตรเข้าห้องสอบ</h3><p>ตรวจห้องสอบ ที่นั่ง และวันเวลาก่อนสอบประมาณ 1–2 สัปดาห์</p></div>
+<div class="step"><h3>สอบและดูคะแนน</h3><p>นำบัตรประชาชนและบัตรเข้าห้องสอบไปด้วย ดูคะแนนในบัญชีตามวันประกาศของ ทปอ.</p></div>
+</div>
+</div>
+</section>
+
+<section class="band round" id="r1" style="--c:var(--r1)">
+<div class="in">
+<div class="rhead"><span class="big">1</span><div><h2>Portfolio: ยื่นแฟ้มผลงาน</h2><p class="lead" style="margin:0">เหมาะกับคนมีผลงาน รางวัล กิจกรรม หรือความสามารถเฉพาะทาง ส่วนใหญ่ไม่ใช้คะแนนสอบกลาง</p></div></div>
+<div class="facts"><span>สมัคร <b>ตั้งแต่ 15 ส.ค. 69</b> ตามที่แต่ละมหาวิทยาลัยเปิด</span><span>ประกาศผลในระบบ <b>10 มี.ค. 70</b></span><span>ยืนยันสิทธิ์ <b>10–11 มี.ค. 70</b></span><span>สละสิทธิ์ครั้งที่ 1 <b>12 มี.ค. 70</b></span></div>
+<div class="steps">
+<div class="step"><h3>สมัครที่เว็บมหาวิทยาลัย</h3><p>ไม่ได้สมัครใน myTCAS เลือกโครงการ กรอกข้อมูล อัปโหลดพอร์ตและเอกสาร ชำระค่าสมัคร</p><span class="date">ส.ค. 69 – ก.พ. 70</span></div>
+<div class="step"><h3>สัมภาษณ์ / ทดสอบ</h3><p>ผ่านคัดเลือกเบื้องต้นแล้ว เข้าสัมภาษณ์หรือสอบปฏิบัติตามที่คณะนัด</p><span class="date">ตามประกาศคณะ</span></div>
+<div class="step"><h3>มหาวิทยาลัยส่งรายชื่อเข้าระบบกลาง</h3><p>รายชื่อผู้ผ่านทุกที่จะปรากฏพร้อมกันในบัญชี myTCAS</p><span class="date">10 มี.ค. 70</span></div>
+<div class="step"><h3>ยืนยันสิทธิ์ 1 ที่ หรือไม่ใช้สิทธิ์</h3><p>ผ่านหลายที่ เลือกได้ที่เดียว ถ้ากด "ไม่ใช้สิทธิ์" ทุกที่ ไปสมัครรอบ 2 ได้ตามปกติ</p><span class="date">10–11 มี.ค. 70</span></div>
+<div class="step"><h3>เปลี่ยนใจ? สละสิทธิ์</h3><p>ยืนยันแล้วอยากไปรอบต่อไป กดสละสิทธิ์ได้วันเดียว พลาดวันนี้จะสมัครรอบ 2–3 ไม่ได้</p><span class="date">12 มี.ค. 70</span></div>
+</div>
+<p class="tip">บางมหาวิทยาลัยเปิดรอบ 1 เป็นหลายกลุ่ม เช่น มหิดลรอบ 1/1 ส.ค.–ก.ย. 69 และ 1/2 ธ.ค. 69–ม.ค. 70 ให้ดูวันของคณะเป้าหมายที่ course.mytcas.com</p>
+</div>
+</section>
+
+<section class="band round" id="r2" style="--c:var(--r2);background:var(--card)">
+<div class="in">
+<div class="rhead"><span class="big">2</span><div><h2>Quota: โควตาพื้นที่และโครงการพิเศษ</h2><p class="lead" style="margin:0">สำหรับนักเรียนในภูมิภาค โรงเรียนเครือข่าย หรือโครงการเฉพาะ ใช้คะแนน TGAT/TPAT และ A-Level เป็นหลัก</p></div></div>
+<div class="facts"><span>สมัคร <b>ตั้งแต่ 13 มี.ค. 70</b> ที่เว็บมหาวิทยาลัย</span><span>ประกาศผลในระบบ <b>3 พ.ค. 70</b></span><span>ยืนยัน และสละสิทธิ์ครั้งที่ 2 <b>ต้น พ.ค. 70 ตามประกาศ ทปอ.</b></span></div>
+<div class="steps">
+<div class="step"><h3>ตรวจคุณสมบัติโควตา</h3><p>เช่น ต้องเรียน ม.4–6 ในจังหวัดที่กำหนด หรือ GPAX ขั้นต่ำ</p><span class="date">ก่อน มี.ค. 70</span></div>
+<div class="step"><h3>สมัครที่เว็บมหาวิทยาลัย</h3><p>ระบบดึงคะแนนจากส่วนกลาง บางที่ให้แนบเอกสารหรือพอร์ตเพิ่ม</p><span class="date">13 มี.ค. – เม.ย. 70</span></div>
+<div class="step"><h3>สัมภาษณ์ (ถ้ามี)</h3><p>ตามที่คณะนัดหมาย</p><span class="date">เม.ย. 70</span></div>
+<div class="step"><h3>ประกาศผลในระบบกลาง</h3><p>ดูผลทุกที่ในบัญชี myTCAS</p><span class="date">3 พ.ค. 70</span></div>
+<div class="step"><h3>ยืนยัน / ไม่ใช้สิทธิ์ / สละสิทธิ์</h3><p>กติกาเดียวกับรอบ 1 ยืนยันแล้วถ้าจะไปรอบ 3 ต้องสละสิทธิ์ในวันที่กำหนด</p><span class="date">ต้น พ.ค. 70</span></div>
+</div>
+<p class="tip">ตัวอย่างวันสมัครรอบ 2: จุฬาฯ 13–16 มี.ค. 70 · มจธ. 15 มี.ค.–1 เม.ย. 70 · มหิดล 22 มี.ค.–8 เม.ย. 70</p>
+</div>
+</section>
+
+<section class="band round" id="r3" style="--c:var(--r3)">
+<div class="in">
+<div class="rhead"><span class="big">3</span><div><h2>Admission: สมัครพร้อมกันทั้งประเทศ</h2><p class="lead" style="margin:0">รอบเดียวที่สมัครใน myTCAS โดยตรง เลือกได้สูงสุด 10 อันดับ เรียงตามที่อยากเข้ามากที่สุด</p></div></div>
+<div class="facts"><span>สมัคร <b>7–11 พ.ค. 70</b></span><span>สมัคร/แก้อันดับเพิ่มเติม <b>12–13 พ.ค. 70</b></span><span>ประกาศผลครั้งที่ 1 <b>22 พ.ค. 70</b></span><span>ประกาศผลครั้งที่ 2 <b>27 พ.ค. 70</b></span></div>
+<div class="steps">
+<div class="step"><h3>คำนวณคะแนนและเลือกอันดับ</h3><p>เทียบคะแนนกับเกณฑ์และคะแนนต่ำสุดปีก่อน ใส่อันดับที่อยากได้ที่สุดไว้บนสุด</p><span class="date">ก่อน 7 พ.ค. 70</span></div>
+<div class="step"><h3>สมัครและชำระเงิน</h3><p>ค่าสมัครคิดตามจำนวนอันดับที่เลือก จ่ายแล้วระบบล็อกลำดับไว้</p><span class="date">7–11 พ.ค. 70</span></div>
+<div class="step"><h3>เพิ่มหรือปรับอันดับ</h3><p>ช่วงสมัครเพิ่มเติม ปรับลำดับหรือเพิ่มอันดับได้ (มีค่าใช้จ่ายส่วนต่าง)</p><span class="date">12–13 พ.ค. 70</span></div>
+<div class="step"><h3>ประกาศผลครั้งที่ 1</h3><p>ระบบจัดให้ติดอันดับสูงสุดที่คะแนนถึง ยืนยันสิทธิ์หรือไม่ใช้สิทธิ์ตามกำหนด</p><span class="date">22 พ.ค. 70</span></div>
+<div class="step"><h3>ประกาศผลครั้งที่ 2</h3><p>ที่นั่งที่ว่างจากครั้งแรกถูกจัดใหม่ อาจเลื่อนขึ้นไปอันดับที่ดีกว่า ยืนยันอีกครั้งตามกำหนด</p><span class="date">27 พ.ค. 70</span></div>
+</div>
+<p class="tip">เรียงอันดับตามใจจริง ไม่ต้องเรียงตามโอกาส ระบบจะให้ที่สูงสุดที่คะแนนถึงเสมอ แต่ติดแล้วจะไม่ได้อันดับที่ต่ำกว่า</p>
+</div>
+</section>
+
+<section class="band round" id="r4" style="--c:var(--r4);background:var(--card)">
+<div class="in">
+<div class="rhead"><span class="big">4</span><div><h2>Direct Admission: ที่นั่งที่ยังว่าง</h2><p class="lead" style="margin:0">โอกาสสุดท้ายสำหรับคนที่ยังไม่มีที่เรียน มหาวิทยาลัยรับสมัครเอง เกณฑ์ต่างกันตามคณะ</p></div></div>
+<div class="facts"><span>รับสมัคร <b>29 พ.ค.–15 มิ.ย. 70</b> ที่เว็บมหาวิทยาลัย</span><span>ประกาศผลและยืนยันสิทธิ์ <b>ตามแต่ละมหาวิทยาลัย</b></span></div>
+<div class="steps">
+<div class="step"><h3>ตามดูคณะที่เปิด</h3><p>ไม่ใช่ทุกคณะเปิดรอบนี้ ดูประกาศที่ course.mytcas.com และเว็บมหาวิทยาลัย</p><span class="date">ปลาย พ.ค. 70</span></div>
+<div class="step"><h3>สมัครตรงกับมหาวิทยาลัย</h3><p>ยื่นคะแนนหรือเอกสาร บางแห่งสอบหรือสัมภาษณ์เพิ่ม</p><span class="date">29 พ.ค.–15 มิ.ย. 70</span></div>
+<div class="step"><h3>ประกาศผล ยืนยัน และรายงานตัว</h3><p>ทำตามขั้นตอนของมหาวิทยาลัยนั้นให้ครบ</p><span class="date">มิ.ย. 70</span></div>
+</div>
+</div>
+</section>
+
+<section class="band" id="rules">
+<div class="in">
+<h2>กติกายืนยันสิทธิ์และสละสิทธิ์ที่ต้องจำ</h2>
+<p class="lead">ระบบกลางกันที่นั่งให้ทุกคนได้ที่เดียว การกดผิดวันมีผลกับรอบถัดไปทันที</p>
+<div class="flow">
+<div class="box yes"><h3>กด "ยืนยันสิทธิ์"</h3><ul><li>ได้ที่เรียนที่เดียวในรอบนั้น</li><li>สมัครรอบถัดไปในระบบกลางไม่ได้</li><li>อยากไปต่อ ต้องสละสิทธิ์ในวันที่กำหนดเท่านั้น</li></ul></div>
+<div class="box no"><h3>กด "ไม่ใช้สิทธิ์" ทุกที่</h3><ul><li>ไม่ได้ที่เรียนจากรอบนั้น</li><li>สมัครรอบถัดไปได้ตามปกติ</li><li>ไม่เข้ามาทำอะไรเลย ถือว่าไม่ใช้สิทธิ์</li></ul></div>
+<div class="box"><h3>"สละสิทธิ์"</h3><ul><li>มีหลังรอบ 1 (12 มี.ค. 70) และหลังรอบ 2</li><li>ใช้ได้เพียง 1 ครั้งตลอดระบบ</li><li>หลังสละแล้วยืนยันในรอบต่อไป จะสละอีกไม่ได้</li></ul></div>
+</div>
+<div class="path" aria-label="ตัวอย่างเส้นทาง"><span style="background:var(--r1);color:#fff">ติดรอบ 1</span><i>→ ยืนยัน →</i><span>อยากลองรอบ 3</span><i>→ สละสิทธิ์ 12 มี.ค. →</i><span style="background:var(--r3);color:#fff">สมัครรอบ 3 ได้</span></div>
+<p class="small" style="margin-top:12px">รอบ 3 ยืนยันแล้วถือว่าจบในระบบกลาง รอบ 4 สำหรับผู้ที่ยังไม่มีที่เรียน</p>
+</div>
+</section>
+
+<section class="band" id="docs" style="background:var(--card)">
+<div class="in two">
+<div>
+<h2>เอกสารที่ควรเตรียมไว้</h2>
+<ul class="check">
+<li>บัตรประชาชน (หรือ G-Code / Passport)</li>
+<li>รูปถ่ายหน้าตรงไฟล์ดิจิทัลตามขนาดที่ระบบกำหนด</li>
+<li>ใบ ปพ.1 แสดงผลการเรียน 5 หรือ 6 ภาคเรียน</li>
+<li>พอร์ตโฟลิโอไฟล์ PDF ตามรูปแบบคณะ (รอบ 1)</li>
+<li>เกียรติบัตร รางวัล ผลสอบภาษา เช่น IELTS, TOEFL, CU-TEP</li>
+<li>ใบรับรองแพทย์ หรือเอกสารเฉพาะโครงการ (ถ้าคณะขอ)</li>
+<li>บัตรเข้าห้องสอบที่พิมพ์จาก myTCAS</li>
+</ul>
+</div>
+<div>
+<h2>ค่าใช้จ่ายโดยประมาณ</h2>
+<div class="scroll"><table>
+<thead><tr><th>รายการ</th><th>อัตรา (ประมาณ)</th></tr></thead>
+<tbody>
+<tr><td>สมัครสอบ TGAT / TPAT / A-Level</td><td>วิชาละประมาณ 140 บาท</td></tr>
+<tr><td>สมัครรอบ 1, 2, 4</td><td>ตามที่แต่ละมหาวิทยาลัยกำหนด</td></tr>
+<tr><td>รอบ 3 เลือก 1–4 อันดับ</td><td>150 / 200 / 250 / 300 บาท</td></tr>
+<tr><td>รอบ 3 เลือก 5–10 อันดับ</td><td>เหมา 700 บาท</td></tr>
+</tbody></table></div>
+<p class="small">อัตราอ้างอิงจากปีก่อนหน้า ตรวจประกาศ ทปอ. ปี 2570 อีกครั้ง ผู้มีบัตรสวัสดิการแห่งรัฐหรือนักเรียนทุนบางโครงการอาจได้รับยกเว้นค่าสมัครสอบ</p>
+</div>
+</div>
+</section>
+
+<footer class="band">
+<div class="in">
+<p>วันที่ในหน้านี้รวบรวมจากปฏิทิน TCAS70 ที่เผยแพร่ ณ ธ.ค. 2569 บางช่วงยังรอประกาศอย่างเป็นทางการ ตรวจสอบล่าสุดที่ <a href="https://www.mytcas.com">mytcas.com</a> และเว็บรับสมัครของมหาวิทยาลัยก่อนวางแผนทุกครั้ง</p>
+</div>
+</footer>
+
+<script>
+{
+const T0=new Date(2026,6,1),T1=new Date(2027,5,30),span=T1-T0;
+const pct=d=>Math.max(0,Math.min(100,(d-T0)/span*100));
+const D=(y,m,d)=>new Date(y,m-1,d);
+const months=['ก.ค. 69','ส.ค.','ก.ย.','ต.ค.','พ.ย.','ธ.ค.','ม.ค. 70','ก.พ.','มี.ค.','เม.ย.','พ.ค.','มิ.ย.'];
+document.getElementById('mg').innerHTML=months.map((m,i)=>{const d=new Date(2026,6+i,15);return `<span style="left:${pct(d)}%">${(window.innerWidth<620&&i%2)?'':m}</span>`}).join('');
+const rows=[
+ {n:'ลงทะเบียน myTCAS',t:'เปิด 15 ก.ค. 69',c:'#ffd23f',b:[[D(2026,7,15),D(2026,10,31),0]]},
+ {n:'TGAT/TPAT',t:'สมัคร 4–12 พ.ย. · สอบ 30 ม.ค.–1 ก.พ. · TPAT1 13 ก.พ.',c:'#c48bff',b:[[D(2026,11,4),D(2026,11,12),0],[D(2027,1,30),D(2027,2,1),0]],p:[D(2027,2,13)]},
+ {n:'A-Level',t:'สมัคร 14–22 ม.ค. · สอบ 13–15 มี.ค.',c:'#ff7ac6',b:[[D(2027,1,14),D(2027,1,22),0],[D(2027,3,13),D(2027,3,15),0]]},
+ {n:'รอบ 1 Portfolio',t:'สมัครตามมหาวิทยาลัย · ผล 10 มี.ค.',c:'#ff5a5f',b:[[D(2026,8,15),D(2027,2,28),1]],p:[D(2027,3,10)]},
+ {n:'รอบ 2 Quota',t:'สมัครตั้งแต่ 13 มี.ค. · ผล 3 พ.ค.',c:'#ff9f1c',b:[[D(2027,3,13),D(2027,4,20),1]],p:[D(2027,5,3)]},
+ {n:'รอบ 3 Admission',t:'สมัคร 7–13 พ.ค. · ผล 22, 27 พ.ค.',c:'#6f8cff',b:[[D(2027,5,7),D(2027,5,13),0]],p:[D(2027,5,22),D(2027,5,27)]},
+ {n:'รอบ 4 Direct',t:'29 พ.ค.–15 มิ.ย.',c:'#19c2c2',b:[[D(2027,5,29),D(2027,6,15),1]]}
+];
+const now=new Date(),np=pct(now);
+document.getElementById('rows').innerHTML=rows.map((r,ri)=>{
+ const bars=(r.b||[]).map(([a,z,f])=>{const L=pct(a);return `<div class="bar${f?' soft':''}" style="left:${L}%;width:${pct(z)-L}%;background-color:${r.c}"></div>`}).join('');
+ const dots=(r.p||[]).map(d=>`<div class="dot" style="left:${pct(d)}%;background:${r.c}"></div>`).join('');
+ const nowl=(now>=T0&&now<=T1)?`<div class="now" style="left:${np}%"></div>`+(ri===0?`<span class="nowtag" style="left:${np}%">วันนี้</span>`:''):'';
+ return `<div class="row"><b>${r.n}<small>${r.t}</small></b><div class="track">${bars}${dots}${nowl}</div></div>`}).join('');
+}
+</script>
+</body>
+</html>
