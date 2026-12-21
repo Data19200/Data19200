@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ตารางเดินทางต่างประเทศ</title>
+<meta name="claude:search" content="ตัวช่วยจัดตารางเดินทางต่างประเทศ: อัปโหลดรูปแผนการเดินทาง ภาพตั๋ว หรือใบจองโรงแรม แล้ว Claude อ่านและบันทึกเป็นไทม์ไลน์รายวันให้อัตโนมัติ พร้อมตรวจหาเวลาชนกัน คืนที่ยังไม่มีที่พัก และสิ่งที่ต้องเตรียมก่อนเดินทาง หน้าตาเป็นไทม์ไลน์คล้ายบอร์ดดิ้งพาส แถบฟ้าและส้มปะการัง แก้ไข เพิ่ม ลบรายการได้ Travel itinerary planner, trip organizer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;700&family=Sofia+Sans+Condensed:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1620);--ink:light-dark(#111a22,#e9f0f5);--mute:light-dark(#5b6873,#9aabb8);--sky:light-dark(#0e6ba8,#0a4a75);--skyInk:#fff;--line:light-dark(#dde4ea,#22323f);--card:light-dark(#f4f7fa,#13212d);--acc:#ff5a36;--warn:light-dark(#b25e00,#ffb35c);--err:light-dark(#c4231a,#ff7a70);--ok:light-dark(#1d7a46,#6fd49a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans Thai",system-ui,sans-serif;overflow-x:clip}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);padding:0 16px;font-weight:500}
+button.pri{background:var(--acc);border-color:var(--acc);color:#fff}
+button.ghost{border-color:transparent;background:transparent}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,label.drop:focus-within{outline:3px solid var(--acc);outline-offset:2px}
+input,select,textarea{font-size:16px;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:8px 12px;width:100%}
+header{background:var(--sky);color:var(--skyInk)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding-top:18px}
+.top h1{font:800 clamp(32px,6vw,52px)/1.05 "Sofia Sans Condensed","IBM Plex Sans Thai",sans-serif;margin:0}
+.top select{width:auto;max-width:260px;background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.35);color:#fff}
+.top select option{color:#111}
+.top button{background:transparent;border-color:rgba(255,255,255,.45);color:#fff}
+.hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px;padding:20px 0 26px;align-items:stretch}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
+.pass{background:var(--bg);color:var(--ink);border-radius:18px;display:grid;grid-template-columns:minmax(0,1fr) auto;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.pass .main{padding:18px 20px}
+.pass .stub{border-left:2px dashed var(--line);padding:18px 20px;display:flex;flex-direction:column;justify-content:center;gap:4px;min-width:120px;text-align:center}
+.pass .lbl{font-size:13px;color:var(--mute)}
+.pass .dest{font:800 clamp(30px,5vw,46px)/1.05 "Sofia Sans Condensed","IBM Plex Sans Thai",sans-serif;margin:2px 0 8px;word-break:normal}
+.pass .row{display:flex;flex-wrap:wrap;gap:18px}
+.pass .big{font:800 34px/1 "Sofia Sans Condensed",sans-serif;color:var(--acc)}
+.pass input.name{border:0;padding:0;min-height:0;font-weight:700;font-size:17px;background:transparent}
+label.drop{display:flex;flex-direction:column;gap:6px;align-items:center;justify-content:center;text-align:center;border:2px dashed rgba(255,255,255,.55);border-radius:18px;padding:22px;cursor:pointer;min-height:180px;background:rgba(255,255,255,.07)}
+label.drop.on{background:rgba(255,255,255,.2)}
+label.drop strong{font-size:19px}
+label.drop small{opacity:.85;font-size:14px}
+label.drop input{position:absolute;opacity:0;width:1px;height:1px}
+.thumbs{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.thumbs img{width:54px;height:54px;object-fit:cover;border-radius:8px;border:2px solid #fff}
+.status{font-size:14px;min-height:22px;margin-top:4px}
+main{padding:24px 0 60px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:28px;align-items:start}
+@media(max-width:980px){.grid{grid-template-columns:minmax(0,1fr)}}
+h2{font:700 22px/1.2 "IBM Plex Sans Thai",sans-serif;margin:0 0 12px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.day{margin-bottom:22px}
+.dayhd{display:flex;gap:10px;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:6px;margin-bottom:6px}
+.dayhd b{font:800 26px/1 "Sofia Sans Condensed",sans-serif;color:var(--acc)}
+.dayhd span{font-weight:700}
+.dayhd em{font-style:normal;color:var(--mute);font-size:14px;margin-left:auto}
+.it{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);align-items:start}
+.it .t{font-weight:700;font-variant-numeric:tabular-nums}
+.it .t small{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.it .ttl{font-weight:700}
+.it .sub{color:var(--mute);font-size:14px;overflow-wrap:anywhere}
+.chip{display:inline-block;font-size:13px;padding:1px 9px;border-radius:99px;background:var(--card);margin-right:6px;border:1px solid var(--line)}
+.chip.flight{background:var(--sky);color:#fff;border-color:var(--sky)}
+.chip.hotel{background:var(--acc);color:#fff;border-color:var(--acc)}
+.it.flag{box-shadow:inset 4px 0 0 var(--warn);padding-left:10px}
+.it .acts{display:flex;gap:2px}
+.it .acts button{min-width:44px;padding:0 8px;font-size:14px}
+.empty{background:var(--card);border-radius:16px;padding:28px;text-align:center;color:var(--mute)}
+aside .box{background:var(--card);border-radius:16px;padding:18px;margin-bottom:18px}
+.score{display:flex;gap:14px;margin-bottom:10px}
+.score div{flex:1}
+.score b{display:block;font:800 34px/1 "Sofia Sans Condensed",sans-serif}
+.score .e b{color:var(--err)}.score .w b{color:var(--warn)}.score .o b{color:var(--ok)}
+.score span{font-size:13px;color:var(--mute)}
+ul.iss{list-style:none;margin:0;padding:0}
+ul.iss li{padding:9px 0 9px 14px;border-bottom:1px solid var(--line);position:relative;font-size:15px}
+ul.iss li::before{content:"";position:absolute;left:0;top:15px;width:7px;height:7px;border-radius:50%;background:var(--mute)}
+ul.iss li.error::before{background:var(--err)}ul.iss li.warn::before{background:var(--warn)}ul.iss li.ok::before{background:var(--ok)}
+ul.iss li small{display:block;color:var(--mute);font-size:13px}
+ul.chk{list-style:none;margin:0;padding:0}
+ul.chk li{display:flex;gap:10px;align-items:center;border-bottom:1px solid var(--line);min-height:44px}
+ul.chk input{width:22px;min-height:22px;height:22px;accent-color:var(--acc);flex:none}
+ul.chk li.done span{text-decoration:line-through;color:var(--mute)}
+ul.chk li button{margin-left:auto;min-width:44px;padding:0}
+.add{display:flex;gap:8px;margin-top:10px}
+.add button{flex:none}
+.note{font-size:13px;color:var(--mute)}
+.ed{position:fixed;inset:0;background:rgba(0,0,0,.45);display:none;align-items:center;justify-content:center;padding:16px;z-index:9}
+.ed.open{display:flex}
+.ed form{background:var(--bg);border-radius:16px;padding:20px;max-width:560px;width:100%;max-height:92vh;overflow:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.ed form .full{grid-column:1/-1}
+.ed label{font-size:13px;color:var(--mute);display:grid;gap:4px}
+.ed .btns{display:flex;gap:8px;justify-content:flex-end}
+.spin{display:inline-block;width:16px;height:16px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:r .8s linear infinite;vertical-align:-3px;margin-right:6px}
+@keyframes r{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.spin{animation:none}}
+@media(max-width:520px){.it{grid-template-columns:58px minmax(0,1fr)}.it .acts{grid-column:2}.pass{grid-template-columns:minmax(0,1fr)}.pass .stub{border-left:0;border-top:2px dashed var(--line);flex-direction:row;justify-content:space-around}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="top">
+   <h1>ตารางเดินทาง</h1>
+   <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <select id="tripSel" aria-label="เลือกทริป"></select>
+    <button id="newTrip" type="button">+ ทริปใหม่</button>
+   </div>
+  </div>
+  <div class="hero">
+   <div class="pass" id="pass"></div>
+   <label class="drop" id="drop">
+    <strong>ส่งรูปแผนการเดินทางมาได้เลย</strong>
+    <small>ภาพตาราง ตั๋วเครื่องบิน ใบจองโรงแรม หรือโน้ตลายมือ · เลือกได้หลายรูป</small>
+    <input type="file" id="file" accept="image/*" multiple>
+    <div class="thumbs" id="thumbs"></div>
+    <div class="status" id="status" role="status" aria-live="polite"></div>
+   </label>
+  </div>
+ </div>
+</header>
+
+<main class="wrap">
+ <div class="grid">
+  <section>
+   <div class="bar">
+    <h2 style="margin:0">ไทม์ไลน์รายวัน</h2>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+     <button type="button" id="addItem">+ เพิ่มรายการ</button>
+     <button type="button" id="delTrip" class="ghost">ลบทริปนี้</button>
+    </div>
+   </div>
+   <div id="days"></div>
+  </section>
+  <aside>
+   <div class="box">
+    <div class="bar"><h2 style="margin:0">ผลการตรวจสอบ</h2><button type="button" class="pri" id="checkBtn">ตรวจสอบทั้งหมด</button></div>
+    <div class="score" id="score"></div>
+    <ul class="iss" id="issues"></ul>
+    <p class="note" id="checkNote"></p>
+   </div>
+   <div class="box">
+    <h2>สิ่งที่ต้องเตรียม</h2>
+    <ul class="chk" id="chk"></ul>
+    <form class="add" id="chkForm"><input id="chkIn" placeholder="เพิ่มรายการเตรียมตัว" aria-label="เพิ่มรายการเตรียมตัว"><button type="submit">เพิ่ม</button></form>
+   </div>
+   <p class="note" id="saveNote"></p>
+  </aside>
+ </div>
+</main>
+
+<div class="ed" id="ed">
+ <form id="edForm">
+  <label>วันที่<input type="date" id="fDate" required></label>
+  <label>ประเภท<select id="fType"></select></label>
+  <label>เวลาเริ่ม<input type="time" id="fTime"></label>
+  <label>เวลาสิ้นสุด<input type="time" id="fEnd"></label>
+  <label class="full">รายการ<input id="fTitle" required placeholder="เช่น บิน BKK → NRT"></label>
+  <label class="full">สถานที่<input id="fPlace"></label>
+  <label>เช็กเอาต์ (โรงแรม)<input type="date" id="fUntil"></label>
+  <label>เลขที่จอง<input id="fRef"></label>
+  <label class="full">หมายเหตุ<textarea id="fNote" rows="2"></textarea></label>
+  <div class="btns full"><button type="button" id="edCancel" class="ghost">ยกเลิก</button><button type="submit" class="pri">บันทึก</button></div>
+ </form>
+</div>
+
+<script>
+{
+const TYPES={flight:'เที่ยวบิน',hotel:'ที่พัก',transport:'เดินทาง',activity:'กิจกรรม',food:'อาหาร',other:'อื่นๆ'};
+const DOW=['อา.','จ.','อ.','พ.','พฤ.','ศ.','ส.'];
+const MON=['ม.ค.','ก.พ.','มี.ค.','เม.ย.','พ.ค.','มิ.ย.','ก.ค.','ส.ค.','ก.ย.','ต.ค.','พ.ย.','ธ.ค.'];
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const uid=()=>Math.random().toString(36).slice(2,10);
+const pd=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||'');return m?new Date(+m[1],m[2]-1,+m[3]):null};
+const fd=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const nice=s=>{const d=pd(s);return d?DOW[d.getDay()]+' '+d.getDate()+' '+MON[d.getMonth()]+' '+(d.getFullYear()+543):'ไม่ระบุวัน'};
+const addDays=(s,n)=>{const d=pd(s);d.setDate(d.getDate()+n);return fd(d)};
+
+const sample1=()=>({id:uid(),name:'ทริปญี่ปุ่น (ตัวอย่าง)',country:'ญี่ปุ่น',city:'โตเกียว · เกียวโต',start:'2027-03-10',end:'2027-03-14',sample:true,
+ items:[
+  {id:uid(),date:'2027-03-10',time:'00:05',end:'08:15',type:'flight',title:'บิน BKK → HND',place:'สุวรรณภูมิ',ref:'TG682',note:'เวลาถึงเป็นเวลาท้องถิ่นญี่ปุ่น'},
+  {id:uid(),date:'2027-03-10',time:'15:00',type:'hotel',title:'เช็กอินโรงแรมย่านชินจูกุ',place:'Shinjuku, Tokyo',until:'2027-03-12',ref:'BK-55821'},
+  {id:uid(),date:'2027-03-10',time:'17:00',end:'20:00',type:'activity',title:'ชิบูย่า สกาย',place:'Shibuya'},
+  {id:uid(),date:'2027-03-11',time:'09:00',end:'13:00',type:'activity',title:'วัดเซนโซจิ อาซากุสะ',place:'Asakusa'},
+  {id:uid(),date:'2027-03-11',time:'12:30',end:'14:00',type:'food',title:'ซูชิที่ตลาดสึกิจิ',place:'Tsukiji'},
+  {id:uid(),date:'2027-03-12',time:'10:00',end:'12:15',type:'transport',title:'ชินคันเซ็น โตเกียว → เกียวโต',place:'Tokyo Station',ref:'JR Pass'},
+  {id:uid(),date:'2027-03-13',time:'08:00',end:'11:00',type:'activity',title:'ป่าไผ่อาราชิยามะ',place:'Arashiyama, Kyoto'},
+  {id:uid(),date:'2027-03-14',time:'10:30',end:'16:00',type:'flight',title:'บิน KIX → BKK',place:'คันไซ',ref:'TG623'}
+ ],issues:[],checklist:[{id:uid(),text:'พาสปอร์ตอายุเหลือเกิน 6 เดือน',done:true},{id:uid(),text:'ซื้อประกันการเดินทาง',done:false}],checked:''});
+
+let trips=[],cur=null,db=null,uidUser=null,loaded=false,useLocal=false,editing=null,pending=[];
+const trip=()=>trips.find(t=>t.id===cur);
+
+/* ---------- storage ---------- */
+const LKEY='travel-trips-v1';
+function localLoad(){try{return JSON.parse(localStorage.getItem(LKEY)||'[]')}catch{return[]}}
+function localSave(){try{localStorage.setItem(LKEY,JSON.stringify(trips.filter(t=>!t.sample)))}catch{}}
+const timers={};
+function save(t){
+ if(!t||t.sample&&!t.touched)return;
+ delete t.sample;t.updated=Date.now();
+ clearTimeout(timers[t.id]);
+ timers[t.id]=setTimeout(async()=>{
+  if(db&&uidUser&&loaded){try{await db.doc('data/users/'+uidUser+'/'+t.id).set(JSON.parse(JSON.stringify(t)));note('บันทึกแล้ว · '+new Date().toLocaleTimeString('th-TH',{hour:'2-digit',minute:'2-digit'}))}catch(e){note('บันทึกไม่สำเร็จ: '+(e.message||e.code));localSave()}}
+  else{localSave();note(useLocal?'บันทึกไว้ในเบราว์เซอร์นี้เท่านั้น':'กำลังเชื่อมต่อที่เก็บข้อมูล…')}
+ },500);
+}
+function note(s){$('saveNote').textContent=s}
+async function removeTrip(t){
+ trips=trips.filter(x=>x.id!==t.id);
+ if(db&&uidUser&&loaded){try{await db.doc('data/users/'+uidUser+'/'+t.id).delete()}catch{}}
+ localSave();
+}
+
+/* ---------- checks (local, instant) ---------- */
+const mins=s=>{const m=/^(\d{1,2}):(\d{2})/.exec(s||'');return m?+m[1]*60+ +m[2]:null};
+function localChecks(t){
+ const out=[],it=t.items;
+ if(!t.start||!t.end)out.push({level:'warn',text:'ยังไม่ได้กำหนดวันเริ่มและวันกลับของทริป'});
+ it.filter(i=>!i.date).forEach(i=>out.push({level:'warn',text:'“'+i.title+'” ยังไม่มีวันที่'}));
+ if(t.start&&t.end){
+  it.filter(i=>i.date&&(i.date<t.start||i.date>t.end)).forEach(i=>out.push({level:'warn',date:i.date,text:'“'+i.title+'” อยู่นอกช่วงวันเดินทาง'}));
+  for(let d=t.start;d<t.end;d=addDays(d,1)){
+   const ok=it.some(i=>i.type==='hotel'&&i.date&&i.date<=d&&(i.until?d<i.until:d===i.date));
+   const flying=it.some(i=>i.type==='flight'&&i.date===d&&mins(i.end)!=null&&mins(i.time)!=null&&mins(i.end)<mins(i.time));
+   if(!ok&&!flying)out.push({level:'error',date:d,text:'คืนวันที่ '+nice(d)+' ยังไม่มีที่พัก'});
+  }
+  for(let d=t.start;d<=t.end;d=addDays(d,1))if(!it.some(i=>i.date===d))out.push({level:'info',date:d,text:nice(d)+' ยังว่าง ไม่มีแผน'});
+ }
+ const by={};it.forEach(i=>{if(i.date&&i.type!=='hotel')(by[i.date]=by[i.date]||[]).push(i)});
+ for(const d in by){
+  const a=by[d].filter(i=>mins(i.time)!=null).sort((x,y)=>mins(x.time)-mins(y.time));
+  for(let k=1;k<a.length;k++){const p=a[k-1],e=mins(p.end);if(e!=null&&e>mins(p.time)&&mins(a[k].time)<e)out.push({level:'error',date:d,ids:[p.id,a[k].id],text:'เวลาชนกัน: “'+p.title+'” (ถึง '+p.end+') กับ “'+a[k].title+'” ('+a[k].time+')'})}
+ }
+ const fl=it.filter(i=>i.type==='flight');
+ if(t.start&&!fl.some(i=>i.date===t.start))out.push({level:'info',text:'ยังไม่พบเที่ยวบินขาไปในวันแรก'});
+ if(t.end&&!fl.some(i=>i.date===t.end))out.push({level:'info',text:'ยังไม่พบเที่ยวบินขากลับในวันสุดท้าย'});
+ return out;
+}
+
+/* ---------- render ---------- */
+function renderSel(){
+ $('tripSel').innerHTML=trips.map(t=>'<option value="'+esc(t.id)+'"'+(t.id===cur?' selected':'')+'>'+esc(t.name||'ทริปไม่มีชื่อ')+'</option>').join('');
+}
+function renderPass(){
+ const t=trip();
+ const n=t.start&&t.end?Math.round((pd(t.end)-pd(t.start))/864e5)+1:0;
+ $('pass').innerHTML='<div class="main"><input class="name" id="pName" aria-label="ชื่อทริป" value="'+esc(t.name)+'">'
+  +'<div class="dest">'+esc(t.country||'ประเทศปลายทาง')+'</div><div class="lbl">'+esc(t.city||'')+'</div>'
+  +'<div class="row" style="margin-top:10px"><label class="lbl">ออกเดินทาง<input type="date" id="pStart" value="'+esc(t.start)+'"></label><label class="lbl">กลับถึง<input type="date" id="pEnd" value="'+esc(t.end)+'"></label></div></div>'
+  +'<div class="stub"><div><div class="big">'+n+'</div><div class="lbl">วัน</div></div><div><div class="big">'+t.items.length+'</div><div class="lbl">รายการ</div></div></div>';
+}
+function renderDays(){
+ const t=trip(),flags=new Set();
+ (t.issues||[]).forEach(x=>(x.ids||[]).forEach(i=>flags.add(i)));
+ if(!t.items.length){$('days').innerHTML='<div class="empty">ยังไม่มีรายการ · ส่งรูปแผนการเดินทางด้านบน หรือกด “เพิ่มรายการ”</div>';return}
+ const dates=[...new Set(t.items.map(i=>i.date||''))].sort((a,b)=>(a||'9')<(b||'9')?-1:1);
+ $('days').innerHTML=dates.map(d=>{
+  const rows=t.items.filter(i=>(i.date||'')===d).sort((a,b)=>(a.time||'99').localeCompare(b.time||'99'));
+  const no=t.start&&d?Math.round((pd(d)-pd(t.start))/864e5)+1:'';
+  const iss=(t.issues||[]).filter(x=>x.date===d&&x.level!=='info').length;
+  return '<div class="day"><div class="dayhd"><b>'+(no?'วันที่ '+no:'—')+'</b><span>'+esc(nice(d))+'</span><em>'+(iss?iss+' จุดต้องดู':rows.length+' รายการ')+'</em></div>'
+   +rows.map(i=>'<div class="it'+(flags.has(i.id)?' flag':'')+'"><div class="t">'+esc(i.time||'—')+(i.end?'<small>ถึง '+esc(i.end)+'</small>':'')+'</div>'
+    +'<div><div class="ttl"><span class="chip '+esc(i.type)+'">'+esc(TYPES[i.type]||'อื่นๆ')+'</span>'+esc(i.title)+'</div>'
+    +'<div class="sub">'+[i.place,i.until?'เช็กเอาต์ '+nice(i.until):'',i.ref?'เลขจอง '+i.ref:'',i.note].filter(Boolean).map(esc).join(' · ')+'</div></div>'
+    +'<div class="acts"><button type="button" class="ghost" data-ed="'+esc(i.id)+'" aria-label="แก้ไข '+esc(i.title)+'">แก้ไข</button><button type="button" class="ghost" data-del="'+esc(i.id)+'" aria-label="ลบ '+esc(i.title)+'">ลบ</button></div></div>').join('')
+   +'</div>';
+ }).join('');
+}
+function renderChecks(){
+ const t=trip(),is=t.issues||[];
+ const c=l=>is.filter(x=>x.level===l).length;
+ $('score').innerHTML='<div class="e"><b>'+c('error')+'</b><span>ต้องแก้</span></div><div class="w"><b>'+c('warn')+'</b><span>ควรตรวจ</span></div><div class="o"><b>'+c('info')+'</b><span>ข้อสังเกต</span></div>';
+ const ord={error:0,warn:1,info:2};
+ $('issues').innerHTML=is.length?[...is].sort((a,b)=>ord[a.level]-ord[b.level]).map(x=>'<li class="'+esc(x.level)+'">'+esc(x.text)+(x.src==='ai'?'<small>จาก Claude</small>':'')+'</li>').join(''):'<li class="ok">ยังไม่พบปัญหา</li>';
+ $('checkNote').textContent=t.checked?'ตรวจโดย Claude ล่าสุด '+new Date(t.checked).toLocaleString('th-TH',{dateStyle:'medium',timeStyle:'short'}):'กด “ตรวจสอบทั้งหมด” ให้ Claude ดูเรื่องวีซ่า เวลาเดินทางระหว่างจุด เวลาเปิดปิด และอื่นๆ';
+ $('chk').innerHTML=(t.checklist||[]).map(k=>'<li class="'+(k.done?'done':'')+'"><input type="checkbox" data-ck="'+esc(k.id)+'" id="ck'+esc(k.id)+'"'+(k.done?' checked':'')+'><span><label for="ck'+esc(k.id)+'">'+esc(k.text)+'</label></span><button type="button" class="ghost" data-rk="'+esc(k.id)+'" aria-label="ลบ">×</button></li>').join('');
+}
+function refreshIssues(){const t=trip();t.issues=[...localChecks(t),...(t.aiIssues||[])]}
+function render(){if(!trip()){trips.push(sample1());cur=trips[0].id}refreshIssues();renderSel();renderPass();renderDays();renderChecks()}
+function changed(){const t=trip();t.touched=1;refreshIssues();save(t);renderPass();renderDays();renderChecks();renderSel()}
+
+/* ---------- Claude ---------- */
+let sampleFn=null;
+async function shrink(file){
+ const img=await createImageBitmap(file),k=Math.min(1,1800/Math.max(img.width,img.height));
+ const c=document.createElement('canvas');c.width=Math.round(img.width*k);c.height=Math.round(img.height*k);
+ c.getContext('2d').drawImage(img,0,0,c.width,c.height);
+ return new Promise(r=>c.toBlob(r,'image/jpeg',.85));
+}
+function status(h){$('status').innerHTML=h}
+async function readImages(files){
+ if(!files.length)return;
+ $('thumbs').innerHTML=files.map(f=>'<img alt="" src="'+URL.createObjectURL(f)+'">').join('');
+ if(!sampleFn){status('ส่วนอ่านรูปยังไม่พร้อม ลองอีกครั้งในอีกสักครู่');return}
+ const lim=await sampleFn.limits?.().catch(()=>null);
+ if(lim&&!lim.images){status('บัญชีนี้ยังส่งรูปให้ Claude อ่านไม่ได้');return}
+ status('<span class="spin"></span>Claude กำลังอ่านรูป '+files.length+' รูป…');
+ try{
+  const blobs=await Promise.all(files.map(shrink));
+  const t=trip();
+  const prompt='You read photos/screenshots of a travel itinerary for a trip abroad (tables, flight tickets, hotel bookings, handwritten notes, possibly in Thai, English, Japanese, etc). Extract every scheduled entry. '
+   +'Today is '+fd(new Date())+'. If the year is missing, assume the next upcoming occurrence. '
+   +(t.items.length?'The trip already has these entries (do NOT repeat them): '+JSON.stringify(t.items.map(i=>[i.date,i.time,i.title]))+'. ':'')
+   +'Reply with ONLY JSON: {"name":"short Thai trip name","country":"destination country in Thai","city":"main cities, Thai or original","start":"YYYY-MM-DD","end":"YYYY-MM-DD","items":[{"date":"YYYY-MM-DD","time":"HH:MM or empty","end":"HH:MM or empty","type":"flight|hotel|transport|activity|food|other","title":"short title in Thai, keep proper names/flight numbers","place":"","until":"check-out YYYY-MM-DD for hotels else empty","ref":"booking/flight number if shown","note":"anything important in Thai, e.g. local time zone"}],"unreadable":"Thai note on anything you could not read, else empty"}. '
+   +'Use local times as printed. For a hotel stay make ONE item on the check-in date with until = check-out date. Do not invent entries that are not in the images.';
+  const r=await sampleFn.json(prompt,{images:blobs,modelTier:'complex'});
+  const items=(r.items||[]).filter(i=>i&&i.title).map(i=>({id:uid(),date:i.date||'',time:i.time||'',end:i.end||'',type:TYPES[i.type]?i.type:'other',title:String(i.title),place:i.place||'',until:i.until||'',ref:i.ref||'',note:i.note||''}));
+  if(t.sample){Object.assign(t,{name:r.name||'ทริปใหม่',country:r.country||'',city:r.city||'',start:r.start||'',end:r.end||'',items:[],checklist:[],aiIssues:[],checked:''});delete t.sample}
+  else{if(!t.country)t.country=r.country||'';if(!t.city)t.city=r.city||'';if(!t.start||(r.start&&r.start<t.start))t.start=r.start||t.start;if(!t.end||(r.end&&r.end>t.end))t.end=r.end||t.end;if(!t.name||t.name==='ทริปใหม่')t.name=r.name||t.name}
+  t.items.push(...items);
+  status('บันทึกแล้ว '+items.length+' รายการ'+(r.unreadable?' · '+esc(r.unreadable):'')+' · กำลังตรวจสอบ…');
+  changed();
+  await aiCheck(true);
+ }catch(e){status(e.code==='not_granted'?'ยังไม่ได้อนุญาตให้ Claude อ่านรูป':e.code==='rate_limited'?'ใช้งานบ่อยเกินไป รอสักครู่แล้วลองใหม่':'อ่านรูปไม่สำเร็จ: '+esc(e.message||'ลองรูปที่ชัดขึ้น'))}
+ $('file').value='';
+}
+async function aiCheck(fromUpload){
+ const t=trip(),b=$('checkBtn');
+ if(!sampleFn){$('checkNote').textContent='ส่วนตรวจโดย Claude ยังไม่พร้อม · แสดงเฉพาะการตรวจพื้นฐาน';return}
+ if(!t.items.length){$('checkNote').textContent='ยังไม่มีรายการให้ตรวจ';return}
+ b.disabled=true;b.innerHTML='<span class="spin"></span>กำลังตรวจ';
+ try{
+  const data={country:t.country,city:t.city,start:t.start,end:t.end,items:t.items.map(i=>({id:i.id,date:i.date,time:i.time,end:i.end,type:i.type,title:i.title,place:i.place,until:i.until,note:i.note}))};
+  const r=await sampleFn.json('You are a careful travel planner checking a Thai traveller\'s itinerary abroad (traveller holds a Thai passport, departs from Thailand). Check everything: unrealistic travel time between consecutive places, too-tight connections, airport arrival time before flights (international: 3h), arrival-day fatigue, attractions likely closed on that weekday or time, time-zone confusion, missing transfers from airport to hotel, nights without accommodation, visa/entry requirements for Thai passport holders, and anything else risky. Be specific, name the entry and date. Do not repeat simple overlap or missing-hotel checks unless you add something. '
+   +'Itinerary JSON: '+JSON.stringify(data)
+   +' Reply ONLY JSON: {"issues":[{"level":"error|warn|info","date":"YYYY-MM-DD or empty","ids":["item ids involved"],"text":"one short sentence in Thai"}],"checklist":["short Thai prep tasks specific to this trip, e.g. visa, power plug type, currency, SIM/eSIM, transit pass, insurance — max 10"]}',{modelTier:'complex'});
+  t.aiIssues=(r.issues||[]).filter(x=>x&&x.text).slice(0,20).map(x=>({level:['error','warn','info'].includes(x.level)?x.level:'info',date:x.date||'',ids:Array.isArray(x.ids)?x.ids.map(String):[],text:String(x.text),src:'ai'}));
+  const have=new Set((t.checklist||[]).map(k=>k.text));
+  t.checklist=[...(t.checklist||[]),...(r.checklist||[]).map(String).filter(s=>s&&!have.has(s)).map(s=>({id:uid(),text:s,done:false}))];
+  t.checked=Date.now();
+  if(fromUpload)status('อ่านรูปและตรวจสอบเสร็จแล้ว');
+  changed();
+ }catch(e){$('checkNote').textContent=e.code==='rate_limited'?'ใช้งานบ่อยเกินไป รอสักครู่แล้วลองใหม่':e.code==='not_granted'?'ยังไม่ได้อนุญาตให้ Claude ตรวจ':'ตรวจไม่สำเร็จ ลองอีกครั้ง'}
+ b.disabled=false;b.textContent='ตรวจสอบทั้งหมด';
+}
+
+/* ---------- editor ---------- */
+$('fType').innerHTML=Object.entries(TYPES).map(([k,v])=>'<option value="'+k+'">'+v+'</option>').join('');
+const F={date:'fDate',type:'fType',time:'fTime',end:'fEnd',title:'fTitle',place:'fPlace',until:'fUntil',ref:'fRef',note:'fNote'};
+function openEd(i){
+ const t=trip();editing=i?i.id:null;
+ i=i||{date:t.start||fd(new Date()),type:'activity'};
+ for(const k in F)$(F[k]).value=i[k]||'';
+ $('ed').classList.add('open');$('fTitle').focus();
+}
+function closeEd(){$('ed').classList.remove('open');editing=null}
+$('edForm').addEventListener('submit',e=>{
+ e.preventDefault();const t=trip(),v={};for(const k in F)v[k]=$(F[k]).value.trim();
+ if(editing)Object.assign(t.items.find(i=>i.id===editing),v);else t.items.push({id:uid(),...v});
+ closeEd();changed();
+});
+$('edCancel').onclick=closeEd;
+$('ed').addEventListener('click',e=>{if(e.target.id==='ed')closeEd()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&$('ed').classList.contains('open'))closeEd()});
+
+/* ---------- events ---------- */
+$('addItem').onclick=()=>openEd(null);
+$('days').addEventListener('click',e=>{
+ const t=trip(),ed=e.target.closest('[data-ed]'),del=e.target.closest('[data-del]');
+ if(ed)openEd(t.items.find(i=>i.id===ed.dataset.ed));
+ if(del){t.items=t.items.filter(i=>i.id!==del.dataset.del);t.aiIssues=(t.aiIssues||[]).filter(x=>!(x.ids||[]).includes(del.dataset.del));changed()}
+});
+$('pass').addEventListener('change',e=>{const t=trip();if(e.target.id==='pName')t.name=e.target.value.trim();if(e.target.id==='pStart')t.start=e.target.value;if(e.target.id==='pEnd')t.end=e.target.value;changed()});
+$('tripSel').onchange=e=>{cur=e.target.value;$('thumbs').innerHTML='';status('');render()};
+$('newTrip').onclick=()=>{const t={id:uid(),name:'ทริปใหม่',country:'',city:'',start:'',end:'',items:[],issues:[],checklist:[],checked:'',touched:1};trips=trips.filter(x=>!x.sample);trips.push(t);cur=t.id;save(t);$('thumbs').innerHTML='';status('');render()};
+let armed=0;
+$('delTrip').onclick=async e=>{
+ if(!armed){armed=1;e.target.textContent='กดอีกครั้งเพื่อยืนยันลบ';setTimeout(()=>{armed=0;e.target.textContent='ลบทริปนี้'},3000);return}
+ armed=0;e.target.textContent='ลบทริปนี้';await removeTrip(trip());cur=trips[0]?.id;render();
+};
+$('checkBtn').onclick=()=>aiCheck(false);
+$('chk').addEventListener('change',e=>{const k=trip().checklist.find(x=>x.id===e.target.dataset.ck);if(k){k.done=e.target.checked;changed()}});
+$('chk').addEventListener('click',e=>{const b=e.target.closest('[data-rk]');if(b){const t=trip();t.checklist=t.checklist.filter(x=>x.id!==b.dataset.rk);changed()}});
+$('chkForm').addEventListener('submit',e=>{e.preventDefault();const v=$('chkIn').value.trim();if(!v)return;const t=trip();(t.checklist=t.checklist||[]).push({id:uid(),text:v,done:false});$('chkIn').value='';changed()});
+$('file').addEventListener('change',e=>readImages([...e.target.files]));
+const dz=$('drop');
+['dragenter','dragover'].forEach(x=>dz.addEventListener(x,e=>{e.preventDefault();dz.classList.add('on')}));
+['dragleave','drop'].forEach(x=>dz.addEventListener(x,e=>{e.preventDefault();dz.classList.remove('on')}));
+dz.addEventListener('drop',e=>readImages([...e.dataTransfer.files].filter(f=>f.type.startsWith('image/'))));
+addEventListener('paste',e=>{const f=[...(e.clipboardData?.files||[])].filter(f=>f.type.startsWith('image/'));if(f.length)readImages(f)});
+addEventListener('claude:export',e=>e.detail.setRows('#days',trip().items.map(i=>({'วันที่':i.date,'เวลา':i.time+(i.end?'–'+i.end:''),'ประเภท':TYPES[i.type]||'','รายการ':i.title,'สถานที่':i.place,'เลขจอง':i.ref,'หมายเหตุ':i.note}))));
+
+/* ---------- boot ---------- */
+const hot=window.claude?.hot;
+hot?.snapshot?.(()=>({cur}));
+const boot=d=>{
+ trips=localLoad();
+ cur=(d&&d.cur&&trips.some(t=>t.id===d.cur))?d.cur:trips[0]?.id;
+ render();note('กำลังเชื่อมต่อที่เก็บข้อมูล…');
+ const c=window.claude;
+ if(!c?.use){useLocal=true;note('บันทึกไว้ในเบราว์เซอร์นี้เท่านั้น');return}
+ c.use('sample').then(s=>{sampleFn=s;if(!s)status('ส่วนอ่านรูปด้วย Claude ใช้ไม่ได้ในมุมมองนี้ · เพิ่มรายการเองได้')});
+ const to=setTimeout(()=>{if(!loaded){useLocal=true;note('เชื่อมต่อไม่ได้ · บันทึกไว้ในเบราว์เซอร์นี้ชั่วคราว')}},10000);
+ Promise.all([c.use('db'),c.use('user')]).then(async([d1,u])=>{
+  if(!d1||!u){clearTimeout(to);useLocal=true;note('บันทึกไว้ในเบราว์เซอร์นี้เท่านั้น');return}
+  db=d1;uidUser=await u.id();
+  const snap=await db.collection('data/users/'+uidUser).get();
+  clearTimeout(to);loaded=true;useLocal=false;
+  const remote=snap.docs.map(s=>JSON.parse(JSON.stringify(s.data())));
+  const ids=new Set(remote.map(t=>t.id));
+  const extra=trips.filter(t=>!t.sample&&!ids.has(t.id));
+  trips=[...remote,...extra];
+  extra.forEach(t=>save(t));
+  if(!trips.some(t=>t.id===cur))cur=trips[0]?.id;
+  render();note('ข้อมูลเก็บไว้ในบัญชีของคุณ เห็นได้เฉพาะคุณ');
+ }).catch(e=>{clearTimeout(to);useLocal=true;note('เชื่อมต่อไม่ได้ · บันทึกไว้ในเบราว์เซอร์นี้ชั่วคราว')});
+};
+hot?.ready?hot.ready(boot):boot(hot?.data??{});
+}
+</script>
+</body>
+</html>
