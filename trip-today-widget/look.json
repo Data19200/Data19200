@@ -1,0 +1,8 @@
+{"level": 3, "use": "personal", "core": "where I go today abroad: the place now or next with its time, then today's other stops in order; before the trip, days to departure", "asked": "", "theme": false, "build": "trip",
+"things": ["airport departure board", "boarding pass", "luggage tag", "metro line map", "passport stamp", "hotel key card"],
+"ideas": [
+ {"name": "Departure board", "body": "deep sky blue board, white rows, coral for the stop that is now or next", "holds": "time column left, place name, status word right: now, next, done", "detail": "no flaps, no airport icons", "own": false, "ground": "#0E5E96 #0B4C7A #FFFFFF #FF6B4A, dark #0A2D47", "type": "default", "rows": "time 15 bold, place 15, area 13 gray, status word in coral", "fit": 5, "calm": false},
+ {"name": "Metro line", "body": "white card, a vertical line with dots for each stop, passed dots filled, next dot coral ring", "holds": "dot = stop, its time and name beside it", "detail": "no line colors per route", "own": false, "ground": "#FFFFFF #111A22 #0E6BA8 #FF5A36, dark #101820", "type": "default", "rows": "dot, time, name", "fit": 4, "calm": false},
+ {"name": "Luggage tag", "body": "coral tag shape top with destination code, rows below", "holds": "tag holds day number and city, rows hold stops", "detail": "no string or hole", "own": false, "ground": "#FF5A36 #FFF #111, dark #3A1A12", "type": "rounded", "rows": "time and name", "fit": 3, "calm": false},
+ {"name": "Plain day card", "body": "white card, ink text, blue accent for the next stop", "holds": "next stop big at top, list under it", "detail": "no shapes", "own": false, "ground": "#FFFFFF #111A22 #0E6BA8, dark #121419", "type": "default", "rows": "time then name", "fit": 4, "calm": true}
+]}
