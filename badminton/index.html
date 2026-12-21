@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>คู่มืออุปกรณ์แบดมินตัน</title>
-<meta name="claude:search" content="เว็บคู่มืออุปกรณ์แบดมินตันภาษาไทยแบบครบ: คลังไม้แบดทุกแบรนด์ กรองตามสปีด บุก คอนโทรล ออลราวด์ และจุดบาลานซ์ พร้อมเทคโนโลยี ก้าน น้ำหนัก และเครื่องมือเปรียบเทียบ ยังมีลูกแบด เอ็น รองเท้า กริป กระเป๋า ขนาดคอร์ท และแบบทดสอบเลือกไม้ หน้าตาเป็นพื้นสีน้ำเงินคอร์ทพร้อมภาพไม้แบดที่ลากดูจุดบาลานซ์ได้ คล้ายแคตตาล็อกร้านกีฬาหรือสเปกชีตไม้แบดมินตัน">
+<meta name="claude:search" content="เว็บคู่มืออุปกรณ์แบดมินตันภาษาไทยแบบครบ: คลังไม้แบดกว่า 160 รุ่นจาก 12 แบรนด์ กรองตามสปีด บุก คอนโทรล ออลราวด์ และจุดบาลานซ์ พร้อมเทคโนโลยี ก้าน น้ำหนัก และเครื่องมือเปรียบเทียบ ยังมีลูกแบด เอ็น รองเท้า กริป กระเป๋า ขนาดคอร์ท และแบบทดสอบเลือกไม้ หน้าตาเป็นพื้นสีน้ำเงินคอร์ทพร้อมภาพไม้แบดที่ลากดูจุดบาลานซ์ได้ คล้ายแคตตาล็อกร้านกีฬาหรือสเปกชีตไม้แบดมินตัน">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet">
@@ -378,9 +378,18 @@ footer .g3 p{margin:6px 0 0}
       <div class="frow" id="fBal"><span>บาลานซ์</span></div>
       <div class="frow" id="fLv"><span>ระดับ</span></div>
     </div>
+    <details class="panel" style="margin-bottom:18px">
+      <summary style="cursor:pointer;font-family:var(--hd);font-size:19px;min-height:32px">ไม่เจอรุ่นที่หา? อ่านชื่อรุ่นแล้วเดาสเปกได้</summary>
+      <div class="g3" style="margin-top:14px">
+        <div><h4>Yonex: Pro › Tour › Game › Play</h4><p class="small">ชื่อเดียวกันมีหลายระดับ Pro ใช้วัสดุดีที่สุด ผลิตในญี่ปุ่น Tour ฟีลใกล้ Pro ราคาต่ำลง Game ก้านนุ่มขึ้น Play สำหรับเริ่มต้น บาลานซ์ใกล้เคียงกันทั้งตระกูล ส่วน D คือเล่นหลัง S คือเล่นหน้า F คือเบาพิเศษ</p></div>
+        <div><h4>Victor: ตัวอักษรนำหน้า</h4><p class="small">TK = Thruster บุก ARS = Auraspeed สปีด JS = Jetspeed หัวเบา DX = DriveX คอนโทรล BS = Brave Sword ออลราวด์ HX = HyperNano เลขยิ่งมาก รุ่นยิ่งสูง</p></div>
+        <div><h4>Li-Ning: เลขยิ่งมากยิ่งสูง</h4><p class="small">Axforce บุก Bladex สปีด Halbertec และ Aeronaut ออลราวด์ ตัว C คือ Combat (ค่อนบุก) I คือ Instinct (ค่อนสปีด) Windstorm ตามด้วยน้ำหนักเป็นกรัม</p></div>
+      </div>
+    </details>
     <p class="count" id="count"></p>
     <div class="grid" id="list"></div>
-    <p class="note">ตัวเลขจุดบาลานซ์เป็นค่าประมาณของเฟรมเปล่า น้ำหนักรุ่นที่พบบ่อยที่สุด รวบรวมจากข้อมูลผู้ผลิตและการวัดทั่วไป ไม้ล็อตต่างกันคลาดเคลื่อนได้ ±2–3 มม. ควรเช็กสติกเกอร์บนไม้ก่อนซื้อ ระดับราคา ฿ ประหยัด ฿฿ กลาง ฿฿฿ ระดับท็อป</p>
+    <button id="more" class="chip" style="display:block;margin:22px auto 0;padding:10px 26px" hidden>แสดงเพิ่ม</button>
+    <p class="note">คลังนี้รวมรุ่นหลักที่วางขายและรุ่นในตำนาน ยังไม่ครอบคลุมทุกรุ่นทั่วโลก เพราะมีรุ่นเฉพาะประเทศ รุ่นลิมิเต็ด และรุ่นใหม่ออกทุกปี รายการแบบ “series” คือทั้งตระกูลที่ใช้ชื่อเดียวกัน ตัวเลขจุดบาลานซ์เป็นค่าประมาณของเฟรมเปล่า น้ำหนักรุ่นที่พบบ่อยที่สุด รวบรวมจากข้อมูลผู้ผลิตและการวัดทั่วไป ไม้ล็อตต่างกันคลาดเคลื่อนได้ ±2–3 มม. ควรเช็กสติกเกอร์บนไม้ก่อนซื้อ ระดับราคา ฿ ประหยัด ฿฿ กลาง ฿฿฿ ระดับท็อป</p>
   </div>
 </section>
 
@@ -417,7 +426,7 @@ footer .g3 p{margin:6px 0 0}
     <h2>แบรนด์ไม้แบดหลัก</h2>
     <p class="lead">แต่ละแบรนด์มีซีรีส์ที่ตั้งชื่อตามสไตล์การเล่น จำชื่อซีรีส์ได้ ก็เดาบุคลิกไม้ได้เกือบทันที</p>
     <div class="g3" id="blist"></div>
-    <p class="note">แบรนด์อื่นที่พบในตลาด: Carlton (อังกฤษ), Forza (เดนมาร์ก), Felet, Kawasaki, Maxbolt สำหรับเอ็นมี Gosen (ญี่ปุ่น), Ashaway (สหรัฐฯ), Kizuna และลูกขนไก่ RSL</p>
+    <p class="note">แบรนด์อื่นที่พบในตลาดแต่ยังไม่ได้ใส่รุ่นในคลัง: Forza (เดนมาร์ก), Felet, Kawasaki, Maxbolt, Head, Prince, Black Knight, Hundred, Flypower, Kizuna และลูกขนไก่ RSL</p>
   </div>
 </section>
 
@@ -566,56 +575,177 @@ const bc=bp=>bp<290?'hl':bp<298?'ev':'hh';
 const BCT={hl:'หัวเบา',ev:'สมดุล',hh:'หัวหนัก'};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
-// [brand, model, style, balance mm, flex 1-5, weights, max lbs, level 1-3, tier 1-3, techs, note, legacy]
+const YA=['Rotational Generator System','Namd','Isometric'],YA2=['Rotational Generator System','Isometric'],YN=['Sonic Flare System','Torayca M40X','Isometric'],YN2=['Sonic Flare System','Isometric'],YC=['Pocketing Booster','Namd','Isometric'],YI=['Isometric'];
+const VT=['Free Core','Hard Cored Technology','Pyrofil'],VT2=['Free Core','Hard Cored Technology'],VS=['Aero-Sword Frame','Free Core','Hard Cored Technology'];
+const LT=['Dynamic-Optimum Frame','TB Nano'],LA=['Aerotec Beam System','TB Nano'];
+// [brand, model, style, balance mm (approx.), flex 1-5, weights, max lbs, level 1-3, tier 1-3, techs, note, legacy]
 const R=[
-['Yonex','Astrox 100ZZ','attack',301,5,'3U, 4U',28,3,3,['Rotational Generator System','Namd','Energy Boost Cap Plus','Isometric'],'หัวหนักคู่กับก้านแข็งมาก ลูกตบหนักและพุ่งลง ต้องมีความเร็วแขนและเทคนิคดีจึงจะใช้ได้เต็มที่'],
-['Yonex','Astrox 99 Pro','attack',303,4,'3U, 4U',28,3,3,['Rotational Generator System','Namd','Energy Boost Cap Plus','Isometric'],'ไม้สายตบเต็มตัว หัวหนักชัดเจน ลูกเคลียร์ไปถึงหลังคอร์ทง่าย เหมาะกับคนเล่นเดี่ยวที่ชอบบุก'],
-['Yonex','Astrox 88D Pro','attack',302,4,'3U, 4U',28,3,3,['Rotational Generator System','Namd','Isometric'],'ออกแบบเพื่อผู้เล่นคู่ตำแหน่งหลัง ตบซ้ำต่อเนื่องได้ มักใช้คู่กับ 88S Pro ของคู่หู'],
-['Yonex','Astrox 88S Pro','all',298,4,'3U, 4U',28,3,3,['Rotational Generator System','Namd','Isometric'],'ตัวคู่ของ 88D สำหรับคนเล่นหน้าเน็ต หัวหนักเพียงเล็กน้อย จึงขยับไม้ไวและยังมีแรงกด'],
-['Yonex','Astrox 77 Pro','attack',300,2,'3U, 4U',28,2,3,['Rotational Generator System','Namd','Isometric'],'พลังบุกแบบใช้ง่าย ก้านกลางช่วยดีดลูกให้ คนแรงแขนปานกลางก็ตบได้หนัก'],
-['Yonex','Astrox 100 Game','attack',301,4,'4U',27,2,2,['Rotational Generator System','Isometric'],'รุ่นราคาย่อมเยาของตระกูล 100ZZ ให้ฟีลหัวหนักใกล้เคียงในงบระดับกลาง'],
-['Yonex','Astrox Nextage','attack',298,3,'4U',28,2,2,['Rotational Generator System','Isometric'],'หัวหนักแบบไม่สุด เหมาะกับคนที่อยากเริ่มขยับมาเล่นบุก'],
-['Yonex','Astrox 01 Ability','attack',296,1,'4U, 5U',25,1,1,['Isometric'],'ไม้เริ่มต้นราคาประหยัดสายบุก น้ำหนักเบา ก้านอ่อน ใช้ง่ายสำหรับมือใหม่'],
-['Yonex','Nanoflare 1000Z','speed',289,5,'3U, 4U',28,3,3,['Sonic Flare System','Torayca M40X','Isometric'],'สปีดที่มีความแข็งสูงสุดในตระกูล ลูกพุ่งเร็วแบนข้ามเน็ต ตีโต้เร็วได้ทั้งเดี่ยวและคู่'],
-['Yonex','Nanoflare 800 Pro','speed',284,4,'4U, 5U',28,3,3,['Sonic Flare System','Torayca M40X','Isometric'],'หัวเบาชัด สวิงไวมาก รับลูกตบและดันหน้าเน็ตได้ทันใจ'],
-['Yonex','Nanoflare 700 Pro','speed',288,2,'4U, 5U',27,2,3,['Sonic Flare System','Isometric'],'สปีดที่ก้านกลาง ช่วยดีดลูกโดยไม่ต้องใช้แรงมาก เหมาะกับคนตีคู่ระดับทั่วไปถึงสูง'],
-['Yonex','Nanoflare Nextage','speed',287,3,'4U, 5U',27,2,2,['Sonic Flare System','Isometric'],'สปีดระดับกลาง น้ำหนักเบา ใช้ได้นานไม่ล้า'],
-['Yonex','Nanoflare 001 Ability','speed',285,1,'4U, 5U',24,1,1,['Isometric'],'ไม้เริ่มต้นหัวเบา ก้านอ่อน ราคาเข้าถึงง่าย'],
-['Yonex','Arcsaber 11 Pro','control',295,4,'3U, 4U',28,3,3,['Pocketing Booster','Namd','Isometric'],'เจ้าแห่งคอนโทรล ลูกจมเอ็นนาน ทำให้วางลูกได้แม่น ใช้ได้ทุกตำแหน่ง'],
-['Yonex','Arcsaber 7 Pro','control',294,1,'4U, 5U',27,2,3,['Pocketing Booster','Namd','Isometric'],'คอนโทรลแบบก้านอ่อน ลูกยิงไกลโดยใช้แรงน้อย ให้อภัยดี'],
-['Yonex','Arcsaber 11 Play','control',295,3,'4U',26,2,1,['Isometric'],'รุ่นประหยัดของ Arcsaber 11 รูปทรงและบาลานซ์ใกล้เคียง วัสดุถูกลง'],
-['Yonex','Voltric Z-Force II','attack',302,5,'3U, 4U',27,3,3,['Tri-Voltage System','Isometric'],'ไม้ในตำนานสายตบ หัวหนักและก้านแข็งมาก ยังมีคนตามหามือสอง',1],
-['Yonex','Duora 10','all',296,4,'3U, 4U',27,3,3,['Dual Optimum System','Isometric'],'หัวไม้สองหน้าต่างกัน ด้านหนึ่งทรงกล่องเพื่อแรงตีโฟร์แฮนด์ อีกด้านทรงลู่ลมเพื่อแบ็คแฮนด์',1],
-['Victor','Thruster Ryuga II','attack',302,4,'3U, 4U',30,3,3,['Free Core','Hard Cored Technology','Pyrofil'],'สายบุกของ Victor หัวหนักชัด ลูกตบดิ่งและหนัก รับความตึงเอ็นได้สูง'],
-['Victor','Thruster Ryuga Metallic','attack',302,4,'3U, 4U',30,3,3,['Free Core','Hard Cored Technology','Pyrofil'],'เวอร์ชันวัสดุใหม่ของ Ryuga เพิ่มความนิ่งของเฟรมตอนปะทะ'],
-['Victor','Thruster K Falcon','attack',300,3,'4U',30,2,2,['Free Core','Hard Cored Technology'],'หัวหนักที่ใช้ง่าย ก้านไม่แข็งเกิน นิยมมากในระดับเล่นประจำ'],
-['Victor','Auraspeed 90K II','speed',296,4,'3U, 4U',30,3,3,['Aero-Sword Frame','Free Core','Hard Cored Technology'],'สปีดที่หัวเริ่มมีน้ำหนัก ตีโต้เร็วได้และยังมีแรงตบ ไม้ยอดนิยมของคนตีคู่'],
-['Victor','Auraspeed 100X','speed',290,4,'4U',30,3,3,['Aero-Sword Frame','Free Core','Pyrofil'],'สปีดเต็มรูปแบบ เฟรมลู่ลม สวิงไวมาก'],
-['Victor','Jetspeed S 12 II','speed',287,4,'4U, 5U',30,3,3,['Aero-Sword Frame','Free Core','Hard Cored Technology'],'หัวเบา คล่องตัวมาก เหมาะกับคนเล่นหน้าเน็ตและป้องกันลูกตบ'],
-['Victor','Jetspeed S 10','speed',288,3,'4U',28,2,2,['Aero-Sword Frame','Free Core'],'สปีดราคากลาง ใช้งานง่าย'],
-['Victor','Brave Sword 12 SE','all',295,4,'3U, 4U',28,2,2,['Sword Frame','Free Core'],'ไม้คลาสสิกเฟรมทรงดาบ ลดแรงต้านลม สวิงไว ใช้ได้ทุกสถานการณ์'],
-['Victor','DriveX 10 Metallic','control',294,3,'4U',30,3,3,['Free Core','Hard Cored Technology','Pyrofil'],'คอนโทรลและออลราวด์ ลูกนิ่ง วางทิศทางได้แม่น'],
-['Victor','DriveX 9X','control',293,3,'4U',28,2,2,['Free Core','Hard Cored Technology'],'คอนโทรลระดับกลาง ฟีลนุ่ม เหมาะกับคนเล่นเดี่ยว'],
-['Li-Ning','Axforce 100','attack',302,4,'3U, 4U',30,3,3,['Dynamic-Optimum Frame','TB Nano','Aerotec Beam System'],'เรือธงสายบุกของ Li-Ning ตบหนัก ลูกดิ่ง ฟีลแน่น'],
-['Li-Ning','Axforce 90 Max','attack',304,4,'3U, 4U',30,3,3,['Dynamic-Optimum Frame','TB Nano'],'หัวหนักมาก ออกมาเป็นธีมเสือและมังกร เหมาะกับคนแรงแขนดี'],
-['Li-Ning','Axforce 80','attack',300,3,'4U',30,2,2,['Dynamic-Optimum Frame','TB Nano'],'สายบุกราคากลาง ก้านค่อนข้างแข็ง ใช้ง่ายกว่ารุ่นท็อป'],
-['Li-Ning','Halbertec 8000','all',295,3,'4U',30,2,3,['Dynamic-Optimum Frame','TB Nano'],'ออลราวด์ บุกได้ รับได้ ฟีลนุ่มแน่น ใช้ได้ทั้งเดี่ยวและคู่'],
-['Li-Ning','Halbertec 9000','control',296,4,'3U, 4U',30,3,3,['Dynamic-Optimum Frame','TB Nano'],'คอนโทรลรุ่นท็อป ลูกนิ่ง วางลูกหน้าเน็ตได้ละเอียด'],
-['Li-Ning','Aeronaut 9000C','attack',298,4,'3U, 4U',30,3,3,['Aerotec Beam System','TB Nano'],'C มาจาก Combat เฟรมแอโรผสมเฟรมกล่อง หัวหนักเล็กน้อย'],
-['Li-Ning','Aeronaut 9000I','all',294,4,'4U',30,3,3,['Aerotec Beam System','TB Nano'],'I มาจาก Instinct เน้นความคล่องตัว บาลานซ์เกือบกลาง'],
-['Li-Ning','Bladex 900','speed',290,4,'4U',30,3,3,['Dynamic-Optimum Frame','TB Nano'],'สปีดรุ่นท็อป ตีโต้เร็ว เฟรมบางลดแรงต้าน'],
-['Li-Ning','Bladex 800','speed',289,3,'4U',30,2,2,['Dynamic-Optimum Frame'],'สปีดระดับกลาง น้ำหนักเบาคล่องมือ'],
-['Li-Ning','Windstorm 72','speed',285,2,'6U (≈72 ก.)',30,1,2,['Wing Stabilizer','TB Nano'],'ไม้เบาพิเศษ เหวี่ยงง่ายมาก เหมาะกับผู้หญิง เด็ก และคนข้อมือไม่แข็งแรง'],
-['Li-Ning','Tectonic 7','all',297,3,'4U',30,2,2,['Dynamic-Optimum Frame'],'ออลราวด์ที่หัวค่อนมาทางหนัก ราคากลาง'],
+['Yonex','Astrox 100ZZ','attack',301,5,'3U, 4U',28,3,3,[...YA,'Energy Boost Cap Plus'],'หัวหนักคู่กับก้านแข็งมาก ลูกตบหนักและพุ่งลง ต้องมีความเร็วแขนและเทคนิคดี'],
+['Yonex','Astrox 100 Tour','attack',301,4,'4U',28,2,2,YA2,'โครงเดียวกับ 100ZZ ในวัสดุที่ถูกลง ก้านอ่อนลงเล็กน้อย'],
+['Yonex','Astrox 100 Game','attack',301,4,'4U',27,2,2,YA2,'รุ่นราคาย่อมเยาของตระกูล 100 ให้ฟีลหัวหนักใกล้เคียง'],
+['Yonex','Astrox 99 Pro','attack',303,4,'3U, 4U',28,3,3,[...YA,'Energy Boost Cap Plus'],'ไม้สายตบเต็มตัว หัวหนักชัด ลูกเคลียร์ถึงหลังคอร์ทง่าย'],
+['Yonex','Astrox 99 Tour','attack',303,4,'4U',28,2,2,YA2,'ฟีลแบบ 99 Pro ในราคาระดับกลาง'],
+['Yonex','Astrox 99 Game','attack',303,3,'4U',27,2,2,YA2,'หัวหนัก ก้านนุ่มลง ใช้ง่ายขึ้น'],
+['Yonex','Astrox 99 Play','attack',302,3,'4U',26,1,1,YI,'ทางเข้าตระกูล 99 สำหรับมือใหม่สายตบ'],
+['Yonex','Astrox 88D Pro','attack',302,4,'3U, 4U',28,3,3,YA,'สำหรับผู้เล่นคู่ตำแหน่งหลัง ตบซ้ำต่อเนื่องได้'],
+['Yonex','Astrox 88D Tour','attack',302,4,'4U',28,2,2,YA2,'88D ในราคากลาง'],
+['Yonex','Astrox 88D Game','attack',301,3,'4U',27,2,2,YA2,'88D ก้านนุ่มขึ้น'],
+['Yonex','Astrox 88D Play','attack',301,3,'4U',26,1,1,YI,'88D ราคาประหยัด'],
+['Yonex','Astrox 88S Pro','all',298,4,'3U, 4U',28,3,3,YA,'สำหรับคนเล่นหน้าเน็ตประเภทคู่ ขยับไวแต่ยังมีแรงกด'],
+['Yonex','Astrox 88S Tour','all',298,4,'4U',28,2,2,YA2,'88S ในราคากลาง'],
+['Yonex','Astrox 88S Game','all',297,3,'4U',27,2,2,YA2,'88S ก้านนุ่มขึ้น'],
+['Yonex','Astrox 88S Play','all',297,3,'4U',26,1,1,YI,'88S ราคาประหยัด'],
+['Yonex','Astrox 77 Pro','attack',300,2,'3U, 4U',28,2,3,YA,'พลังบุกแบบใช้ง่าย ก้านกลางช่วยดีดลูก'],
+['Yonex','Astrox 77 Tour','attack',300,2,'4U',28,2,2,YA2,'77 Pro ในราคากลาง'],
+['Yonex','Astrox 77 Play','attack',299,2,'4U',26,1,1,YI,'77 ราคาประหยัด'],
+['Yonex','Astrox 70','attack',300,2,'4U, 5U',28,2,2,YA2,'หัวหนัก ก้านกลาง น้ำหนักเบา'],
+['Yonex','Astrox 69','attack',299,2,'4U',27,2,2,YA2,'บุกแบบสบายแขน'],
+['Yonex','Astrox 66','all',297,2,'5U',28,2,2,YA2,'เบาและบาลานซ์ค่อนกลาง ตีโต้ได้ไว'],
+['Yonex','Astrox 55','attack',299,2,'5U',27,2,2,YA2,'หัวหนักในน้ำหนักเบามาก'],
+['Yonex','Astrox 22F','attack',302,1,'F (≈73 ก.)',24,1,2,YA2,'เบาพิเศษ หัวหนัก ด้ามยาวขึ้น ช่วยคนแรงน้อยให้ตีไกล'],
+['Yonex','Astrox 22LT','attack',302,1,'LT (≈77 ก.)',24,1,2,YA2,'ตระกูลเดียวกับ 22F น้ำหนักต่างกันเล็กน้อย'],
+['Yonex','Astrox 3 DG','attack',300,3,'4U',30,1,1,YI,'รุ่นประหยัด รับเอ็นตึงได้สูงกว่ารุ่นทั่วไป'],
+['Yonex','Astrox 2','attack',299,1,'4U',24,1,1,YI,'ไม้เริ่มต้นสายบุก'],
+['Yonex','Astrox Smash','attack',299,1,'5U',24,1,1,YI,'ไม้เบามากสำหรับมือใหม่'],
+['Yonex','Astrox Lite 27i','attack',298,2,'5U',26,1,1,YI,'ไม้ประหยัด เบา หัวหนักเล็กน้อย'],
+['Yonex','Astrox Nextage','attack',298,3,'4U',28,2,2,YA2,'หัวหนักแบบไม่สุด เหมาะกับคนเริ่มเล่นบุก'],
+['Yonex','Astrox 01 Ability','attack',296,1,'4U, 5U',25,1,1,YI,'ไม้เริ่มต้นสายบุก ราคาประหยัด'],
+['Yonex','Astrox 01 Clear','all',295,1,'4U, 5U',24,1,1,YI,'เริ่มต้น บาลานซ์ค่อนกลาง'],
+['Yonex','Astrox 01 Feel','all',294,1,'5U',24,1,1,YI,'เริ่มต้น เบามาก'],
+['Yonex','Nanoflare 1000Z','speed',289,5,'3U, 4U',28,3,3,YN,'สปีดที่แข็งสุดในตระกูล ลูกพุ่งแบนข้ามเน็ตเร็ว'],
+['Yonex','Nanoflare 1000 Tour','speed',289,4,'4U',28,2,2,YN2,'1000Z ในราคากลาง'],
+['Yonex','Nanoflare 1000 Game','speed',289,3,'4U',27,2,2,YN2,'1000 ก้านนุ่มขึ้น'],
+['Yonex','Nanoflare 1000 Play','speed',289,3,'4U',26,1,1,YI,'1000 ราคาประหยัด'],
+['Yonex','Nanoflare 800 Pro','speed',284,4,'4U, 5U',28,3,3,YN,'หัวเบาชัด สวิงไวมาก รับลูกตบดี'],
+['Yonex','Nanoflare 800 Game','speed',285,3,'4U',27,2,2,YN2,'800 ราคากลาง'],
+['Yonex','Nanoflare 800 Play','speed',285,3,'4U',26,1,1,YI,'800 ราคาประหยัด'],
+['Yonex','Nanoflare 700 Pro','speed',288,2,'4U, 5U',27,2,3,YN2,'สปีดก้านกลาง ดีดลูกโดยไม่ต้องใช้แรงมาก'],
+['Yonex','Nanoflare 700 Tour','speed',288,2,'4U',27,2,2,YN2,'700 ราคากลาง'],
+['Yonex','Nanoflare 700 Game','speed',288,2,'4U',26,2,2,YN2,'700 ก้านนุ่ม'],
+['Yonex','Nanoflare 700 Play','speed',288,2,'4U',26,1,1,YI,'700 ราคาประหยัด'],
+['Yonex','Nanoflare 555','speed',285,1,'5U',27,1,2,YN2,'เบามาก ก้านอ่อน ตีสบาย'],
+['Yonex','Nanoflare Nextage','speed',287,3,'4U, 5U',27,2,2,YN2,'สปีดระดับกลาง น้ำหนักเบา'],
+['Yonex','Nanoflare 380 Sharp','speed',286,3,'4U',26,1,1,YI,'สปีดราคาประหยัด ก้านค่อนข้างแข็ง'],
+['Yonex','Nanoflare 370 Speed','speed',286,2,'4U',26,1,1,YI,'สปีดราคาประหยัด'],
+['Yonex','Nanoflare 270 Speed','speed',287,2,'5U',25,1,1,YI,'สปีดเบา ราคาประหยัด'],
+['Yonex','Nanoflare 170 Light','speed',285,1,'5U',24,1,1,YI,'เบามาก สำหรับมือใหม่'],
+['Yonex','Nanoflare 001 Ability','speed',285,1,'4U, 5U',24,1,1,YI,'ไม้เริ่มต้นหัวเบา'],
+['Yonex','Nanoflare 001 Clear','speed',284,1,'5U',24,1,1,YI,'ไม้เริ่มต้นหัวเบา'],
+['Yonex','Nanoflare 001 Feel','speed',284,1,'5U',24,1,1,YI,'ไม้เริ่มต้นเบามาก'],
+['Yonex','Arcsaber 11 Pro','control',295,4,'3U, 4U',28,3,3,YC,'เจ้าแห่งคอนโทรล ลูกจมเอ็นนาน วางลูกแม่น'],
+['Yonex','Arcsaber 11 Tour','control',295,4,'4U',28,2,2,['Pocketing Booster','Isometric'],'11 Pro ในราคากลาง'],
+['Yonex','Arcsaber 11 Play','control',295,3,'4U',26,2,1,YI,'11 ราคาประหยัด'],
+['Yonex','Arcsaber 7 Pro','control',294,1,'4U, 5U',27,2,3,YC,'คอนโทรลแบบก้านอ่อน ใช้แรงน้อย'],
+['Yonex','Arcsaber 7 Tour','control',294,1,'4U',27,2,2,['Pocketing Booster','Isometric'],'7 Pro ในราคากลาง'],
+['Yonex','Arcsaber 7 Play','control',294,2,'4U',26,1,1,YI,'7 ราคาประหยัด'],
+['Yonex','Arcsaber 73 Light','control',294,1,'5U',24,1,1,YI,'คอนโทรลเบามาก สำหรับมือใหม่'],
+['Yonex','Arcsaber 11','control',293,4,'3U, 4U',28,3,3,['Sonic Metal','Isometric'],'รุ่นดั้งเดิมปี 2015 ไม้คอนโทรลยอดนิยมตลอดกาล',1],
+['Yonex','Arcsaber 10','control',292,3,'3U',27,3,3,['Isometric'],'ไม้คอนโทรลคลาสสิก',1],
+['Yonex','Arcsaber Z-Slash','control',293,4,'3U, 4U',28,3,3,['Isometric'],'ไม้คอนโทรลยุค 2010',1],
+['Yonex','Arcsaber FD','control',293,1,'3U, 4U',27,2,3,['Isometric'],'FD มาจาก Flex Drive ก้านอ่อนมาก',1],
+['Yonex','Duora 10','all',296,4,'3U, 4U',27,3,3,['Dual Optimum System','Isometric'],'หัวไม้สองหน้า ทรงกล่องด้านโฟร์แฮนด์ ทรงแอโรด้านแบ็คแฮนด์',1],
+['Yonex','Duora Z-Strike','attack',299,5,'3U',27,3,3,['Dual Optimum System','Isometric'],'Duora รุ่นแข็งมาก หัวหนัก',1],
+['Yonex','Duora 88','all',297,4,'3U, 4U',27,3,3,['Dual Optimum System','Isometric'],'Duora รุ่นท็อปรุ่นหลัง',1],
+['Yonex','Duora 77','all',297,3,'3U, 4U',27,2,2,['Dual Optimum System','Isometric'],'Duora ราคากลาง',1],
+['Yonex','Duora 7','all',296,3,'3U, 4U',27,2,2,['Dual Optimum System','Isometric'],'Duora รุ่นใช้ง่าย',1],
+['Yonex','Voltric Z-Force II','attack',302,5,'3U, 4U',27,3,3,['Tri-Voltage System','Isometric'],'ไม้ในตำนานสายตบ หัวหนักและก้านแข็งมาก',1],
+['Yonex','Voltric 80 E-tune','attack',301,4,'3U, 4U',27,3,3,['Tri-Voltage System','Isometric'],'ปรับฟีลด้วยฝาปิดก้นได้ (E-tune)',1],
+['Yonex','Voltric 70 E-tune','attack',300,3,'3U, 4U',27,2,2,['Tri-Voltage System','Isometric'],'Voltric ราคากลาง ปรับฟีลได้',1],
+['Yonex','Voltric 50 E-tune','attack',299,2,'4U',27,2,2,['Tri-Voltage System','Isometric'],'Voltric ก้านกลาง',1],
+['Yonex','Voltric FB','attack',298,2,'F (≈73 ก.)',27,2,2,['Tri-Voltage System','Isometric'],'Voltric น้ำหนักเบาพิเศษ',1],
+['Yonex','Voltric Lite','attack',298,2,'5U',24,1,1,['Isometric'],'Voltric รุ่นเบาราคาประหยัด',1],
+['Yonex','Nanoray Z-Speed','speed',288,5,'3U, 4U',27,3,3,['Aero Frame','Isometric'],'สร้างสถิติกินเนสส์ลูกตบ 493 กม./ชม. ในปี 2013',1],
+['Yonex','Nanoray 900','speed',287,4,'3U, 4U',27,3,3,['Aero Frame','Isometric'],'สปีดยุคก่อน Nanoflare',1],
+['Yonex','Nanoray 800','speed',290,4,'3U',27,3,3,['Aero Frame','Isometric'],'สปีดก้านแข็งยุคก่อน',1],
+['Yonex','Nanoray Glanz','speed',288,4,'3U, 4U',27,3,3,['Isometric'],'สปีดก้านแข็ง หน้าไม้ใหญ่',1],
+['Yonex','Nanoray 10F','speed',288,2,'F (≈73 ก.)',27,2,2,['Isometric'],'Nanoray เบาพิเศษ',1],
+['Yonex','Nanoray Light 18i','speed',285,1,'5U',24,1,1,YI,'ไม้เริ่มต้นเบามาก หาซื้อง่าย'],
+['Yonex','GR 303','all',292,2,'≈95 ก.',20,1,1,['เฟรมอะลูมิเนียม'],'ไม้อะลูมิเนียมสำหรับเด็กและผู้เริ่มเล่น ทนต่อการกระแทก'],
+['Victor','Thruster Ryuga II','attack',302,4,'3U, 4U',30,3,3,VT,'สายบุกของ Victor หัวหนักชัด ลูกตบดิ่ง'],
+['Victor','Thruster Ryuga II Pro','attack',303,5,'3U, 4U',30,3,3,VT,'Ryuga II ที่แข็งขึ้น สำหรับคนแรงแขนมาก'],
+['Victor','Thruster Ryuga Metallic','attack',302,4,'3U, 4U',30,3,3,VT,'Ryuga วัสดุใหม่ เฟรมนิ่งตอนปะทะ'],
+['Victor','Thruster Ryuga','attack',301,4,'3U, 4U',30,3,3,VT,'Ryuga รุ่นแรก',1],
+['Victor','Thruster F Claw','attack',302,4,'3U, 4U',30,3,3,VT,'หัวหนัก ฟีลแน่น ตบหนัก'],
+['Victor','Thruster K Falcon','attack',300,3,'4U',30,2,2,VT2,'หัวหนักที่ใช้ง่าย นิยมในระดับเล่นประจำ'],
+['Victor','Thruster K Hawk','attack',299,3,'4U',30,2,2,VT2,'หัวหนักราคากลาง'],
+['Victor','Thruster K Onigiri','attack',300,3,'4U',30,2,2,VT2,'หัวหนักราคากลาง ลวดลายเฉพาะตัว'],
+['Victor','Thruster TTY','attack',299,3,'4U',30,3,3,VT,'รุ่นที่ออกร่วมกับไต้จื่ออิง',1],
+['Victor','Thruster K 9900','attack',301,4,'3U',30,3,3,VT2,'Thruster ยุคก่อน',1],
+['Victor','Auraspeed 100X','speed',290,4,'4U',30,3,3,['Aero-Sword Frame','Free Core','Pyrofil'],'สปีดเต็มรูปแบบ เฟรมลู่ลม'],
+['Victor','Auraspeed 90K II','speed',296,4,'3U, 4U',30,3,3,VS,'สปีดที่หัวมีน้ำหนัก ตีโต้ไวและยังตบได้'],
+['Victor','Auraspeed 90K','speed',296,4,'3U, 4U',30,3,3,VS,'รุ่นแรกของ 90K',1],
+['Victor','Auraspeed 90F','speed',293,3,'4U',30,2,3,VS,'Auraspeed ก้านนุ่มกว่า 90K'],
+['Victor','Auraspeed 90S','speed',291,4,'4U',30,3,3,VS,'Auraspeed หัวเบากว่า 90K'],
+['Victor','Auraspeed 80X','speed',292,3,'4U',30,2,2,VS,'Auraspeed ราคากลาง'],
+['Victor','Jetspeed S 12 II','speed',287,4,'4U, 5U',30,3,3,VS,'หัวเบา คล่องตัวมาก เหมาะเล่นหน้าเน็ต'],
+['Victor','Jetspeed S 12','speed',287,4,'4U',30,3,3,VS,'Jetspeed รุ่นแรก',1],
+['Victor','Jetspeed S 10','speed',288,3,'4U',28,2,2,['Aero-Sword Frame','Free Core'],'สปีดราคากลาง'],
+['Victor','DriveX 10 Metallic','control',294,3,'4U',30,3,3,VT,'คอนโทรลและออลราวด์ ลูกนิ่ง'],
+['Victor','DriveX 9X','control',293,3,'4U',28,2,2,VT2,'คอนโทรลระดับกลาง ฟีลนุ่ม'],
+['Victor','DriveX 7SP','control',293,3,'4U',28,2,2,VT2,'คอนโทรลราคากลาง'],
+['Victor','Brave Sword 12 SE','all',295,4,'3U, 4U',28,2,2,['Sword Frame','Free Core'],'เฟรมทรงดาบ สวิงไว ใช้ได้ทุกสถานการณ์'],
+['Victor','Brave Sword 12','all',295,4,'3U, 4U',28,3,3,['Sword Frame','Free Core'],'ไม้คลาสสิกรุ่นดั้งเดิม',1],
+['Victor','HyperNano X 900','all',296,4,'3U, 4U',30,3,3,['Free Core'],'ไม้ระดับท็อปยุคก่อน',1],
+['Victor','Meteor X 80','all',297,3,'4U',28,2,2,['Free Core'],'ออลราวด์ยุคก่อน',1],
+['Victor','Challenger 9500','all',293,2,'4U',24,1,1,['Carbon'],'ไม้เริ่มต้นราคาประหยัด'],
+['Li-Ning','Axforce 100','attack',302,4,'3U, 4U',30,3,3,[...LT,'Aerotec Beam System'],'เรือธงสายบุก ตบหนัก ลูกดิ่ง'],
+['Li-Ning','Axforce 90 Tiger Max','attack',304,4,'3U, 4U',30,3,3,LT,'หัวหนักมาก ธีมเสือ'],
+['Li-Ning','Axforce 90 Dragon Max','attack',304,4,'3U, 4U',30,3,3,LT,'หัวหนักมาก ธีมมังกร'],
+['Li-Ning','Axforce 80','attack',300,3,'4U',30,2,2,LT,'บุกราคากลาง'],
+['Li-Ning','Axforce 70','attack',300,3,'4U',30,2,2,LT,'บุกราคากลาง ฟีลนุ่มกว่า 80'],
+['Li-Ning','Axforce 60','attack',299,3,'4U',30,2,2,LT,'บุกราคากลาง'],
+['Li-Ning','Axforce 50','attack',299,3,'4U',30,2,2,LT,'บุกราคาคุ้ม'],
+['Li-Ning','Axforce 40','attack',298,2,'5U',28,1,1,['Dynamic-Optimum Frame'],'บุกราคาประหยัด'],
+['Li-Ning','Axforce 20','attack',298,2,'5U',28,1,1,['Dynamic-Optimum Frame'],'บุกสำหรับมือใหม่'],
+['Li-Ning','Axforce Cannon','attack',299,3,'4U',30,1,1,['Dynamic-Optimum Frame'],'หัวหนักราคาประหยัด'],
+['Li-Ning','Aeronaut 9000C','attack',298,4,'3U, 4U',30,3,3,LA,'Combat เฟรมแอโรผสมกล่อง หัวหนักเล็กน้อย'],
+['Li-Ning','Aeronaut 9000I','all',294,4,'4U',30,3,3,LA,'Instinct เน้นความคล่องตัว'],
+['Li-Ning','Aeronaut 7000C','attack',298,3,'4U',30,2,2,LA,'Combat ราคากลาง'],
+['Li-Ning','Aeronaut 7000I','all',293,3,'4U',30,2,2,LA,'Instinct ราคากลาง'],
+['Li-Ning','Halbertec 9000','control',296,4,'3U, 4U',30,3,3,LT,'คอนโทรลรุ่นท็อป วางลูกละเอียด'],
+['Li-Ning','Halbertec 8000','all',295,3,'4U',30,2,3,LT,'ออลราวด์ บุกได้รับได้'],
+['Li-Ning','Halbertec 7000','all',295,3,'4U',30,2,2,LT,'ออลราวด์ราคากลาง'],
+['Li-Ning','Halbertec 5000','all',295,3,'4U',30,2,2,LT,'ออลราวด์ราคาคุ้ม'],
+['Li-Ning','Halbertec 3000','all',294,2,'5U',28,1,1,['Dynamic-Optimum Frame'],'ออลราวด์สำหรับมือใหม่'],
+['Li-Ning','Bladex 900 Moon Max','speed',290,4,'4U',30,3,3,LT,'สปีดรุ่นท็อป เวอร์ชันพระจันทร์'],
+['Li-Ning','Bladex 900 Sun Max','speed',292,4,'4U',30,3,3,LT,'สปีดรุ่นท็อป หัวมีน้ำหนักกว่า Moon'],
+['Li-Ning','Bladex 800','speed',289,3,'4U',30,2,2,['Dynamic-Optimum Frame'],'สปีดระดับกลาง'],
+['Li-Ning','Bladex 700','speed',289,3,'4U',30,2,2,['Dynamic-Optimum Frame'],'สปีดราคาคุ้ม'],
+['Li-Ning','Windstorm 72','speed',285,2,'6U (≈72 ก.)',30,1,2,['Wing Stabilizer','TB Nano'],'ไม้เบาพิเศษ เหวี่ยงง่ายมาก'],
+['Li-Ning','Windstorm 74','speed',286,2,'6U (≈74 ก.)',30,1,2,['Wing Stabilizer','TB Nano'],'เบาพิเศษ หนักกว่า 72 เล็กน้อย'],
+['Li-Ning','Windstorm 78','speed',287,2,'5U (≈78 ก.)',30,1,2,['Wing Stabilizer'],'เบา ตีนิ่งกว่า 72'],
+['Li-Ning','Tectonic 9','attack',298,4,'4U',30,3,3,LT,'บุกและออลราวด์รุ่นท็อป'],
+['Li-Ning','Tectonic 7','all',297,3,'4U',30,2,2,['Dynamic-Optimum Frame'],'ออลราวด์ค่อนหัวหนัก'],
+['Li-Ning','Turbo Charging 75','all',296,3,'4U',30,2,2,['TB Nano'],'ออลราวด์ยุคก่อน',1],
+['Li-Ning','3D Calibar 900','attack',298,4,'3U, 4U',30,3,3,['3D Calibar Frame'],'เฟรมมีครีบลดแรงต้านลม',1],
 ['Li-Ning','N9 II','attack',300,4,'3U',30,3,3,['Wing Stabilizer'],'ไม้ตำนานยุคต้น 2010 สายตบหนัก',1],
-['Mizuno','Fortius 10 Power','attack',300,4,'3U, 4U',30,3,3,['คาร์บอนโมดูลัสสูง'],'สายบุกของ Mizuno ฟีลแน่นแบบญี่ปุ่น ลูกตบหนัก'],
-['Mizuno','Fortius 10 Quick','speed',291,4,'4U',30,3,3,['คาร์บอนโมดูลัสสูง'],'คู่แฝดฝั่งสปีด สวิงไว ตีโต้เร็ว'],
-['Apacs','Z-Ziggler','attack',302,4,'4U',35,2,1,['Nano Fusion'],'หัวหนักงบประหยัด ขึ้นเอ็นได้ตึงถึง 35 ปอนด์ เป็นไม้แรก ๆ ของหลายคนที่อยากลองตบหนัก'],
-['Apacs','Feather Weight 55','speed',286,3,'≈55 ก.',30,2,1,['Nano Fusion'],'หนึ่งในไม้ที่เบาที่สุดในตลาด สวิงแทบไม่รู้สึกถึงน้ำหนัก'],
-['Apacs','Nano Fusion Speed 722','speed',288,3,'5U',30,1,1,['Nano Fusion'],'สปีดราคาประหยัด เหมาะกับมือใหม่ที่ชอบตีเร็ว'],
-['Kumpoo','Power Control K520 Pro','all',295,3,'4U',28,1,1,['Carbon Graphite'],'ไม้ราคาประหยัดยอดนิยม บาลานซ์กลาง ใช้งานง่าย'],
-['Babolat','Satelite Gravity 74','speed',286,3,'6U (≈74 ก.)',28,2,2,['Hydro Bars','Carbon'],'ไม้เบามาก หัวเบา สวิงไว ใช้นานไม่ล้า'],
-['Babolat','X-Feel Origin','all',295,2,'4U',26,1,2,['Carbon'],'ออลราวด์ใช้ง่าย ก้านค่อนข้างนุ่ม เหมาะกับคนเริ่มเล่นจริงจัง']
+['Li-Ning','N7 II','attack',298,4,'3U',30,3,3,['Wing Stabilizer'],'ไม้ตำนาน ฟีลแน่น',1],
+['Li-Ning','N90 III','attack',300,4,'3U',30,3,3,['Wing Stabilizer'],'ไม้ระดับท็อปยุคโอลิมปิก 2012',1],
+['Mizuno','Fortius 10 Power','attack',300,4,'3U, 4U',30,3,3,['คาร์บอนโมดูลัสสูง'],'สายบุก ฟีลแน่นแบบญี่ปุ่น'],
+['Mizuno','Fortius 10 Quick','speed',291,4,'4U',30,3,3,['คาร์บอนโมดูลัสสูง'],'คู่แฝดฝั่งสปีด สวิงไว'],
+['Mizuno','Altius 01 Feel','speed',289,2,'4U',28,2,2,['คาร์บอนโมดูลัสสูง'],'ตีสบาย ก้านกลาง'],
+['Apacs','Z-Ziggler','attack',302,4,'4U',35,2,1,['Nano Fusion'],'หัวหนักงบประหยัด ขึ้นเอ็นได้ถึง 35 ปอนด์'],
+['Apacs','Ziggler LHI Pro','attack',301,4,'4U',35,2,1,['Nano Fusion'],'Ziggler รุ่นปรับปรุง'],
+['Apacs','Nano 9900','attack',299,4,'4U',35,2,1,['Nano Fusion'],'บุกราคาประหยัด'],
+['Apacs','Lethal 8','attack',300,4,'4U',35,2,1,['Nano Fusion'],'หัวหนักราคาประหยัด'],
+['Apacs','Edge Saber 10','all',297,4,'4U',35,2,1,['Nano Fusion'],'ออลราวด์ รับเอ็นตึงสูง'],
+['Apacs','Virtuoso Pro','all',296,4,'4U',35,2,1,['Nano Fusion'],'ออลราวด์ราคาคุ้ม'],
+['Apacs','Feather Weight 55','speed',286,3,'≈55 ก.',30,2,1,['Nano Fusion'],'หนึ่งในไม้ที่เบาที่สุดในตลาด'],
+['Apacs','Feather Weight X','speed',287,3,'8U',30,2,1,['Nano Fusion'],'ตระกูลไม้เบาพิเศษ'],
+['Apacs','Nano Fusion Speed 722','speed',288,3,'5U',30,1,1,['Nano Fusion'],'สปีดราคาประหยัด'],
+['Kumpoo','Power Control K520 Pro','all',295,3,'4U',28,1,1,['Carbon Graphite'],'ไม้ราคาประหยัดยอดนิยม ใช้ง่าย'],
+['Kumpoo','Power Control K520','all',295,3,'4U',28,1,1,['Carbon Graphite'],'รุ่นมาตรฐานของ K520'],
+['Babolat','Satelite Gravity 74','speed',286,3,'6U (≈74 ก.)',28,2,2,['Hydro Bars','Carbon'],'ไม้เบามาก หัวเบา'],
+['Babolat','Satelite Origin','speed',290,3,'4U',28,2,2,['Carbon'],'Satelite รุ่นมาตรฐาน'],
+['Babolat','X-Feel Origin','all',295,2,'4U',26,1,2,['Carbon'],'ออลราวด์ใช้ง่าย ก้านนุ่ม'],
+['Babolat','X-Feel Essential','all',295,2,'4U',24,1,1,['Carbon'],'ออลราวด์ราคาประหยัด'],
+['Carlton','Vapour Trail Tour','speed',293,4,'4U',28,3,2,['Carbon'],'เฟรมบางลู่ลม แบรนด์อังกฤษ'],
+['Carlton','Kinesis XT','all',297,3,'4U',26,2,1,['Carbon'],'ออลราวด์ราคาคุ้ม'],
+['Wilson','Fierce series','all',297,3,'4U',26,1,1,['Carbon'],'ไม้ทั่วไปของแบรนด์สหรัฐฯ'],
+['Wilson','Recon series','speed',290,3,'4U',26,1,1,['Carbon'],'ไม้หัวเบาใช้งานทั่วไป'],
+['Ashaway','Phantom X-Fire','speed',289,4,'5U',30,2,2,['Carbon'],'ไม้เบาจากแบรนด์เอ็น Ashaway'],
+['Gosen','Gungnir series','attack',298,4,'4U',30,2,2,['Carbon'],'ไม้ญี่ปุ่นจากแบรนด์เอ็น Gosen'],
+['Adidas','Spieler series','all',295,3,'4U',28,2,2,['Carbon'],'ไม้แบดมินตันของ Adidas']
 ];
 const RK=R.map((r,i)=>({id:i,b:r[0],n:r[1],s:r[2],bp:r[3],fx:r[4],w:r[5],t:r[6],lv:r[7],tr:r[8],tech:r[9],d:r[10],old:!!r[11],c:bc(r[3])}));
 
@@ -626,7 +756,12 @@ const BR=[
 ['Mizuno','ญี่ปุ่น · ก่อตั้ง 1906','แบรนด์กีฬาเก่าแก่ เด่นทั้งไม้และรองเท้าแบด',[['Fortius','ไม้ระดับท็อป'],['Wave Fang / Wave Claw','รองเท้า']]],
 ['Apacs','มาเลเซีย','ไม้ราคาประหยัด รับเอ็นตึงได้สูงมาก นิยมในเอเชียตะวันออกเฉียงใต้',[['Z-Ziggler','บุกงบน้อย'],['Feather Weight','ไม้เบาพิเศษ']]],
 ['Kumpoo','จีน','แบรนด์ราคาจับต้องได้ที่เริ่มมีนักกีฬาอาชีพใช้',[['Power Control','ไม้ยอดนิยม']]],
-['Babolat','ฝรั่งเศส · ก่อตั้ง 1875','เริ่มจากการทำเอ็นธรรมชาติ ปัจจุบันทำไม้ทั้งเทนนิสและแบดมินตัน',[['Satelite','ไม้เบา'],['X-Feel','ใช้งานทั่วไป']]]
+['Babolat','ฝรั่งเศส · ก่อตั้ง 1875','เริ่มจากการทำเอ็นธรรมชาติ ปัจจุบันทำไม้ทั้งเทนนิสและแบดมินตัน',[['Satelite','ไม้เบา'],['X-Feel','ใช้งานทั่วไป']]],
+['Carlton','อังกฤษ','แบรนด์แบดมินตันเก่าแก่ของอังกฤษ พบมากในยุโรป',[['Vapour Trail','สปีด เฟรมบาง'],['Kinesis','ใช้งานทั่วไป']]],
+['Wilson','สหรัฐอเมริกา','แบรนด์กีฬาไม้แร็กเก็ต มีไม้แบดระดับใช้งานทั่วไป',[['Fierce','ออลราวด์'],['Recon','หัวเบา']]],
+['Ashaway','สหรัฐอเมริกา','ดังจากเอ็น Zymax และทำไม้ด้วย',[['Phantom','ไม้เบา']]],
+['Gosen','ญี่ปุ่น','ดังจากเอ็นและอุปกรณ์ขึ้นเอ็น',[['Gungnir','ไม้ระดับกลาง']]],
+['Adidas','เยอรมนี','แบรนด์กีฬาที่มีไลน์แบดมินตันครบทั้งไม้ รองเท้า และเสื้อผ้า',[['Spieler','ไม้แบด']]]
 ];
 
 const TE=[
@@ -761,7 +896,7 @@ function card(r){
   <div class="top"><span>${esc(r.b)}</span><span class="st" style="--c:${ST[r.s].c}">${ST[r.s].t}</span></div>
   <h3>${esc(r.n)}</h3>${r.old?'<span class="leg">รุ่นในตำนาน เลิกผลิตแล้ว</span>':''}
   <div class="gauge" title="จุดบาลานซ์ ${r.bp} มม."><div class="tk"></div><div class="pt" style="left:${pct(r.bp)}%"></div></div>
-  <div class="gl"><span>หัวเบา</span><span><b>${r.bp} มม.</b> · ${BCT[r.c]}</span><span>หัวหนัก</span></div>
+  <div class="gl"><span>หัวเบา</span><span><b>≈${r.bp} มม.</b> · ${BCT[r.c]}</span><span>หัวหนัก</span></div>
   <div class="sp">
     <div><small>ก้าน</small><b>${dots(r.fx)}${FX[r.fx]}</b></div>
     <div><small>น้ำหนัก</small><b>${esc(r.w)}</b></div>
@@ -795,10 +930,12 @@ function renderFilters(){
   chips($('fLv'),'lv',[['all','ทุกระดับ'],['1','มือใหม่'],['2','ทั่วไป'],['3','ขั้นสูง']]);
 }
 
+let show=36;
 function renderList(){
   const L=filtered();
   $('count').innerHTML=`แสดง <b>${L.length}</b> จาก ${RK.length} รุ่น`;
-  $('list').innerHTML=L.length?L.map(card).join(''):'<div class="empty">ไม่พบไม้ที่ตรงเงื่อนไข ลองล้างตัวกรองบางอย่าง</div>';
+  $('list').innerHTML=L.length?L.slice(0,show).map(card).join(''):'<div class="empty">ไม่พบไม้ที่ตรงเงื่อนไข ลองล้างตัวกรองบางอย่าง</div>';
+  const m=$('more');m.hidden=L.length<=show;m.textContent=`แสดงเพิ่มอีก ${Math.min(36,L.length-show)} รุ่น (เหลือ ${L.length-show})`;
 }
 
 function renderCmp(){
@@ -893,12 +1030,13 @@ function start(d){
   $('qLv').value=S.quiz.lv;$('qSt').value=S.quiz.st;$('qFm').value=S.quiz.fm;$('qPw').value=S.quiz.pw;
   setBp(S.bp,false);renderList();renderCmp();quiz();
 
+  $('more').addEventListener('click',()=>{show+=36;renderList()});
   $('bpr').addEventListener('input',e=>{setBp(+e.target.value,true);save()});
-  $('q').addEventListener('input',e=>{S.q=e.target.value;renderList();save()});
+  $('q').addEventListener('input',e=>{S.q=e.target.value;show=36;renderList();save()});
   $('sort').addEventListener('change',e=>{S.sort=e.target.value;renderList();save()});
   document.addEventListener('click',e=>{
     const c=e.target.closest('[data-k]');
-    if(c){S[c.dataset.k]=c.dataset.v;if(c.dataset.k==='tb')renderTech();else{renderFilters();renderList()}save();return}
+    if(c){S[c.dataset.k]=c.dataset.v;show=36;if(c.dataset.k==='tb')renderTech();else{renderFilters();renderList()}save();return}
     const b=e.target.closest('.cmpb');if(b){toggleCmp(+b.dataset.id);return}
     const a=e.target.closest('[data-add]');if(a){toggleCmp(+a.dataset.add);return}
     const x=e.target.closest('[data-rm]');if(x){toggleCmp(+x.dataset.rm)}
