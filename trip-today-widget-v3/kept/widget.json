@@ -1,0 +1,38 @@
+{
+ "skill": "6b450466.6a965032",
+ "harness": "1.1",
+ "name": "วันนี้ไปไหน",
+ "prompt": "วิดเจ็ตตารางการเดินทางในต่างประเทศ ส่งรูปแผนการเดินทางลงให้แล้วมันก็จะบันทึกให้ ดูตามเวลาตอนนี้แล้วแสดงว่าวันนี้เราจะไปที่ไหน ไปตรงไหนบ้าง แค่นั้น และมีสภาพอากาศของวันนั้น",
+ "look": {
+  "level": 4,
+  "style": "Weather window",
+  "idea": "Where I go now or next, under today's sky",
+  "hero": "The stop now or next, with its time",
+  "verdict": "Now / Next",
+  "archetype": "color-coded list",
+  "palette": "the day's sky: 1 deep color by weather and hour, its rain, snow, fog, clouds, sun rays or stars drawn faintly across; white ink, sun-yellow accent, a colored icon for each kind of stop on a route line",
+  "type": "rounded"
+ },
+ "hosts": ["api.open-meteo.com"],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "feed": true,
+ "updates": [
+  {
+   "kind": "chat",
+   "origin": "asked",
+   "words": "ส่งรูปแผนการเดินทางลงให้แล้วมันก็จะบันทึกให้"
+  },
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  },
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 60
+  }
+ ]
+}
