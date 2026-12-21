@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>คู่มืออุปกรณ์แบดมินตัน</title>
+<meta name="claude:search" content="เว็บคู่มืออุปกรณ์แบดมินตันภาษาไทยแบบครบ: คลังไม้แบดทุกแบรนด์ กรองตามสปีด บุก คอนโทรล ออลราวด์ และจุดบาลานซ์ พร้อมเทคโนโลยี ก้าน น้ำหนัก และเครื่องมือเปรียบเทียบ ยังมีลูกแบด เอ็น รองเท้า กริป กระเป๋า ขนาดคอร์ท และแบบทดสอบเลือกไม้ หน้าตาเป็นพื้นสีน้ำเงินคอร์ทพร้อมภาพไม้แบดที่ลากดูจุดบาลานซ์ได้ คล้ายแคตตาล็อกร้านกีฬาหรือสเปกชีตไม้แบดมินตัน">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0a1030);--ink:light-dark(#0b1433,#eef1ff);--mut:light-dark(#4a5478,#aab2da);
+--court:light-dark(#1f3fd1,#13238a);--court2:light-dark(#1733b4,#0e1b6e);--tint:light-dark(#eef1ff,#111a4a);
+--card:light-dark(#ffffff,#121b52);--line:light-dark(#d8ddf4,#27316e);--acc:light-dark(#f24822,#ff6d4a);
+--sp:light-dark(#0284c7,#38bdf8);--at:light-dark(#e23b17,#ff6d4a);--co:light-dark(#5b3fe0,#a593ff);--al:light-dark(#b07800,#f5c242);
+--hd:'Kanit','IBM Plex Sans Thai',system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 'IBM Plex Sans Thai',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:var(--hd);line-height:1.1;margin:0;font-weight:600}
+h2{font-size:clamp(30px,4.4vw,48px);margin-bottom:10px}
+h3{font-size:21px}
+p{margin:0 0 12px}
+a{color:inherit}
+img,svg{max-width:100%}
+button,select,input{font:inherit;font-size:16px;color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.band{padding-block:clamp(36px,5vw,76px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:18px;color:var(--mut);max-width:66ch;margin-bottom:26px}
+.scroll{overflow-x:auto}
+.tint{background:var(--tint)}
+.blue{background:var(--court);color:#fff}
+.blue .lead{color:#d6ddff}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:var(--court2);color:#fff;border-bottom:1px solid #ffffff22}
+nav .in{display:flex;gap:4px;align-items:center;max-width:1240px;margin:0 auto;padding:0 max(5vw,16px) 0 max(5vw,16px);overflow-x:auto;scrollbar-width:none}
+nav b{font-family:var(--hd);font-weight:600;font-size:18px;margin-right:14px;flex:none;display:flex;align-items:center;gap:8px}
+nav a{flex:none;text-decoration:none;padding:14px 12px;font-size:15px;color:#dfe5ff;border-bottom:3px solid transparent}
+nav a:hover{color:#fff;border-color:var(--acc)}
+
+/* hero */
+.hero{background:var(--court);color:#fff;position:relative;overflow:hidden;padding-bottom:28px}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;
+background:linear-gradient(#ffffff2a,#ffffff2a) 0 34%/100% 3px no-repeat,linear-gradient(#ffffff2a,#ffffff2a) 50% 0/3px 34% no-repeat,linear-gradient(#ffffff1c,#ffffff1c) 0 88%/100% 3px no-repeat,linear-gradient(90deg,transparent 7%,#ffffff1c 7%,#ffffff1c calc(7% + 3px),transparent calc(7% + 3px),transparent 93%,#ffffff1c 93%,#ffffff1c calc(93% + 3px),transparent calc(93% + 3px))}
+.hero .wrap{position:relative}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:end}
+.hero h1{font-size:clamp(38px,6vw,64px);line-height:1.05;font-weight:700}
+.hero p.sub{font-size:18px;color:#dce3ff;max-width:56ch;margin:16px 0 0}
+.stats{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:flex-end}
+.stats div{font-size:14px;color:#cfd8ff}
+.stats strong{display:block;font-family:var(--hd);font-size:clamp(30px,4vw,44px);color:#fff;line-height:1;font-weight:600}
+.stage{margin-top:22px;background:#0b1a7a40;border-radius:22px;padding:10px 10px 18px;border:1px solid #ffffff26}
+.stage svg{display:block;width:100%;height:auto}
+.wob{animation:wob .7s ease-out}
+@keyframes wob{0%{transform:rotate(-2.2deg)}35%{transform:rotate(1.4deg)}65%{transform:rotate(-.6deg)}100%{transform:rotate(0)}}
+.ctrl{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px 30px;align-items:center;padding:6px 14px 0}
+.ctrl label{font-size:15px;color:#dce3ff;display:block;margin-bottom:6px}
+input[type=range]{width:100%;accent-color:var(--acc);height:44px;margin:0}
+.read{display:flex;gap:16px;align-items:baseline;flex-wrap:wrap}
+.read .mm{font-family:var(--hd);font-size:44px;line-height:1;font-weight:600}
+.read .cls{font-family:var(--hd);font-size:22px;padding:4px 14px;border-radius:99px;background:#fff;color:var(--court2)}
+.read p{flex-basis:100%;margin:8px 0 0;color:#dce3ff;font-size:15.5px}
+.near{font-size:14px;color:#cfd8ff;margin-top:6px}
+.near span{display:inline-block;background:#ffffff1f;border-radius:99px;padding:2px 10px;margin:4px 4px 0 0;color:#fff}
+
+/* anatomy & guides */
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.tint .panel{border-color:transparent}
+.panel h3{margin-bottom:10px}
+.panel p:last-child{margin-bottom:0}
+.small{font-size:14px;color:var(--mut)}
+.rows{display:grid;gap:8px;margin:6px 0 4px}
+.row{display:grid;grid-template-columns:7.5em minmax(0,1fr) 6.5em;gap:10px;align-items:center;font-size:15px}
+.row .tr{height:12px;background:var(--tint);border-radius:9px;overflow:hidden}
+.panel .row .tr{background:light-dark(#e9edfc,#0c1440)}
+.row .tr i{display:block;height:100%;border-radius:9px;background:var(--court)}
+.row b{font-weight:600}
+.row em{font-style:normal;color:var(--mut);text-align:end;font-size:14px}
+.zone{display:flex;height:54px;border-radius:14px;overflow:hidden;font-family:var(--hd);font-size:15px;color:#fff;margin:10px 0 6px}
+.zone div{display:grid;place-content:center;text-align:center;line-height:1.2;padding:0 6px}
+.zone small{font-family:'IBM Plex Sans Thai';font-size:13px;opacity:.9}
+.terms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+.terms div{border-top:3px solid var(--c);padding-top:10px}
+.terms h4{font-size:19px;color:var(--c)}
+.parts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 22px;margin-top:20px}
+.parts div h4{font-size:17px;margin-bottom:4px}
+.parts div p{font-size:15px;color:var(--mut);margin:0}
+.parts span{display:inline-grid;place-content:center;width:26px;height:26px;border-radius:50%;background:var(--acc);color:#fff;font-size:13px;font-weight:600;margin-right:8px;vertical-align:2px;font-family:var(--hd)}
+
+/* rackets */
+.filters{display:grid;gap:12px;margin-bottom:18px}
+.frow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.frow>span{font-size:14px;color:var(--mut);width:5.5em;flex:none}
+.chip{min-height:40px;padding:6px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--card);cursor:pointer;font-size:15px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.search{display:flex;gap:10px;flex-wrap:wrap}
+.search input,.search select,.quiz select{min-height:46px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);padding:8px 14px}
+.search input{flex:1 1 260px}
+.count{font-size:15px;color:var(--mut);margin:4px 0 14px}
+.count b{color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px}
+.rk{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:10px;position:relative}
+.rk .top{display:flex;justify-content:space-between;gap:8px;align-items:center;font-size:14px;color:var(--mut)}
+.st{font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;color:#fff;background:var(--c)}
+.rk h3{font-size:23px}
+.rk .leg{font-size:13px;color:var(--acc);font-weight:600}
+.gauge{position:relative;height:30px;margin-top:4px}
+.gauge .tk{position:absolute;left:0;right:0;top:12px;height:8px;border-radius:6px;background:linear-gradient(90deg,var(--sp) 0 50%,var(--al) 50% 67.5%,var(--at) 67.5%);opacity:.3}
+.gauge .pt{position:absolute;top:6px;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:var(--ink);border:3px solid var(--card);box-shadow:0 0 0 2px var(--ink)}
+.gl{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mut);margin-top:-2px}
+.sp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px;font-size:14.5px;margin:4px 0}
+.sp div{display:flex;flex-direction:column}
+.sp small{font-size:13px;color:var(--mut)}
+.sp b{font-weight:600}
+.dots{display:inline-flex;gap:3px;vertical-align:middle;margin-right:6px}
+.dots i{width:12px;height:6px;border-radius:3px;background:var(--line)}
+.dots i.on{background:var(--ink)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:13px;padding:2px 9px;border-radius:7px;background:var(--tint);color:var(--ink)}
+.rk p{font-size:15px;color:var(--mut);margin:0}
+.rk .cmpb{margin-top:auto;min-height:44px;border-radius:12px;border:1.5px dashed var(--line);background:none;cursor:pointer;font-size:15px}
+.rk .cmpb[aria-pressed=true]{border-style:solid;border-color:var(--acc);color:var(--acc);font-weight:600}
+.empty{padding:40px;text-align:center;color:var(--mut);border:1.5px dashed var(--line);border-radius:18px}
+
+/* compare */
+.cmp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.cc{background:var(--card);border-radius:18px;padding:20px;border:1px solid var(--line)}
+.cc h3{font-size:22px;margin:4px 0 12px}
+.cc .x{float:right;min-height:36px;min-width:36px;border-radius:10px;border:1px solid var(--line);background:none;cursor:pointer}
+.mx{margin:12px 0}
+.mx small{display:flex;justify-content:space-between;font-size:14px;color:var(--mut)}
+.mx .tr{height:12px;border-radius:8px;background:var(--tint);overflow:hidden;margin-top:4px}
+.mx .tr i{display:block;height:100%;background:var(--c,var(--court));border-radius:8px}
+.cslot{border:1.5px dashed var(--line);border-radius:18px;display:grid;place-content:center;text-align:center;color:var(--mut);padding:30px;min-height:200px}
+
+/* brands & tech */
+.brand{display:flex;flex-direction:column;gap:6px}
+.brand .bn{font-family:var(--hd);font-size:28px;font-weight:600;line-height:1}
+.brand .meta{font-size:14px;color:var(--acc);font-weight:600}
+.tech{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.tech div{background:var(--card);border-radius:14px;padding:16px;border:1px solid var(--line)}
+.tech b{font-family:var(--hd);font-weight:600;font-size:17px;display:block}
+.tech small{color:var(--acc);font-weight:600;font-size:13px}
+.tech p{font-size:15px;color:var(--mut);margin:6px 0 0}
+
+/* tables */
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:start;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--hd);font-weight:500;font-size:15px;color:var(--mut)}
+td b{font-weight:600}
+.mb{display:inline-block;width:64px;height:8px;border-radius:5px;background:var(--line);vertical-align:middle;overflow:hidden}
+.mb i{display:block;height:100%;background:var(--c,var(--court))}
+
+/* shuttle */
+.speed{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-radius:16px;overflow:hidden;margin:14px 0}
+.speed div{padding:16px;color:#fff}
+.speed strong{font-family:var(--hd);font-size:36px;display:block;line-height:1}
+.speed span{font-size:14px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;counter-reset:s}
+.steps div{background:var(--card);border-radius:16px;padding:18px;border:1px solid var(--line)}
+
+/* court */
+.court{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}
+.court svg{width:100%;height:auto}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px}
+.facts strong{font-family:var(--hd);font-size:30px;display:block;line-height:1.05;font-weight:600}
+.facts span{font-size:14.5px;color:#d6ddff}
+
+/* quiz */
+.quiz{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:28px;align-items:start}
+.quiz form{display:grid;gap:14px}
+.quiz label{display:grid;gap:6px;font-size:15px;font-weight:500}
+.quiz select{width:100%}
+.res{background:var(--card);border-radius:20px;padding:22px;border:1px solid var(--line)}
+.res .big{display:flex;flex-wrap:wrap;gap:12px;margin:10px 0 16px}
+.res .big div{background:var(--tint);border-radius:14px;padding:10px 14px;flex:1 1 140px}
+.res .big small{display:block;font-size:13px;color:var(--mut)}
+.res .big b{font-family:var(--hd);font-weight:600;font-size:20px}
+.pick{display:grid;gap:10px}
+.pick div{display:flex;justify-content:space-between;gap:10px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);align-items:center;flex-wrap:wrap}
+.pick b{font-family:var(--hd);font-weight:600;font-size:17px}
+.pick span{font-size:14px;color:var(--mut)}
+
+/* glossary */
+dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 26px;margin:0}
+dl div{padding:10px 0;border-bottom:1px solid var(--line)}
+dt{font-family:var(--hd);font-weight:600;font-size:17px}
+dd{margin:2px 0 0;font-size:15px;color:var(--mut)}
+footer{background:var(--court2);color:#d6ddff;font-size:14.5px}
+footer b{color:#fff;font-family:var(--hd);font-weight:600;font-size:20px}
+footer .g3 p{margin:6px 0 0}
+.note{font-size:14px;color:var(--mut);margin-top:14px}
+.blue .note{color:#cdd6ff}
+
+@media(max-width:980px){.g4,.parts{grid-template-columns:repeat(2,minmax(0,1fr))}.g3,dl,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.cmp{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.hgrid,.ctrl,.g2,.court,.quiz{grid-template-columns:minmax(0,1fr)}.stats{justify-content:flex-start}.terms{grid-template-columns:minmax(0,1fr)}.speed{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.g3,.g4,.parts,dl,.steps,.cmp,.facts{grid-template-columns:minmax(0,1fr)}.frow>span{width:100%}.row{grid-template-columns:6em minmax(0,1fr) 5.5em}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.wob{animation:none}}
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<nav aria-label="หมวดหมู่">
+  <div class="in">
+    <b><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="18" r="4" fill="#ff6d4a"/><path d="M8.5 16 5 3h14l-3.5 13" fill="#fff"/><path d="M9.5 4l1.5 12M14.5 4 13 16M12 3v13" stroke="#13238a" stroke-width="1"/></svg>แบดมินตันไกด์</b>
+    <a href="#balance">จุดบาลานซ์</a>
+    <a href="#basics">พื้นฐานไม้</a>
+    <a href="#rackets">คลังไม้แบด</a>
+    <a href="#compare">เปรียบเทียบ</a>
+    <a href="#finder">ช่วยเลือกไม้</a>
+    <a href="#brands">แบรนด์</a>
+    <a href="#tech">เทคโนโลยี</a>
+    <a href="#strings">เอ็น</a>
+    <a href="#shuttles">ลูกแบด</a>
+    <a href="#shoes">รองเท้า</a>
+    <a href="#gear">อุปกรณ์อื่น</a>
+    <a href="#court">คอร์ท</a>
+    <a href="#care">ดูแลไม้</a>
+    <a href="#glossary">ศัพท์</a>
+  </div>
+</nav>
+
+<header class="hero band" id="balance">
+  <div class="wrap">
+    <div class="hgrid">
+      <div>
+        <h1>คู่มืออุปกรณ์แบดมินตัน</h1>
+        <p class="sub">ไม้แบดทุกแบรนด์ แยกตามสไตล์สปีด บุก คอนโทรล และออลราวด์ พร้อมจุดบาลานซ์ ความแข็งก้าน น้ำหนัก เทคโนโลยี และทุกอย่างตั้งแต่เอ็น ลูกแบด รองเท้า ไปจนถึงขนาดคอร์ท</p>
+      </div>
+      <div class="stats" id="stats">
+        <div><strong id="nR">50</strong>รุ่นไม้แบด</div>
+        <div><strong id="nB">7</strong>แบรนด์ไม้</div>
+        <div><strong id="nT">30</strong>เทคโนโลยี</div>
+        <div><strong id="nS">20</strong>เอ็น</div>
+      </div>
+    </div>
+
+    <div class="stage">
+      <svg id="rsvg" viewBox="0 0 1000 380" role="img" aria-label="ภาพไม้แบดวางบนจุดหมุน แสดงตำแหน่งจุดบาลานซ์">
+        <defs>
+          <pattern id="str" width="11" height="11" patternUnits="userSpaceOnUse"><path d="M0 .6H11M.6 0V11" stroke="#ffffffb0" stroke-width="1.1"/></pattern>
+          <pattern id="wrapP" width="22" height="40" patternUnits="userSpaceOnUse" patternTransform="skewX(-35)"><rect width="22" height="40" fill="#f4f6ff"/><rect width="3" height="40" fill="#c7cff2"/></pattern>
+          <linearGradient id="fr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2f3f"/><stop offset=".5" stop-color="#11141d"/><stop offset="1" stop-color="#2d3245"/></linearGradient>
+          <linearGradient id="sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6274"/><stop offset=".45" stop-color="#1b1f2a"/><stop offset="1" stop-color="#3a4052"/></linearGradient>
+          <clipPath id="hc"><rect x="577" y="36" width="344" height="270" rx="160" ry="128"/></clipPath>
+        </defs>
+        <!-- shadow -->
+        <ellipse cx="500" cy="306" rx="410" ry="9" fill="#00000033"/>
+        <!-- ruler -->
+        <g id="ruler" font-family="IBM Plex Sans Thai" font-size="15" fill="#dce3ff"></g>
+        <!-- fulcrum -->
+        <g id="ful">
+          <path d="M0 0 L-26 112 H26 Z" fill="#ff6d4a"/>
+          <path d="M0 0 L-26 112 H-6 Z" fill="#c8391a"/>
+          <circle r="5" fill="#fff"/>
+        </g>
+        <!-- racket -->
+        <g id="rk">
+          <rect x="577" y="36" width="344" height="270" rx="160" ry="128" fill="#ffffff10"/>
+          <g clip-path="url(#hc)"><rect x="577" y="36" width="344" height="270" fill="url(#str)"/></g>
+          <rect x="577" y="36" width="344" height="270" rx="160" ry="128" fill="none" stroke="url(#fr)" stroke-width="15"/>
+          <rect x="583" y="42" width="332" height="258" rx="154" ry="122" fill="none" stroke="#ff6d4a" stroke-width="2.5" opacity=".9"/>
+          <path d="M552 171 C566 171 574 160 585 140 M552 171 C566 171 574 182 585 202" stroke="#1b1f2a" stroke-width="7" fill="none" stroke-linecap="round"/>
+          <rect x="322" y="166" width="262" height="10" rx="5" fill="url(#sh)"/>
+          <rect x="300" y="160" width="28" height="22" rx="5" fill="#1b1f2a"/>
+          <rect x="66" y="152" width="240" height="38" rx="9" fill="url(#wrapP)"/>
+          <rect x="66" y="152" width="240" height="38" rx="9" fill="none" stroke="#c7cff2"/>
+          <rect x="50" y="150" width="20" height="42" rx="6" fill="#1b1f2a"/>
+          <text x="770" y="180" text-anchor="middle" font-family="Kanit" font-size="28" fill="#ffffffd0">หัวไม้</text>
+          <text x="450" y="152" text-anchor="middle" font-family="IBM Plex Sans Thai" font-size="16" fill="#ffffffd0">ก้าน</text>
+          <text x="186" y="142" text-anchor="middle" font-family="IBM Plex Sans Thai" font-size="16" fill="#ffffffd0">ด้ามจับ</text>
+        </g>
+        <!-- shuttle -->
+        <g transform="translate(944 54) rotate(30)">
+          <path d="M-18 -46 L18 -46 L9 0 H-9 Z" fill="#ffffff"/>
+          <path d="M-12 -46 L-5 0 M0 -46 V0 M12 -46 L5 0" stroke="#c7cff2" stroke-width="1.5"/>
+          <path d="M-10 0 H10 V6 A10 10 0 0 1 -10 6 Z" fill="#ff6d4a"/>
+        </g>
+      </svg>
+      <div class="ctrl">
+        <div>
+          <label for="bpr">ลากเพื่อเลื่อนจุดบาลานซ์ (วัดจากปลายด้าม ไม้ยาว 675 มม.)</label>
+          <input type="range" id="bpr" min="270" max="315" step="1" value="300">
+          <div class="near" id="near"></div>
+        </div>
+        <div class="read">
+          <span class="mm" id="bpv">300 มม.</span><span class="cls" id="bpc">หัวหนัก</span>
+          <p id="bpd"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="basics">
+  <div class="wrap">
+    <h2>สเปกไม้แบดอ่านยังไง</h2>
+    <p class="lead">ไม้แบดสองอันที่หน้าตาคล้ายกันอาจให้ความรู้สึกต่างกันสุดขั้ว ตัวกำหนดหลักมีห้าอย่าง คือจุดบาลานซ์ น้ำหนัก ความแข็งก้าน ขนาดด้าม และความตึงเอ็นที่รับได้</p>
+
+    <div class="g2">
+      <div class="panel">
+        <h3>จุดบาลานซ์ แบ่งเป็นสามโซน</h3>
+        <p>วัดระยะจากปลายด้ามถึงจุดที่ไม้สมดุล ยิ่งตัวเลขมาก น้ำหนักยิ่งไปอยู่ที่หัว</p>
+        <div class="zone">
+          <div style="flex:20;background:var(--sp)">หัวเบา<small>ต่ำกว่า 290 มม.</small></div>
+          <div style="flex:8;background:var(--al)">สมดุล<small>290–297</small></div>
+          <div style="flex:17;background:var(--at)">หัวหนัก<small>298 มม. ขึ้นไป</small></div>
+        </div>
+        <p class="small">เกณฑ์โดยประมาณสำหรับไม้ยังไม่ขึ้นเอ็น แต่ละแบรนด์ใช้เส้นแบ่งต่างกันเล็กน้อย การขึ้นเอ็นและพันกริปเพิ่มจะทำให้ค่าเปลี่ยนไปราว 2–5 มม.</p>
+        <div class="terms">
+          <div style="--c:var(--sp)"><h4>หัวเบา</h4><p class="small">สวิงไว รับลูกไว ป้องกันดี เหมาะกับเกมหน้าเน็ตและการเล่นคู่</p></div>
+          <div style="--c:var(--al)"><h4>สมดุล</h4><p class="small">ทำได้ทุกอย่าง ควบคุมทิศทางง่าย เหมาะกับมือใหม่ถึงคนเล่นออลราวด์</p></div>
+          <div style="--c:var(--at)"><h4>หัวหนัก</h4><p class="small">โมเมนตัมสูง ตบหนัก เคลียร์ไกล แต่สวิงช้าและล้าข้อมือกว่า</p></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>น้ำหนัก (ระบบ U)</h3>
+        <p>ยิ่งเลขมาก ไม้ยิ่งเบา น้ำหนักเป็นเฟรมเปล่าไม่รวมเอ็นและกริป</p>
+        <div class="rows" id="wrows"></div>
+        <p class="small">Yonex ยังมีรุ่น F (เฉลี่ยราว 73 ก.) ไม้หนักกว่าให้ความนิ่งและแรงปะทะ ไม้เบาสวิงง่ายและไม่ล้าแขน</p>
+        <h3 style="margin-top:18px">ขนาดด้าม (G)</h3>
+        <p class="small">ระบบ Yonex และ Victor: เลขยิ่งมาก ด้ามยิ่งเล็ก G4 ใหญ่สุดในที่พบบ่อย G5 เป็นมาตรฐานเอเชีย G6 เล็กสุด คนมือใหญ่มักเลือกด้ามเล็กแล้วพันกริปเพิ่ม เพราะปรับให้หนาขึ้นได้ แต่ทำให้เล็กลงไม่ได้</p>
+      </div>
+    </div>
+
+    <div class="g3" style="margin-top:22px">
+      <div class="panel">
+        <h3>ความแข็งก้าน (Flex)</h3>
+        <div class="rows" id="frows"></div>
+        <p class="small">ก้านอ่อนดีดคืนช่วยส่งแรงให้คนสวิงช้า ก้านแข็งตอบสนองไวและแม่นแต่ต้องมีความเร็วแขนเอง</p>
+      </div>
+      <div class="panel">
+        <h3>ความตึงเอ็น (ปอนด์)</h3>
+        <div class="rows" id="trows"></div>
+        <p class="small">ตึงมาก คุมทิศได้แม่น เสียงแน่น แต่จุดหวานเล็กและต้องใช้แรง ตึงน้อย ลูกดีดไกล ให้อภัยกว่า ห้ามเกินค่าสูงสุดที่ระบุบนไม้ 1 กก. ≈ 2.2 ปอนด์</p>
+      </div>
+      <div class="panel">
+        <h3>ทรงหัวไม้</h3>
+        <p><b>Isometric (ทรงเหลี่ยม)</b> ขยายจุดหวานไปที่มุมบนของหน้าไม้ พบในไม้ส่วนใหญ่ปัจจุบัน</p>
+        <p><b>Oval (ทรงไข่)</b> จุดหวานเล็กแต่แน่นตรงกลาง ฟีลคลาสสิก</p>
+        <p><b>Aero / Box frame</b> เฟรมลู่ลมช่วยให้สวิงไว ส่วนเฟรมเหลี่ยมเพิ่มความแข็งแรงตอนตบ</p>
+      </div>
+    </div>
+
+    <h3 style="margin-top:34px">ส่วนประกอบของไม้</h3>
+    <div class="parts" id="parts"></div>
+  </div>
+</section>
+
+<section class="band tint" id="rackets">
+  <div class="wrap">
+    <h2>คลังไม้แบดทุกแบรนด์</h2>
+    <p class="lead">กรองตามแบรนด์ สไตล์ และโซนบาลานซ์ แตะ “เพิ่มเปรียบเทียบ” เพื่อวางเทียบกันได้สูงสุดสามรุ่น</p>
+    <div class="filters">
+      <div class="search">
+        <input id="q" type="search" placeholder="ค้นหารุ่นหรือเทคโนโลยี เช่น Astrox, Namd, หัวหนัก" aria-label="ค้นหาไม้แบด">
+        <select id="sort" aria-label="เรียงลำดับ">
+          <option value="bp-desc">บาลานซ์: หัวหนักก่อน</option>
+          <option value="bp-asc">บาลานซ์: หัวเบาก่อน</option>
+          <option value="fx-desc">ก้าน: แข็งก่อน</option>
+          <option value="fx-asc">ก้าน: อ่อนก่อน</option>
+          <option value="brand">แบรนด์ A–Z</option>
+          <option value="tier">ราคา: ประหยัดก่อน</option>
+        </select>
+      </div>
+      <div class="frow" id="fBrand"><span>แบรนด์</span></div>
+      <div class="frow" id="fStyle"><span>สไตล์</span></div>
+      <div class="frow" id="fBal"><span>บาลานซ์</span></div>
+      <div class="frow" id="fLv"><span>ระดับ</span></div>
+    </div>
+    <p class="count" id="count"></p>
+    <div class="grid" id="list"></div>
+    <p class="note">ตัวเลขจุดบาลานซ์เป็นค่าประมาณของเฟรมเปล่า น้ำหนักรุ่นที่พบบ่อยที่สุด รวบรวมจากข้อมูลผู้ผลิตและการวัดทั่วไป ไม้ล็อตต่างกันคลาดเคลื่อนได้ ±2–3 มม. ควรเช็กสติกเกอร์บนไม้ก่อนซื้อ ระดับราคา ฿ ประหยัด ฿฿ กลาง ฿฿฿ ระดับท็อป</p>
+  </div>
+</section>
+
+<section class="band" id="compare">
+  <div class="wrap">
+    <h2>เปรียบเทียบแบบวางคู่</h2>
+    <p class="lead">เลือกไม้จากคลังด้านบนได้สูงสุดสามรุ่น ระบบจะวางบาลานซ์ ก้าน และน้ำหนักให้ดูทีละแถว</p>
+    <div class="cmp" id="cmp"></div>
+  </div>
+</section>
+
+<section class="band tint" id="finder">
+  <div class="wrap quiz">
+    <div>
+      <h2>ช่วยเลือกไม้ให้เข้ามือ</h2>
+      <p class="lead">ตอบสี่ข้อ ระบบจะแนะนำโซนบาลานซ์ ก้าน น้ำหนัก ความตึงเอ็น และรุ่นที่ใกล้เคียงจากคลัง</p>
+      <form id="qf">
+        <label>ระดับการเล่น
+          <select id="qLv"><option value="1">มือใหม่ เพิ่งเริ่มเล่น</option><option value="2" selected>ทั่วไป เล่นประจำ</option><option value="3">ขั้นสูง แข่งขัน</option></select></label>
+        <label>สไตล์ที่ชอบ
+          <select id="qSt"><option value="attack">ตบหนัก บุกหลังคอร์ท</option><option value="speed">เร็ว รับไว ตีต่อเนื่อง</option><option value="control" selected>วางลูกแม่น คุมเกม</option><option value="all">ทำได้หมดทุกอย่าง</option></select></label>
+        <label>ประเภทที่เล่นบ่อย
+          <select id="qFm"><option value="s">เดี่ยว</option><option value="db">คู่ เล่นหลัง</option><option value="df">คู่ เล่นหน้าเน็ต</option><option value="x" selected>หลากหลาย</option></select></label>
+        <label>แรงแขนและความเร็วสวิง
+          <select id="qPw"><option value="1">ค่อนข้างน้อย</option><option value="2" selected>ปานกลาง</option><option value="3">แรงมาก สวิงไว</option></select></label>
+      </form>
+    </div>
+    <div class="res" id="res" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="band" id="brands">
+  <div class="wrap">
+    <h2>แบรนด์ไม้แบดหลัก</h2>
+    <p class="lead">แต่ละแบรนด์มีซีรีส์ที่ตั้งชื่อตามสไตล์การเล่น จำชื่อซีรีส์ได้ ก็เดาบุคลิกไม้ได้เกือบทันที</p>
+    <div class="g3" id="blist"></div>
+    <p class="note">แบรนด์อื่นที่พบในตลาด: Carlton (อังกฤษ), Forza (เดนมาร์ก), Felet, Kawasaki, Maxbolt สำหรับเอ็นมี Gosen (ญี่ปุ่น), Ashaway (สหรัฐฯ), Kizuna และลูกขนไก่ RSL</p>
+  </div>
+</section>
+
+<section class="band tint" id="tech">
+  <div class="wrap">
+    <h2>พจนานุกรมเทคโนโลยี</h2>
+    <p class="lead">ชื่อเทคโนโลยีบนไม้เป็นภาษาการตลาดของแต่ละแบรนด์ ด้านล่างสรุปว่าแต่ละอย่างทำหน้าที่อะไรตามที่ผู้ผลิตอธิบาย</p>
+    <div class="frow" id="fTech" style="margin-bottom:16px"><span>แบรนด์</span></div>
+    <div class="tech" id="tlist"></div>
+  </div>
+</section>
+
+<section class="band" id="strings">
+  <div class="wrap">
+    <h2>เอ็นแบดมินตัน</h2>
+    <p class="lead">เอ็นเส้นเล็กดีดดีและเสียงใส เส้นใหญ่ทนกว่า เอ็นเปลี่ยนฟีลไม้ได้มากพอ ๆ กับการเปลี่ยนไม้ คะแนนด้านล่างเป็นการประเมินเทียบกันคร่าว ๆ เต็ม 5</p>
+    <div class="scroll">
+      <table class="stack" id="stbl">
+        <thead><tr><th>รุ่น</th><th>ขนาด</th><th>แรงดีด</th><th>คอนโทรล</th><th>ความทน</th><th>ลักษณะเด่น</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div class="g3" style="margin-top:26px">
+      <div class="panel"><h3>เลือกตามขนาดเส้น</h3><p><b>0.61–0.65 มม.</b> แรงดีดสูง เสียงแหลมใส ขาดง่าย เหมาะกับคนชอบฟีลคม</p><p><b>0.66–0.68 มม.</b> สมดุลระหว่างดีดกับทน</p><p><b>0.69–0.72 มม.</b> ทน เปลี่ยนน้อย เหมาะมือใหม่และคนตีหนักบ่อย</p></div>
+      <div class="panel"><h3>เอ็นไฮบริด</h3><p>ใช้เอ็นสองแบบบนไม้เดียว เส้นแนวตั้ง (Main) เน้นความทน เส้นแนวนอน (Cross) เน้นแรงดีด เช่น Aerobite ที่ผลิตมาเป็นคู่</p><p class="small">ช่างบางคนตั้งเส้น Cross ตึงกว่าเส้น Main 1–2 ปอนด์</p></div>
+      <div class="panel"><h3>เมื่อไหร่ควรเปลี่ยนเอ็น</h3><p>เล่นสัปดาห์ละ 1–2 ครั้ง เปลี่ยนทุก 2–3 เดือน เพราะเอ็นจะคลายความตึงลงเรื่อย ๆ แม้ยังไม่ขาด</p><p class="small">ถ้าเส้นเอ็นขาด ให้ตัดเส้นที่เหลือออกทันที เพื่อไม่ให้เฟรมรับแรงไม่สมดุลจนบิด</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band tint" id="shuttles">
+  <div class="wrap">
+    <h2>ลูกแบด ขนเป็ด ขนห่าน และไนลอน</h2>
+    <p class="lead">ลูกมาตรฐานมีขน 16 ก้าน ปักบนหัวไม้ก๊อกครึ่งทรงกลม น้ำหนัก 4.74–5.50 กรัม ความเร็วลูกเลือกตามอุณหภูมิและความสูงจากระดับน้ำทะเล</p>
+    <div class="speed">
+      <div style="background:#0369a1"><strong>76</strong><span>ช้าสุด อากาศร้อน หรือสนามบนที่สูง</span></div>
+      <div style="background:#1f3fd1"><strong>77</strong><span>อากาศอุ่น ใช้บ่อยในประเทศเขตร้อน</span></div>
+      <div style="background:#5b3fe0"><strong>78</strong><span>อากาศเย็นสบาย</span></div>
+      <div style="background:#c8391a"><strong>79</strong><span>เร็วสุด อากาศหนาว</span></div>
+    </div>
+    <p class="small">อากาศร้อนทำให้ลูกพุ่งเร็วขึ้น จึงต้องใช้เบอร์ต่ำลง Yonex ใช้ระบบเบอร์ 1–5 ซึ่งแปลงเทียบได้กับระบบ 76–79 ตามตารางบนหลอด</p>
+    <div class="scroll" style="margin-top:18px">
+      <table class="stack" id="shtbl">
+        <thead><tr><th>รุ่น</th><th>ชนิด</th><th>ระดับ</th><th>เหมาะกับ</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div class="steps" style="margin-top:24px">
+      <div><h3>ทดสอบความเร็วลูก</h3><p>ยืนที่เส้นหลัง ตีลูกลูกเดียวด้วยลูกหน้ามือแบบเต็มแรงเสิร์ฟ ขนานกับเส้นข้าง ลูกที่ความเร็วถูกต้องควรตกห่างจากเส้นหลังฝั่งตรงข้าม 530–990 มม. ตามกติกา BWF</p></div>
+      <div><h3>ปรับลูกโดยไม่เปลี่ยนเบอร์</h3><p>ลูกช้าไป ให้ดัดปลายขนออกด้านนอกเล็กน้อย ลูกเร็วไป ให้ดัดเข้าด้านใน ทำทุกก้านเท่ากัน</p></div>
+      <div><h3>ยืดอายุลูกขนไก่</h3><p>เก็บหลอดในที่ชื้นพอเหมาะ บางคนพ่นไอน้ำหรือเก็บไว้ในห้องที่มีความชื้นก่อนเล่น ขนจะยืดหยุ่นและหักยากขึ้น หลีกเลี่ยงที่ร้อนจัดหรือแห้งมาก</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="shoes">
+  <div class="wrap">
+    <h2>รองเท้าแบดมินตัน</h2>
+    <p class="lead">แบดมินตันมีการเบรก สไลด์ และกระโดดซ้ำ ๆ จึงต้องใช้รองเท้าคอร์ทเฉพาะ ไม่ใช่รองเท้าวิ่ง ซึ่งพื้นสูงและเสี่ยงข้อเท้าพลิกเวลาเคลื่อนที่ด้านข้าง</p>
+    <div class="g4" id="shoeF"></div>
+    <div class="scroll" style="margin-top:24px">
+      <table class="stack" id="shoeT">
+        <thead><tr><th>ซีรีส์</th><th>แบรนด์</th><th>จุดเด่น</th><th>เทคโนโลยี</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band tint" id="gear">
+  <div class="wrap">
+    <h2>อุปกรณ์อื่นทั้งหมด</h2>
+    <p class="lead">ของชิ้นเล็กที่ทำให้เล่นสบายขึ้น ปลอดภัยขึ้น และทำให้ไม้อยู่ได้นานขึ้น</p>
+    <div class="g3" id="glist"></div>
+  </div>
+</section>
+
+<section class="band blue" id="court">
+  <div class="wrap court">
+    <svg viewBox="0 0 640 320" role="img" aria-label="ผังคอร์ทแบดมินตันพร้อมขนาด">
+      <rect x="20" y="20" width="600" height="273" fill="#1733b4" stroke="#fff" stroke-width="3"/>
+      <g stroke="#fff" stroke-width="2.4" fill="none">
+        <line x1="20" y1="41" x2="620" y2="41"/><line x1="20" y1="272" x2="620" y2="272"/>
+        <line x1="54" y1="20" x2="54" y2="293"/><line x1="586" y1="20" x2="586" y2="293"/>
+        <line x1="231" y1="20" x2="231" y2="293"/><line x1="409" y1="20" x2="409" y2="293"/>
+        <line x1="20" y1="156.5" x2="231" y2="156.5"/><line x1="409" y1="156.5" x2="620" y2="156.5"/>
+      </g>
+      <line x1="320" y1="10" x2="320" y2="303" stroke="#ff6d4a" stroke-width="5"/>
+      <g font-family="IBM Plex Sans Thai" font-size="13" fill="#fff">
+        <text x="320" y="316" text-anchor="middle">ตาข่าย สูง 1.55 ม. ที่เสา</text>
+        <text x="320" y="14" text-anchor="middle" opacity="0">.</text>
+        <text x="270" y="150" text-anchor="middle">1.98 ม.</text>
+        <text x="40" y="160" text-anchor="middle" transform="rotate(-90 40 160)">0.76 ม.</text>
+        <text x="135" y="104">ฝั่งเสิร์ฟขวา</text>
+        <text x="135" y="220">ฝั่งเสิร์ฟซ้าย</text>
+        <text x="520" y="34" text-anchor="middle" font-size="12">เส้นข้างคู่ 0.46 ม.</text>
+      </g>
+    </svg>
+    <div>
+      <h2>ขนาดคอร์ทและตาข่าย</h2>
+      <p class="lead">ตามกติกา BWF เส้นทุกเส้นกว้าง 40 มม. และนับเป็นส่วนหนึ่งของพื้นที่ที่มันล้อมรอบ</p>
+      <div class="facts">
+        <div><strong>13.40 × 6.10 ม.</strong><span>คอร์ทประเภทคู่</span></div>
+        <div><strong>13.40 × 5.18 ม.</strong><span>คอร์ทประเภทเดี่ยว</span></div>
+        <div><strong>1.524 ม.</strong><span>ความสูงตาข่ายกลางคอร์ท</span></div>
+        <div><strong>1.98 ม.</strong><span>เส้นเสิร์ฟสั้น วัดจากตาข่าย</span></div>
+        <div><strong>0.76 ม.</strong><span>เส้นเสิร์ฟยาวประเภทคู่ อยู่ด้านในเส้นหลัง</span></div>
+        <div><strong>1.15 ม.</strong><span>จุดตีลูกเสิร์ฟต้องต่ำกว่านี้จากพื้น</span></div>
+      </div>
+      <p class="note">ไม้แบดตามกติกา ยาวรวมไม่เกิน 680 มม. กว้างไม่เกิน 230 มม. หัวไม้ยาวไม่เกิน 290 มม. พื้นที่เอ็นไม่เกิน 280 × 220 มม.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="care">
+  <div class="wrap">
+    <h2>ดูแลไม้ให้อยู่นาน</h2>
+    <p class="lead">ไม้คาร์บอนแข็งแรงตามแนวที่ออกแบบ แต่เปราะเมื่อโดนกระแทกที่ขอบหรือโดนความร้อนสูง</p>
+    <div class="g4" id="clist"></div>
+  </div>
+</section>
+
+<section class="band tint" id="glossary">
+  <div class="wrap">
+    <h2>ศัพท์แบดมินตันที่ควรรู้</h2>
+    <p class="lead">คำที่เจอบ่อยบนสเปกไม้ ในร้าน และในสนาม</p>
+    <dl id="gl"></dl>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap g3">
+    <div><b>แบดมินตันไกด์</b><p>คู่มืออุปกรณ์แบดมินตันภาษาไทย รวบรวมสเปกจากข้อมูลผู้ผลิตและการวัดที่เผยแพร่ทั่วไป</p></div>
+    <div><p>ชื่อรุ่นและเทคโนโลยีเป็นเครื่องหมายการค้าของแต่ละแบรนด์ สเปกอาจเปลี่ยนตามปีผลิตและตลาด ควรตรวจสอบกับผู้จำหน่ายอีกครั้ง</p></div>
+    <div><p>กติกาและขนาดคอร์ทอ้างอิงกติกาแบดมินตันของ BWF (Badminton World Federation)</p></div>
+  </div>
+</footer>
+
+<script>
+{
+const ST={speed:{t:'สปีด',c:'var(--sp)'},attack:{t:'บุก',c:'var(--at)'},control:{t:'คอนโทรล',c:'var(--co)'},all:{t:'ออลราวด์',c:'var(--al)'}};
+const FX=['','อ่อน','กลาง','ค่อนข้างแข็ง','แข็ง','แข็งมาก'];
+const LV=['','มือใหม่','ทั่วไป','ขั้นสูง'];
+const TIER=['','฿','฿฿','฿฿฿'];
+const bc=bp=>bp<290?'hl':bp<298?'ev':'hh';
+const BCT={hl:'หัวเบา',ev:'สมดุล',hh:'หัวหนัก'};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+// [brand, model, style, balance mm, flex 1-5, weights, max lbs, level 1-3, tier 1-3, techs, note, legacy]
+const R=[
+['Yonex','Astrox 100ZZ','attack',301,5,'3U, 4U',28,3,3,['Rotational Generator System','Namd','Energy Boost Cap Plus','Isometric'],'หัวหนักคู่กับก้านแข็งมาก ลูกตบหนักและพุ่งลง ต้องมีความเร็วแขนและเทคนิคดีจึงจะใช้ได้เต็มที่'],
+['Yonex','Astrox 99 Pro','attack',303,4,'3U, 4U',28,3,3,['Rotational Generator System','Namd','Energy Boost Cap Plus','Isometric'],'ไม้สายตบเต็มตัว หัวหนักชัดเจน ลูกเคลียร์ไปถึงหลังคอร์ทง่าย เหมาะกับคนเล่นเดี่ยวที่ชอบบุก'],
+['Yonex','Astrox 88D Pro','attack',302,4,'3U, 4U',28,3,3,['Rotational Generator System','Namd','Isometric'],'ออกแบบเพื่อผู้เล่นคู่ตำแหน่งหลัง ตบซ้ำต่อเนื่องได้ มักใช้คู่กับ 88S Pro ของคู่หู'],
+['Yonex','Astrox 88S Pro','all',298,4,'3U, 4U',28,3,3,['Rotational Generator System','Namd','Isometric'],'ตัวคู่ของ 88D สำหรับคนเล่นหน้าเน็ต หัวหนักเพียงเล็กน้อย จึงขยับไม้ไวและยังมีแรงกด'],
+['Yonex','Astrox 77 Pro','attack',300,2,'3U, 4U',28,2,3,['Rotational Generator System','Namd','Isometric'],'พลังบุกแบบใช้ง่าย ก้านกลางช่วยดีดลูกให้ คนแรงแขนปานกลางก็ตบได้หนัก'],
+['Yonex','Astrox 100 Game','attack',301,4,'4U',27,2,2,['Rotational Generator System','Isometric'],'รุ่นราคาย่อมเยาของตระกูล 100ZZ ให้ฟีลหัวหนักใกล้เคียงในงบระดับกลาง'],
+['Yonex','Astrox Nextage','attack',298,3,'4U',28,2,2,['Rotational Generator System','Isometric'],'หัวหนักแบบไม่สุด เหมาะกับคนที่อยากเริ่มขยับมาเล่นบุก'],
+['Yonex','Astrox 01 Ability','attack',296,1,'4U, 5U',25,1,1,['Isometric'],'ไม้เริ่มต้นราคาประหยัดสายบุก น้ำหนักเบา ก้านอ่อน ใช้ง่ายสำหรับมือใหม่'],
+['Yonex','Nanoflare 1000Z','speed',289,5,'3U, 4U',28,3,3,['Sonic Flare System','Torayca M40X','Isometric'],'สปีดที่มีความแข็งสูงสุดในตระกูล ลูกพุ่งเร็วแบนข้ามเน็ต ตีโต้เร็วได้ทั้งเดี่ยวและคู่'],
+['Yonex','Nanoflare 800 Pro','speed',284,4,'4U, 5U',28,3,3,['Sonic Flare System','Torayca M40X','Isometric'],'หัวเบาชัด สวิงไวมาก รับลูกตบและดันหน้าเน็ตได้ทันใจ'],
+['Yonex','Nanoflare 700 Pro','speed',288,2,'4U, 5U',27,2,3,['Sonic Flare System','Isometric'],'สปีดที่ก้านกลาง ช่วยดีดลูกโดยไม่ต้องใช้แรงมาก เหมาะกับคนตีคู่ระดับทั่วไปถึงสูง'],
+['Yonex','Nanoflare Nextage','speed',287,3,'4U, 5U',27,2,2,['Sonic Flare System','Isometric'],'สปีดระดับกลาง น้ำหนักเบา ใช้ได้นานไม่ล้า'],
+['Yonex','Nanoflare 001 Ability','speed',285,1,'4U, 5U',24,1,1,['Isometric'],'ไม้เริ่มต้นหัวเบา ก้านอ่อน ราคาเข้าถึงง่าย'],
+['Yonex','Arcsaber 11 Pro','control',295,4,'3U, 4U',28,3,3,['Pocketing Booster','Namd','Isometric'],'เจ้าแห่งคอนโทรล ลูกจมเอ็นนาน ทำให้วางลูกได้แม่น ใช้ได้ทุกตำแหน่ง'],
+['Yonex','Arcsaber 7 Pro','control',294,1,'4U, 5U',27,2,3,['Pocketing Booster','Namd','Isometric'],'คอนโทรลแบบก้านอ่อน ลูกยิงไกลโดยใช้แรงน้อย ให้อภัยดี'],
+['Yonex','Arcsaber 11 Play','control',295,3,'4U',26,2,1,['Isometric'],'รุ่นประหยัดของ Arcsaber 11 รูปทรงและบาลานซ์ใกล้เคียง วัสดุถูกลง'],
+['Yonex','Voltric Z-Force II','attack',302,5,'3U, 4U',27,3,3,['Tri-Voltage System','Isometric'],'ไม้ในตำนานสายตบ หัวหนักและก้านแข็งมาก ยังมีคนตามหามือสอง',1],
+['Yonex','Duora 10','all',296,4,'3U, 4U',27,3,3,['Dual Optimum System','Isometric'],'หัวไม้สองหน้าต่างกัน ด้านหนึ่งทรงกล่องเพื่อแรงตีโฟร์แฮนด์ อีกด้านทรงลู่ลมเพื่อแบ็คแฮนด์',1],
+['Victor','Thruster Ryuga II','attack',302,4,'3U, 4U',30,3,3,['Free Core','Hard Cored Technology','Pyrofil'],'สายบุกของ Victor หัวหนักชัด ลูกตบดิ่งและหนัก รับความตึงเอ็นได้สูง'],
+['Victor','Thruster Ryuga Metallic','attack',302,4,'3U, 4U',30,3,3,['Free Core','Hard Cored Technology','Pyrofil'],'เวอร์ชันวัสดุใหม่ของ Ryuga เพิ่มความนิ่งของเฟรมตอนปะทะ'],
+['Victor','Thruster K Falcon','attack',300,3,'4U',30,2,2,['Free Core','Hard Cored Technology'],'หัวหนักที่ใช้ง่าย ก้านไม่แข็งเกิน นิยมมากในระดับเล่นประจำ'],
+['Victor','Auraspeed 90K II','speed',296,4,'3U, 4U',30,3,3,['Aero-Sword Frame','Free Core','Hard Cored Technology'],'สปีดที่หัวเริ่มมีน้ำหนัก ตีโต้เร็วได้และยังมีแรงตบ ไม้ยอดนิยมของคนตีคู่'],
+['Victor','Auraspeed 100X','speed',290,4,'4U',30,3,3,['Aero-Sword Frame','Free Core','Pyrofil'],'สปีดเต็มรูปแบบ เฟรมลู่ลม สวิงไวมาก'],
+['Victor','Jetspeed S 12 II','speed',287,4,'4U, 5U',30,3,3,['Aero-Sword Frame','Free Core','Hard Cored Technology'],'หัวเบา คล่องตัวมาก เหมาะกับคนเล่นหน้าเน็ตและป้องกันลูกตบ'],
+['Victor','Jetspeed S 10','speed',288,3,'4U',28,2,2,['Aero-Sword Frame','Free Core'],'สปีดราคากลาง ใช้งานง่าย'],
+['Victor','Brave Sword 12 SE','all',295,4,'3U, 4U',28,2,2,['Sword Frame','Free Core'],'ไม้คลาสสิกเฟรมทรงดาบ ลดแรงต้านลม สวิงไว ใช้ได้ทุกสถานการณ์'],
+['Victor','DriveX 10 Metallic','control',294,3,'4U',30,3,3,['Free Core','Hard Cored Technology','Pyrofil'],'คอนโทรลและออลราวด์ ลูกนิ่ง วางทิศทางได้แม่น'],
+['Victor','DriveX 9X','control',293,3,'4U',28,2,2,['Free Core','Hard Cored Technology'],'คอนโทรลระดับกลาง ฟีลนุ่ม เหมาะกับคนเล่นเดี่ยว'],
+['Li-Ning','Axforce 100','attack',302,4,'3U, 4U',30,3,3,['Dynamic-Optimum Frame','TB Nano','Aerotec Beam System'],'เรือธงสายบุกของ Li-Ning ตบหนัก ลูกดิ่ง ฟีลแน่น'],
+['Li-Ning','Axforce 90 Max','attack',304,4,'3U, 4U',30,3,3,['Dynamic-Optimum Frame','TB Nano'],'หัวหนักมาก ออกมาเป็นธีมเสือและมังกร เหมาะกับคนแรงแขนดี'],
+['Li-Ning','Axforce 80','attack',300,3,'4U',30,2,2,['Dynamic-Optimum Frame','TB Nano'],'สายบุกราคากลาง ก้านค่อนข้างแข็ง ใช้ง่ายกว่ารุ่นท็อป'],
+['Li-Ning','Halbertec 8000','all',295,3,'4U',30,2,3,['Dynamic-Optimum Frame','TB Nano'],'ออลราวด์ บุกได้ รับได้ ฟีลนุ่มแน่น ใช้ได้ทั้งเดี่ยวและคู่'],
+['Li-Ning','Halbertec 9000','control',296,4,'3U, 4U',30,3,3,['Dynamic-Optimum Frame','TB Nano'],'คอนโทรลรุ่นท็อป ลูกนิ่ง วางลูกหน้าเน็ตได้ละเอียด'],
+['Li-Ning','Aeronaut 9000C','attack',298,4,'3U, 4U',30,3,3,['Aerotec Beam System','TB Nano'],'C มาจาก Combat เฟรมแอโรผสมเฟรมกล่อง หัวหนักเล็กน้อย'],
+['Li-Ning','Aeronaut 9000I','all',294,4,'4U',30,3,3,['Aerotec Beam System','TB Nano'],'I มาจาก Instinct เน้นความคล่องตัว บาลานซ์เกือบกลาง'],
+['Li-Ning','Bladex 900','speed',290,4,'4U',30,3,3,['Dynamic-Optimum Frame','TB Nano'],'สปีดรุ่นท็อป ตีโต้เร็ว เฟรมบางลดแรงต้าน'],
+['Li-Ning','Bladex 800','speed',289,3,'4U',30,2,2,['Dynamic-Optimum Frame'],'สปีดระดับกลาง น้ำหนักเบาคล่องมือ'],
+['Li-Ning','Windstorm 72','speed',285,2,'6U (≈72 ก.)',30,1,2,['Wing Stabilizer','TB Nano'],'ไม้เบาพิเศษ เหวี่ยงง่ายมาก เหมาะกับผู้หญิง เด็ก และคนข้อมือไม่แข็งแรง'],
+['Li-Ning','Tectonic 7','all',297,3,'4U',30,2,2,['Dynamic-Optimum Frame'],'ออลราวด์ที่หัวค่อนมาทางหนัก ราคากลาง'],
+['Li-Ning','N9 II','attack',300,4,'3U',30,3,3,['Wing Stabilizer'],'ไม้ตำนานยุคต้น 2010 สายตบหนัก',1],
+['Mizuno','Fortius 10 Power','attack',300,4,'3U, 4U',30,3,3,['คาร์บอนโมดูลัสสูง'],'สายบุกของ Mizuno ฟีลแน่นแบบญี่ปุ่น ลูกตบหนัก'],
+['Mizuno','Fortius 10 Quick','speed',291,4,'4U',30,3,3,['คาร์บอนโมดูลัสสูง'],'คู่แฝดฝั่งสปีด สวิงไว ตีโต้เร็ว'],
+['Apacs','Z-Ziggler','attack',302,4,'4U',35,2,1,['Nano Fusion'],'หัวหนักงบประหยัด ขึ้นเอ็นได้ตึงถึง 35 ปอนด์ เป็นไม้แรก ๆ ของหลายคนที่อยากลองตบหนัก'],
+['Apacs','Feather Weight 55','speed',286,3,'≈55 ก.',30,2,1,['Nano Fusion'],'หนึ่งในไม้ที่เบาที่สุดในตลาด สวิงแทบไม่รู้สึกถึงน้ำหนัก'],
+['Apacs','Nano Fusion Speed 722','speed',288,3,'5U',30,1,1,['Nano Fusion'],'สปีดราคาประหยัด เหมาะกับมือใหม่ที่ชอบตีเร็ว'],
+['Kumpoo','Power Control K520 Pro','all',295,3,'4U',28,1,1,['Carbon Graphite'],'ไม้ราคาประหยัดยอดนิยม บาลานซ์กลาง ใช้งานง่าย'],
+['Babolat','Satelite Gravity 74','speed',286,3,'6U (≈74 ก.)',28,2,2,['Hydro Bars','Carbon'],'ไม้เบามาก หัวเบา สวิงไว ใช้นานไม่ล้า'],
+['Babolat','X-Feel Origin','all',295,2,'4U',26,1,2,['Carbon'],'ออลราวด์ใช้ง่าย ก้านค่อนข้างนุ่ม เหมาะกับคนเริ่มเล่นจริงจัง']
+];
+const RK=R.map((r,i)=>({id:i,b:r[0],n:r[1],s:r[2],bp:r[3],fx:r[4],w:r[5],t:r[6],lv:r[7],tr:r[8],tech:r[9],d:r[10],old:!!r[11],c:bc(r[3])}));
+
+const BR=[
+['Yonex','ญี่ปุ่น · ก่อตั้ง 1946','แบรนด์ที่ครองตลาดไม้แบดระดับโลก วัสดุและเทคโนโลยีนำหน้า',[['Astrox','บุก หัวหนัก'],['Nanoflare','สปีด หัวเบา'],['Arcsaber','คอนโทรล สมดุล'],['Nanoray / Voltric / Duora','ซีรีส์รุ่นเก่า']]],
+['Victor','ไต้หวัน · ก่อตั้ง 1968','คู่แข่งหลักของ Yonex ไม้คุณภาพสูงในราคาที่คุ้มกว่า',[['Thruster','บุก หัวหนัก'],['Auraspeed','สปีดที่มีแรง'],['Jetspeed','สปีด หัวเบา'],['DriveX / Brave Sword','คอนโทรล ออลราวด์']]],
+['Li-Ning','จีน · ก่อตั้ง 1990','ก่อตั้งโดยอดีตนักยิมนาสติกโอลิมปิก หลี่หนิง ไม้ฟีลแน่น รับเอ็นตึงสูง',[['Axforce','บุก หัวหนัก'],['Bladex','สปีด'],['Halbertec / Aeronaut','ออลราวด์ คอนโทรล'],['Windstorm','ไม้เบาพิเศษ']]],
+['Mizuno','ญี่ปุ่น · ก่อตั้ง 1906','แบรนด์กีฬาเก่าแก่ เด่นทั้งไม้และรองเท้าแบด',[['Fortius','ไม้ระดับท็อป'],['Wave Fang / Wave Claw','รองเท้า']]],
+['Apacs','มาเลเซีย','ไม้ราคาประหยัด รับเอ็นตึงได้สูงมาก นิยมในเอเชียตะวันออกเฉียงใต้',[['Z-Ziggler','บุกงบน้อย'],['Feather Weight','ไม้เบาพิเศษ']]],
+['Kumpoo','จีน','แบรนด์ราคาจับต้องได้ที่เริ่มมีนักกีฬาอาชีพใช้',[['Power Control','ไม้ยอดนิยม']]],
+['Babolat','ฝรั่งเศส · ก่อตั้ง 1875','เริ่มจากการทำเอ็นธรรมชาติ ปัจจุบันทำไม้ทั้งเทนนิสและแบดมินตัน',[['Satelite','ไม้เบา'],['X-Feel','ใช้งานทั่วไป']]]
+];
+
+const TE=[
+['Yonex','Rotational Generator System','กระจายน้ำหนักที่ปลายด้าม ข้อต่อตัว T และหัวไม้อย่างสมดุล ไม้หัวหนักจึงหมุนกลับมาตีลูกต่อไปได้เร็วขึ้น ใช้ในตระกูล Astrox'],
+['Yonex','Namd','วัสดุกราไฟต์ที่ใช้นาโนเมทีเรียลยึดเส้นใยคาร์บอน ก้านโค้งงอและคืนตัวเร็ว ส่งแรงสู่ลูกได้ดีขึ้น'],
+['Yonex','Energy Boost Cap Plus','ฝาปิดปลายด้ามที่ปรับรูปทรงหัวไม้ให้แรงสวิงพุ่งไปข้างหน้าเต็มที่'],
+['Yonex','Isometric','หัวไม้ทรงเหลี่ยมที่เส้นเอ็นแนวตั้งและแนวนอนยาวใกล้เคียงกัน ขยายจุดหวานให้กว้างขึ้น'],
+['Yonex','Sonic Flare System','ผสมกราไฟต์โมดูลัสสูงกับ Torayca M40X เพิ่มแรงดีดให้ลูกพุ่งเร็ว ใช้ในตระกูล Nanoflare'],
+['Yonex','Torayca M40X','เส้นใยคาร์บอนจาก Toray ที่แข็งและเหนียวกว่ารุ่นก่อน ช่วยให้เฟรมบางลงแต่ยังแข็งแรง'],
+['Yonex','Pocketing Booster','เฟรมยุบตัวรับลูกได้มากขึ้น ลูกอยู่บนเอ็นนานขึ้น จึงคุมทิศทางได้ละเอียด ใช้ใน Arcsaber'],
+['Yonex','Tri-Voltage System','กระจายน้ำหนักไว้ที่หัวไม้สองข้างและด้าม เป็นต้นแบบก่อนจะพัฒนาเป็น RGS'],
+['Yonex','Dual Optimum System','หัวไม้สองด้านที่ทรงเฟรมต่างกัน ด้านโฟร์แฮนด์ทรงกล่อง ด้านแบ็คแฮนด์ทรงแอโร'],
+['Victor','Free Core','แกนด้ามที่ดูดซับแรงสั่นสะเทือนจากการปะทะ ลดความล้าของข้อมือ'],
+['Victor','Hard Cored Technology','ใส่วัสดุความแข็งสูงไว้ในแกนก้าน ลดการบิดตัวของก้านตอนตีแรง'],
+['Victor','Pyrofil','เส้นใยคาร์บอนคุณภาพสูงจาก Mitsubishi Chemical ให้ความแข็งและเบา'],
+['Victor','Aero-Sword Frame','เฟรมทรงลู่ลมคล้ายใบดาบ ลดแรงต้านอากาศ สวิงไวขึ้น'],
+['Victor','Sword Frame','เฟรมดั้งเดิมของ Brave Sword ที่ขอบหัวไม้บางเฉียบตัดลม'],
+['Li-Ning','Dynamic-Optimum Frame','ปรับรูปทรงเฟรมตามตำแหน่ง ส่วนบนบางเพื่อตัดลม ส่วนล่างหนาเพื่อความแข็งแรง'],
+['Li-Ning','TB Nano','คาร์บอนเสริมนาโนเพิ่มความแข็งและความเหนียว ลดการบิดของเฟรม'],
+['Li-Ning','Aerotec Beam System','เฟรมที่ผสมข้อดีของเฟรมกล่องและเฟรมแอโร ได้ทั้งความนิ่งและความเร็ว'],
+['Li-Ning','Wing Stabilizer','ปีกเล็กบนเฟรมช่วงคอ ช่วยรักษาเสถียรภาพและลดแรงต้านลม'],
+['Apacs','Nano Fusion','คาร์บอนผสมอนุภาคนาโน ให้เฟรมแข็งพอรับเอ็นตึงสูงในราคาประหยัด'],
+['Babolat','Hydro Bars','โครงสร้างช่วงคอและก้านที่ออกแบบให้ลู่ลม'],
+['ทั่วไป','High Modulus Graphite','คาร์บอนโมดูลัสสูง ยิ่งโมดูลัสสูง ยิ่งแข็งและเบา ราคาก็สูงตาม'],
+['ทั่วไป','Built-in T-Joint','ขึ้นรูปหัวไม้กับก้านเป็นชิ้นเดียว ไม่มีข้อต่อแยก ทำให้แข็งแรงและถ่ายแรงดีกว่า'],
+['ทั่วไป','Slim Shaft','ก้านขนาดเล็กราว 6.5–6.8 มม. ลดแรงต้านอากาศ ทำให้สวิงไวขึ้น'],
+['ทั่วไป','Box Frame','เฟรมหน้าตัดสี่เหลี่ยม แข็งแรงและนิ่งตอนตบ พบในไม้รุ่นเก่าและไม้สายบุก'],
+['ทั่วไป','Aero Frame','เฟรมหน้าตัดลู่ลม ลดแรงต้าน ช่วยเรื่องความเร็วสวิง']
+];
+
+const STR=[
+['Yonex BG65','0.70',2,3,5,'ทนที่สุดในกลุ่ม เป็นมาตรฐานร้านทั่วไป'],
+['Yonex BG65 Titanium','0.70',3,3,4,'เคลือบไทเทเนียม เสียงแน่นกว่า BG65'],
+['Yonex BG66 Ultimax','0.65',5,3,2,'แรงดีดสูง เสียงใสก้อง ยอดนิยมในหมู่นักกีฬา'],
+['Yonex BG80','0.68',4,4,3,'ฟีลแข็ง ตบหนัก คุมทิศดี'],
+['Yonex BG80 Power','0.68',4,4,3,'ฟีลแข็งกว่า BG80 เน้นตบ'],
+['Yonex Aerobite','0.67/0.61',4,5,3,'ไฮบริด เส้นแนวนอนผิวหยาบ เพิ่มการหมุนและคุมลูก'],
+['Yonex Exbolt 63','0.63',5,4,2,'เส้นเล็กมาก ดีดเร็ว เสียงคม'],
+['Yonex Exbolt 65','0.65',4,4,3,'สมดุลระหว่างแรงดีดกับความทน'],
+['Yonex Exbolt 68','0.68',3,4,4,'ทนขึ้น ฟีลแน่น'],
+['Yonex Nanogy 95','0.69',3,4,4,'ทนและแรงดีดดี ใช้ได้กว้าง'],
+['Yonex Nanogy 98','0.66',4,4,3,'ดีดดี ฟีลนุ่ม'],
+['Yonex Aerosonic','0.61',5,3,1,'เส้นเล็กสุดของ Yonex ดีดสูงสุด ขาดง่าย'],
+['Victor VBS-63','0.63',5,3,2,'เส้นเล็ก ดีดดี เสียงใส'],
+['Victor VBS-66N','0.66',4,4,3,'สมดุล ยอดนิยมของ Victor'],
+['Victor VBS-68','0.68',3,4,4,'ทนขึ้น คุมลูกดี'],
+['Victor VBS-70','0.70',2,3,5,'ทนมาก เหมาะมือใหม่'],
+['Li-Ning No.1','0.65',5,4,2,'แรงดีดสูง ฟีลแข็ง เสียงคม'],
+['Li-Ning No.5','≈0.69',3,4,4,'ทน ฟีลนุ่ม'],
+['Ashaway Zymax 62 Fire','0.62',5,3,1,'เส้นเล็กมาก ดีดสูง รับเอ็นตึงได้สูง'],
+['Ashaway Zymax 66 Fire','0.66',4,4,3,'แรงดีดดี ทนกว่า 62']
+];
+
+const SH=[
+['Yonex Aerosensa 50 (AS-50)','ขนห่าน','แข่งขันระดับสูง','ทัวร์นาเมนต์ วิถีลูกนิ่งที่สุด'],
+['Yonex Aerosensa 40 / 30','ขนห่าน','แข่งขัน','ซ้อมจริงจังและแข่งระดับสโมสร'],
+['Victor Master Ace','ขนห่าน','แข่งขัน','การแข่งขันและซ้อมระดับสูง'],
+['Li-Ning A+ series','ขนห่าน / ขนเป็ด','แข่งขันถึงซ้อม','ใช้ในรายการที่ Li-Ning สนับสนุน'],
+['RSL Classic Tourney','ขนห่าน','แข่งขัน','ลูกคลาสสิกที่ใช้ในรายการแข่งมานาน'],
+['ลูกขนเป็ดทั่วไป','ขนเป็ด','ซ้อม','เล่นประจำ ราคาประหยัดกว่าขนห่าน'],
+['Yonex Mavis 350 / 2000','ไนลอน','ซ้อม','มือใหม่ เล่นนอกบ้าน ทนมาก แต่วิถีลูกต่างจากลูกขนไก่']
+];
+
+const SHF=[
+['พื้นยางไม่ทิ้งรอย','ยาง Gum rubber ยึดเกาะพื้นยางหรือพื้นไม้ ไม่ลื่น และไม่ทิ้งรอยบนคอร์ท'],
+['ประคองข้างเท้า','ต้องมีโครงด้านข้างแข็ง กันเท้าไหลออกตอนเบรกด้านข้างและพุ่งรับลูก'],
+['พื้นเตี้ยและแบน','จุดศูนย์ถ่วงต่ำลดโอกาสข้อเท้าพลิก ต่างจากรองเท้าวิ่งที่ส้นสูง'],
+['กันกระแทกส้นและหน้าเท้า','รับแรงจากการกระโดดตบและก้าวลันจ์ ปลายเท้าควรเสริมกันสึกจากการลาก']
+];
+const SHT=[
+['Power Cushion 65 Z','Yonex','ออลราวด์ ยอดขายสูงสุดของ Yonex','Power Cushion+, Radial Blade Sole, Durable Skin'],
+['Eclipsion Z','Yonex','เน้นความมั่นคงด้านข้าง','Power Cushion+, Hyper msLITE'],
+['Aerus Z','Yonex','เบามาก เคลื่อนที่ไว','Power Cushion, Power Graphite Lite'],
+['Comfort Z','Yonex','นุ่มสบาย เท้ากว้าง','Power Cushion+'],
+['P9200 / A970','Victor','นุ่ม ซัพพอร์ตแน่น','ENERGYMAX, Light Resilient EVA'],
+['Ranger / Saga','Li-Ning','กันกระแทกดี ราคาคุ้ม','Boom Cushion, Probar Loc'],
+['Wave Fang / Wave Claw','Mizuno','ทรงเท้ากว้างแบบญี่ปุ่น เบา','Mizuno Wave'],
+['Gel-Blade / Court Control','Asics','รองเท้าคอร์ทในร่มที่นักแบดนิยม','GEL Cushioning']
+];
+
+const GEAR=[
+['กริปพันด้าม','Overgrip แบบ PU บางรัดมือ มีทั้งแบบเหนียวและแบบแห้ง Towel grip ผ้าขนหนูซับเหงื่อดีแต่สะสมเชื้อ ต้องเปลี่ยนบ่อย Replacement grip พันแทนกริปเดิมจากโรงงาน','เปลี่ยนเมื่อกริปลื่นหรือเริ่มขาด โดยทั่วไปทุก 2–4 สัปดาห์'],
+['กระเป๋า','กระเป๋าใส่ 2, 3, 6, 9 และ 12 ไม้ แบบเป้สะพายหลัง มีช่องรองเท้าแยก รุ่นดีมีชั้นกันความร้อนช่วยถนอมเอ็นและเฟรม','อย่าทิ้งไม้ไว้ในรถกลางแดด ความร้อนทำให้เอ็นคลายและเฟรมเสียรูป'],
+['เสื้อผ้า','เสื้อผ้าแห้งไว ระบายอากาศ กางเกงหรือกระโปรงยืดหยุ่นที่ไม่รั้งตอนลันจ์','ถุงเท้าแบดมีพื้นหนาเสริมส้นและหน้าเท้า ลดเท้าพองและกันกระแทก'],
+['อุปกรณ์ซัพพอร์ต','สนับเข่า สนับข้อเท้า ผ้ารัดข้อมือซับเหงื่อ ผ้าคาดหัว','ช่วยพยุงข้อต่อ แต่ไม่ใช่สิ่งทดแทนการอบอุ่นร่างกายและการพักฟื้น'],
+['เครื่องขึ้นเอ็น','แบบตุ้มถ่วง (Drop weight) ราคาประหยัดและแม่นถ้าใช้ถูก แบบหมุนมือ (Crank) เร็วขึ้น แบบไฟฟ้าตั้งแรงดึงคงที่แม่นยำที่สุด','ระบบยึดไม้ 6 จุดขึ้นไปช่วยกันเฟรมบิดระหว่างขึ้นเอ็น'],
+['อุปกรณ์เสริมไม้','แผ่นยางกันกระแทกหัวไม้ (Grommet) ปลอกหุ้มหัวไม้ เทปป้องกันขอบเฟรม ฝาปิดก้น','เปลี่ยน Grommet ที่แตกทุกครั้งที่ขึ้นเอ็นใหม่ เพื่อกันเอ็นบาดเฟรม'],
+['ตาข่ายและเสา','ตาข่ายลึก 760 มม. ตาข่ายกว้าง 15–20 มม. ขอบบนเป็นแถบผ้าขาวกว้าง 75 มม. ตามกติกา BWF','เสาตั้งบนเส้นข้างคอร์ทประเภทคู่ ไม่ว่าจะเล่นเดี่ยวหรือคู่'],
+['พื้นคอร์ท','พื้นยาง PVC แบบปูทับบนพื้นไม้ เป็นมาตรฐานการแข่งขัน ยึดเกาะดีและซับแรงกระแทก','สนามในร่มควรไม่มีลมจากพัดลมหรือแอร์เป่าผ่านคอร์ท เพราะลูกเบามาก'],
+['อุปกรณ์ฝึกซ้อม','เครื่องยิงลูก บันไดฝึกฝีเท้า กรวย ยางยืด และไม้ถ่วงน้ำหนักสำหรับฝึกแรงสวิง','ไม้ถ่วงน้ำหนักใช้แค่วอร์มอัพสั้น ๆ ไม่ควรใช้ตีลูกจริงนาน']
+];
+
+const CARE=[
+['ระวังไม้ชนกัน','ตีคู่แล้วไม้กระทบกันที่ขอบ เป็นสาเหตุหักอันดับต้น ๆ ของไม้คาร์บอน'],
+['หลีกเลี่ยงความร้อน','ห้องโดยสารรถกลางแดดร้อนจนเอ็นคลายและเรซินในเฟรมอ่อนตัว'],
+['ตั้งเอ็นให้เหมาะ','ไม่เกินค่าสูงสุดบนไม้ และขึ้นเอ็นกับช่างที่ใช้เครื่องยึดหลายจุด'],
+['เปลี่ยนกริปสม่ำเสมอ','กริปเก่าลื่นทำให้ต้องบีบแน่น จนข้อมือและข้อศอกล้าเร็ว']
+];
+
+const GL=[
+['Sweet spot','จุดหวานบนหน้าเอ็นที่ตีแล้วลูกพุ่งดีที่สุดและสั่นน้อยที่สุด'],
+['Swing weight','ความรู้สึกหนักเวลาเหวี่ยง เกิดจากทั้งน้ำหนักและบาลานซ์รวมกัน'],
+['Repulsion','แรงดีดของลูกออกจากหน้าไม้'],
+['Clear','ลูกโยนสูงไปท้ายคอร์ท'],
+['Smash','ลูกตบกดลงอย่างแรง'],
+['Drop','ลูกหยอดให้ตกหน้าเน็ตฝั่งตรงข้าม'],
+['Drive','ลูกตีแบนเร็วขนานเน็ต'],
+['Net kill','การตบหรือกดลูกที่ลอยสูงเหนือเน็ต'],
+['Lift','ลูกงัดจากหน้าเน็ตขึ้นไปหลังคอร์ท'],
+['Lunge','ก้าวยาวพุ่งไปรับลูก'],
+['Split step','ก้าวกระโดดเล็กเตรียมรับลูก ช่วยออกตัวเร็ว'],
+['Grommet','ปลอกยางที่รูร้อยเอ็นบนเฟรม'],
+['Main / Cross','เอ็นแนวตั้ง และเอ็นแนวนอน'],
+['Prestretch','การดึงเอ็นค้างก่อนขึ้น เพื่อลดการคลายตัว'],
+['Unstrung','ไม้เปล่ายังไม่ขึ้นเอ็น สเปกบาลานซ์ส่วนใหญ่วัดแบบนี้'],
+['Let','ขอเล่นใหม่โดยไม่นับแต้ม เช่นลูกจากคอร์ทข้าง ๆ เข้ามา'],
+['Rally point','ระบบนับคะแนนที่ทุกลูกได้แต้ม เล่น 21 แต้ม 2 ใน 3 เกม'],
+['Setting','เมื่อเสมอ 20–20 ต้องนำ 2 แต้ม สูงสุดเกมจบที่ 30']
+];
+
+const PARTS=[['หัวไม้','เฟรมที่ร้อยเอ็น ขนาดและทรงกำหนดจุดหวาน'],['ข้อต่อ T','จุดเชื่อมหัวไม้กับก้าน ไม้ดีขึ้นรูปเป็นชิ้นเดียว'],['ก้าน','กำหนดความแข็ง ความยืดหยุ่น และการคืนตัว'],['ด้ามจับ','ไส้ไม้หรือโฟมหุ้มกริป กำหนดขนาด G'],['เอ็น','เส้นใยไนลอนสังเคราะห์ กำหนดแรงดีดและฟีล'],['Grommet','ปลอกยางกันเอ็นบาดเฟรม'],['ฝาปิดก้น','บางรุ่นมีเทคโนโลยีปรับน้ำหนักซ่อนอยู่'],['กริป','ผิวสัมผัสที่มือ เปลี่ยนได้ตามชอบ']];
+
+const $=id=>document.getElementById(id);
+const S={q:'',brand:'all',style:'any',bal:'all',lv:'all',sort:'bp-desc',cmp:[2,9,13],bp:300,quiz:{lv:'2',st:'control',fm:'x',pw:'2'},tb:'all'};
+
+function dots(n){return '<span class="dots" aria-hidden="true">'+[1,2,3,4,5].map(i=>`<i class="${i<=n?'on':''}"></i>`).join('')+'</span>'}
+const pct=bp=>Math.max(0,Math.min(100,(bp-270)/40*100));
+
+function card(r){
+  const on=S.cmp.includes(r.id);
+  return `<article class="rk">
+  <div class="top"><span>${esc(r.b)}</span><span class="st" style="--c:${ST[r.s].c}">${ST[r.s].t}</span></div>
+  <h3>${esc(r.n)}</h3>${r.old?'<span class="leg">รุ่นในตำนาน เลิกผลิตแล้ว</span>':''}
+  <div class="gauge" title="จุดบาลานซ์ ${r.bp} มม."><div class="tk"></div><div class="pt" style="left:${pct(r.bp)}%"></div></div>
+  <div class="gl"><span>หัวเบา</span><span><b>${r.bp} มม.</b> · ${BCT[r.c]}</span><span>หัวหนัก</span></div>
+  <div class="sp">
+    <div><small>ก้าน</small><b>${dots(r.fx)}${FX[r.fx]}</b></div>
+    <div><small>น้ำหนัก</small><b>${esc(r.w)}</b></div>
+    <div><small>เอ็นสูงสุด</small><b>${r.t} ปอนด์</b></div>
+    <div><small>ระดับ · ราคา</small><b>${LV[r.lv]} · ${TIER[r.tr]}</b></div>
+  </div>
+  <div class="tags">${r.tech.map(t=>`<span>${esc(t)}</span>`).join('')}</div>
+  <p>${esc(r.d)}</p>
+  <button class="cmpb" data-id="${r.id}" aria-pressed="${on}">${on?'อยู่ในรายการเปรียบเทียบ':'+ เพิ่มเปรียบเทียบ'}</button>
+  </article>`;
+}
+
+function filtered(){
+  const q=S.q.trim().toLowerCase();
+  let L=RK.filter(r=>(S.brand==='all'||r.b===S.brand)&&(S.style==='any'||r.s===S.style)&&(S.bal==='all'||r.c===S.bal)&&(S.lv==='all'||r.lv==+S.lv)
+    &&(!q||[r.b,r.n,ST[r.s].t,BCT[r.c],FX[r.fx],r.d,...r.tech].join(' ').toLowerCase().includes(q)));
+  const k=S.sort;
+  L.sort((a,b)=>k==='bp-desc'?b.bp-a.bp:k==='bp-asc'?a.bp-b.bp:k==='fx-desc'?b.fx-a.fx||b.bp-a.bp:k==='fx-asc'?a.fx-b.fx||a.bp-b.bp:k==='tier'?a.tr-b.tr||a.b.localeCompare(b.b):a.b.localeCompare(b.b)||b.bp-a.bp);
+  return L;
+}
+
+function chips(el,key,opts){
+  el.innerHTML=el.firstElementChild.outerHTML+opts.map(([v,t])=>`<button class="chip" data-k="${key}" data-v="${esc(v)}" aria-pressed="${S[key]===v}">${esc(t)}</button>`).join('');
+}
+
+function renderFilters(){
+  const brands=[...new Set(RK.map(r=>r.b))];
+  chips($('fBrand'),'brand',[['all','ทั้งหมด'],...brands.map(b=>[b,b])]);
+  chips($('fStyle'),'style',[['any','ทุกสไตล์'],...Object.entries(ST).map(([k,v])=>[k,v.t])]);
+  chips($('fBal'),'bal',[['all','ทุกโซน'],['hl','หัวเบา'],['ev','สมดุล'],['hh','หัวหนัก']]);
+  chips($('fLv'),'lv',[['all','ทุกระดับ'],['1','มือใหม่'],['2','ทั่วไป'],['3','ขั้นสูง']]);
+}
+
+function renderList(){
+  const L=filtered();
+  $('count').innerHTML=`แสดง <b>${L.length}</b> จาก ${RK.length} รุ่น`;
+  $('list').innerHTML=L.length?L.map(card).join(''):'<div class="empty">ไม่พบไม้ที่ตรงเงื่อนไข ลองล้างตัวกรองบางอย่าง</div>';
+}
+
+function renderCmp(){
+  const sel=S.cmp.map(i=>RK[i]).filter(Boolean);
+  const bar=(lab,val,p,c)=>`<div class="mx"><small><span>${lab}</span><b>${val}</b></small><div class="tr"><i style="width:${p}%;--c:${c}"></i></div></div>`;
+  const wnum=w=>{const m=String(w).match(/(\d)U/);return m?+m[1]:6};
+  let h=sel.map(r=>`<div class="cc"><button class="x" data-rm="${r.id}" aria-label="เอาออก">✕</button>
+    <span class="st" style="--c:${ST[r.s].c}">${ST[r.s].t}</span><h3>${esc(r.b)} ${esc(r.n)}</h3>
+    ${bar('จุดบาลานซ์',r.bp+' มม. · '+BCT[r.c],pct(r.bp),'var(--at)')}
+    ${bar('ความแข็งก้าน',FX[r.fx],r.fx*20,'var(--co)')}
+    ${bar('ความเบา',esc(r.w),Math.min(100,(wnum(r.w)-1)*17),'var(--sp)')}
+    ${bar('เอ็นสูงสุด',r.t+' ปอนด์',(r.t-20)/16*100,'var(--al)')}
+    ${bar('ระดับผู้เล่น',LV[r.lv],r.lv*33.3,'var(--court)')}
+    <div class="tags" style="margin-top:12px">${r.tech.map(t=>`<span>${esc(t)}</span>`).join('')}</div></div>`).join('');
+  for(let i=sel.length;i<3;i++)h+=`<div class="cslot">ช่องว่าง<br>กด “+ เพิ่มเปรียบเทียบ” ที่การ์ดไม้ในคลัง</div>`;
+  $('cmp').innerHTML=h;
+}
+
+function renderRuler(){
+  const g=$('ruler');let h='';
+  const X=mm=>60+mm*1.2963;
+  const z=[[270,290,'#38bdf8'],[290,298,'#f5c242'],[298,315,'#ff6d4a']];
+  h+=z.map(([a,b,c])=>`<rect x="${X(a)}" y="330" width="${X(b)-X(a)}" height="8" rx="2" fill="${c}"/>`).join('');
+  h+=`<line x1="${X(0)}" y1="346" x2="${X(675)}" y2="346" stroke="#ffffff70" stroke-width="2"/>`;
+  for(let m=0;m<=675;m+=25){const big=m%100===0;h+=`<line x1="${X(m)}" y1="346" x2="${X(m)}" y2="${big?360:353}" stroke="#ffffffa0" stroke-width="${big?2:1}"/>`;if(big)h+=`<text x="${X(m)}" y="377" text-anchor="middle">${m}</text>`}
+  h+=`<text x="${X(675)}" y="377" text-anchor="end">675 มม.</text>`;
+  g.innerHTML=h;
+}
+
+const BPD={hl:'น้ำหนักอยู่ค่อนมาทางด้าม ไม้สวิงไวและพลิกหน้าไม้ง่าย ได้เปรียบเวลารับลูกตบ ดันหน้าเน็ต และตีโต้แบบเร็ว แต่ลูกเคลียร์และตบจะเบากว่า',ev:'น้ำหนักกระจายกลาง ๆ ได้ทั้งความเร็วและแรง คุมทิศทางง่าย เป็นจุดเริ่มต้นที่ดีสำหรับคนที่ยังไม่รู้สไตล์ตัวเอง',hh:'น้ำหนักไปอยู่ที่หัว ไม้มีโมเมนตัมสูง ลูกตบหนักและเคลียร์ไปไกลโดยไม่ต้องออกแรงมาก แต่สวิงกลับช้ากว่าและข้อมือล้าเร็วกว่า'};
+function setBp(v,anim){
+  S.bp=v;const c=bc(v),x=60+v*1.2963;
+  $('ful').setAttribute('transform',`translate(${x} 182)`);
+  const rk=$('rk');rk.style.transformOrigin=`${x/10}% 47.9%`;rk.style.transformBox='view-box';
+  if(anim){rk.classList.remove('wob');void rk.getBBox();rk.classList.add('wob')}
+  $('bpv').textContent=v+' มม.';$('bpc').textContent=BCT[c];$('bpd').textContent=BPD[c];
+  const nr=RK.filter(r=>!r.old).map(r=>[Math.abs(r.bp-v),r]).sort((a,b)=>a[0]-b[0]).slice(0,4);
+  $('near').innerHTML='รุ่นที่บาลานซ์ใกล้เคียง '+nr.map(([,r])=>`<span>${esc(r.b)} ${esc(r.n)} · ${r.bp}</span>`).join('');
+}
+
+function quiz(){
+  const lv=+S.quiz.lv,st=S.quiz.st,fm=S.quiz.fm,pw=+S.quiz.pw;
+  let bal=st==='attack'?'hh':st==='speed'?'hl':'ev';
+  if(fm==='df')bal='hl';else if(fm==='db'&&st!=='speed')bal='hh';
+  let fx=Math.max(1,Math.min(5,lv+pw-1));
+  const wt=lv===1||pw===1?'4U–5U (เบา)':pw===3&&lv===3?'3U':'4U';
+  const ten=lv===1?'20–23 ปอนด์':lv===2?(pw===3?'24–26 ปอนด์':'22–25 ปอนด์'):(pw===1?'24–26 ปอนด์':'26–29 ปอนด์');
+  const tgt={hl:286,ev:294,hh:301}[bal];
+  const list=RK.filter(r=>!r.old).map(r=>[Math.abs(r.bp-tgt)*1.2+Math.abs(r.fx-fx)*3+Math.abs(r.lv-lv)*4+(r.s===st?0:3)+(r.c===bal?0:6),r]).sort((a,b)=>a[0]-b[0]).slice(0,5);
+  $('res').innerHTML=`<h3>ไม้ที่เหมาะกับคุณ</h3>
+  <div class="big"><div><small>บาลานซ์</small><b>${BCT[bal]}</b></div><div><small>ก้าน</small><b>${FX[fx]}</b></div><div><small>น้ำหนัก</small><b>${wt}</b></div><div><small>ความตึงเอ็น</small><b>${ten}</b></div></div>
+  <div class="pick">${list.map(([,r])=>`<div><span><b>${esc(r.b)} ${esc(r.n)}</b><br><span>${ST[r.s].t} · ${r.bp} มม. · ก้าน${FX[r.fx]} · ${TIER[r.tr]}</span></span><button class="chip" data-add="${r.id}">${S.cmp.includes(r.id)?'อยู่ในรายการเทียบ':'+ เทียบ'}</button></div>`).join('')}</div>
+  <p class="note">คำแนะนำเป็นจุดเริ่มต้น ควรลองจับไม้จริงหรือยืมเพื่อนตีก่อนซื้อ</p>`;
+}
+
+function renderStatic(){
+  const W=[['2U','90–94 ก.',100],['3U','85–89 ก.',86],['4U','80–84 ก.',72],['5U','75–79 ก.',58],['6U','70–74 ก.',44],['7U','65–69 ก.',30]];
+  $('wrows').innerHTML=W.map(([a,b,p])=>`<div class="row"><b>${a}</b><div class="tr"><i style="width:${p}%"></i></div><em>${b}</em></div>`).join('');
+  $('frows').innerHTML=[1,2,3,4,5].map(i=>`<div class="row"><b>${FX[i]}</b><div class="tr"><i style="width:${i*20}%;background:var(--co)"></i></div><em>${['','มือใหม่','ทั่วไป','ทั่วไป–สูง','ขั้นสูง','มืออาชีพ'][i]}</em></div>`).join('');
+  const T=[['มือใหม่','18–22',40],['ทั่วไป','22–25',58],['ขั้นสูง','25–28',76],['มืออาชีพ','28–32+',94]];
+  $('trows').innerHTML=T.map(([a,b,p])=>`<div class="row"><b>${a}</b><div class="tr"><i style="width:${p}%;background:var(--acc)"></i></div><em>${b} ปอนด์</em></div>`).join('');
+  $('parts').innerHTML=PARTS.map(([a,b],i)=>`<div><h4><span>${i+1}</span>${a}</h4><p>${b}</p></div>`).join('');
+  $('blist').innerHTML=BR.map(([n,m,d,s])=>`<div class="panel brand"><span class="bn">${n}</span><span class="meta">${m} · ${RK.filter(r=>r.b===n).length} รุ่นในคลัง</span><p>${d}</p><div class="rows">${s.map(([a,b])=>`<div class="row" style="grid-template-columns:minmax(0,1fr) auto"><b>${a}</b><em>${b}</em></div>`).join('')}</div></div>`).join('');
+  $('stbl').tBodies[0].innerHTML=STR.map(([n,g,r,c,d,t])=>`<tr><td><b>${n}</b></td><td>${g} มม.</td><td><span class="mb" style="--c:var(--at)"><i style="width:${r*20}%"></i></span> ${r}</td><td><span class="mb" style="--c:var(--co)"><i style="width:${c*20}%"></i></span> ${c}</td><td><span class="mb" style="--c:var(--sp)"><i style="width:${d*20}%"></i></span> ${d}</td><td>${t}</td></tr>`).join('');
+  $('shtbl').tBodies[0].innerHTML=SH.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join('');
+  $('shoeF').innerHTML=SHF.map(([a,b])=>`<div class="panel"><h3>${a}</h3><p class="small">${b}</p></div>`).join('');
+  $('shoeT').tBodies[0].innerHTML=SHT.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join('');
+  $('glist').innerHTML=GEAR.map(([a,b,c])=>`<div class="panel"><h3>${a}</h3><p>${b}</p><p class="small">${c}</p></div>`).join('');
+  $('clist').innerHTML=CARE.map(([a,b])=>`<div class="panel"><h3>${a}</h3><p class="small">${b}</p></div>`).join('');
+  $('gl').innerHTML=GL.map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('');
+  $('nR').textContent=RK.length;$('nB').textContent=BR.length;$('nT').textContent=TE.length;$('nS').textContent=STR.length;
+}
+
+function renderTech(){
+  chips($('fTech'),'tb',[['all','ทั้งหมด'],...[...new Set(TE.map(t=>t[0]))].map(b=>[b,b])]);
+  $('tlist').innerHTML=TE.filter(t=>S.tb==='all'||t[0]===S.tb).map(([b,n,d])=>`<div><small>${b}</small><b>${n}</b><p>${d}</p></div>`).join('');
+}
+
+function toggleCmp(id){
+  const i=S.cmp.indexOf(id);
+  if(i>=0)S.cmp.splice(i,1);else{if(S.cmp.length>=3)S.cmp.shift();S.cmp.push(id)}
+  renderList();renderCmp();quiz();save();
+}
+
+function save(){try{window.claude?.hot?.snapshot?.(()=>S)}catch(e){}}
+
+function start(d){
+  if(d&&typeof d==='object'){for(const k of ['q','brand','style','bal','lv','sort','tb'])if(typeof d[k]==='string')S[k]=d[k];
+    if(Array.isArray(d.cmp))S.cmp=d.cmp.filter(i=>RK[i]).slice(0,3);if(typeof d.bp==='number')S.bp=d.bp;if(d.quiz)Object.assign(S.quiz,d.quiz)}
+  renderStatic();renderRuler();renderFilters();renderTech();
+  $('q').value=S.q;$('sort').value=S.sort;$('bpr').value=S.bp;
+  $('qLv').value=S.quiz.lv;$('qSt').value=S.quiz.st;$('qFm').value=S.quiz.fm;$('qPw').value=S.quiz.pw;
+  setBp(S.bp,false);renderList();renderCmp();quiz();
+
+  $('bpr').addEventListener('input',e=>{setBp(+e.target.value,true);save()});
+  $('q').addEventListener('input',e=>{S.q=e.target.value;renderList();save()});
+  $('sort').addEventListener('change',e=>{S.sort=e.target.value;renderList();save()});
+  document.addEventListener('click',e=>{
+    const c=e.target.closest('[data-k]');
+    if(c){S[c.dataset.k]=c.dataset.v;if(c.dataset.k==='tb')renderTech();else{renderFilters();renderList()}save();return}
+    const b=e.target.closest('.cmpb');if(b){toggleCmp(+b.dataset.id);return}
+    const a=e.target.closest('[data-add]');if(a){toggleCmp(+a.dataset.add);return}
+    const x=e.target.closest('[data-rm]');if(x){toggleCmp(+x.dataset.rm)}
+  });
+  $('qf').addEventListener('change',()=>{S.quiz={lv:$('qLv').value,st:$('qSt').value,fm:$('qFm').value,pw:$('qPw').value};quiz();save()});
+  $('qf').addEventListener('submit',e=>e.preventDefault());
+  save();
+}
+
+addEventListener('claude:export',e=>e.detail.setRows('#list',RK.map(r=>({'แบรนด์':r.b,'รุ่น':r.n,'สไตล์':ST[r.s].t,'จุดบาลานซ์ (มม.)':r.bp,'โซน':BCT[r.c],'ก้าน':FX[r.fx],'น้ำหนัก':r.w,'เอ็นสูงสุด (ปอนด์)':r.t,'ระดับ':LV[r.lv],'ราคา':TIER[r.tr],'เทคโนโลยี':r.tech.join(', '),'รายละเอียด':r.d+(r.old?' (เลิกผลิต)':'')}))));
+
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
