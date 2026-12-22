@@ -4,18 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>คู่มืออุปกรณ์แบดมินตัน</title>
-<meta name="claude:search" content="เว็บคู่มืออุปกรณ์แบดมินตันภาษาไทย หน้าแรกมีไม้แบด 3 มิติที่หมุนและเลื่อนจุดบาลานซ์ได้ พื้นสีเปลี่ยนตามสไตล์บุก สปีด คอนโทรล ออลราวด์ มีคลังไม้ 335 รุ่นจาก 20 แบรนด์รวมรุ่นใหม่ปี 2025–2026 พร้อมภาพและลิงก์รูปจริง ตัวกรอง แผนที่บาลานซ์ ตัวเปรียบเทียบ และตัวช่วยเลือกไม้ รวมเอ็น ลูกแบด รองเท้า ขนาดคอร์ท และคำศัพท์ คล้ายแคตตาล็อกร้านไม้แบด">
+<meta name="claude:search" content="เว็บคู่มืออุปกรณ์แบดมินตันภาษาไทย หน้าแรกเป็นฉาก 3 มิติเต็มจอพื้นเขียว เลื่อนแล้วไม้กับลูกขนไก่เคลื่อนตามวิถีลูกตบ ลูกดาด ลูกหยอด และลูกเคลียร์ แล้วจบที่ตัวเลื่อนจุดบาลานซ์ มีคลังไม้ 335 รุ่นจาก 20 แบรนด์รวมรุ่นใหม่ปี 2025–2026 พร้อมภาพและลิงก์รูปจริง ตัวกรอง แผนที่บาลานซ์ ตัวเปรียบเทียบ และตัวช่วยเลือกไม้ รวมเอ็น ลูกแบด รองเท้า ขนาดคอร์ท และคำศัพท์ คล้ายแคตตาล็อกร้านไม้แบด">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600;700&family=Pridi:wght@600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
---bg:light-dark(#ffffff,#121315);--ink:light-dark(#111214,#f4f4f1);--mut:light-dark(#575a61,#adb1b9);
---soft:light-dark(#f2f2ef,#1b1d20);--line:light-dark(#d9dadc,#34373d);
---at:#ff5a2b;--sp:#4fc3ff;--co:#b79bff;--al:#ffd02e;--k:#111214;--field:var(--at)}
+--bg:light-dark(#fdf8ec,#0c1c16);--ink:light-dark(#14241d,#fbf3e1);--mut:light-dark(#545f57,#adbdb2);
+--soft:light-dark(#f4ecd9,#132a20);--line:light-dark(#d9cfb8,#2e493c);--cr:#fff3d9;--dk:#12251d;
+--at:#ff5a2b;--sp:#4fc3ff;--co:#b79bff;--al:#ffd02e;--k:#111214;--field:#0f4a37}
+h1,h2,.dsp,.read strong,.spd b,.num b,.bl>b{font-family:Pridi,Anuphan,serif;font-weight:700!important;letter-spacing:0!important}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
-html{scroll-behavior:smooth;scroll-padding-top:64px}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Anuphan,'IBM Plex Sans Thai','Noto Sans Thai',system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,h4{margin:0;font-weight:700;line-height:1.2;text-wrap:balance}
 h1{font-size:clamp(42px,6.2vw,80px);line-height:1.12;letter-spacing:-.015em}
@@ -28,7 +29,7 @@ button{cursor:pointer;background:none;border:0;padding:0;text-align:start}
 .band{padding-block:clamp(48px,7vw,104px);padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1240px;margin:0 auto}
 .soft{background:var(--soft)}
-.fld{background:var(--fd);color:var(--k);--ink:var(--k);--mut:#2b2c30;--line:#11121438;--bg:var(--fd)}
+.fld{background:var(--fd);color:var(--cr);--k:var(--cr);--ink:var(--cr);--mut:#f3e6c9d9;--line:#fff3d945;--bg:var(--fd);border-radius:clamp(28px,4vw,56px);margin-inline:clamp(6px,1vw,14px)}
 .lead{color:var(--mut);font-size:18px;max-width:62ch;margin-top:12px}
 .hd{margin-bottom:clamp(24px,3.4vw,44px)}
 .sm{font-size:15px;color:var(--mut)}
@@ -39,35 +40,54 @@ button{cursor:pointer;background:none;border:0;padding:0;text-align:start}
 .pill:hover{border-color:var(--ink)}
 .pill[aria-pressed=true],.pill.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .solid{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.fld .solid,.fld .pill[aria-pressed=true]{background:var(--k);color:#fff}
+.fld .solid,.fld .pill[aria-pressed=true],.stage .solid{background:var(--cr);color:var(--dk);border-color:var(--cr)}.res .solid{background:var(--dk);color:var(--cr);border-color:var(--dk)}
 .pills{display:flex;flex-wrap:wrap;gap:8px}
 
-/* nav */
-nav{position:sticky;top:0;z-index:20;background:var(--field);color:var(--k);transition:background .6s}
-nav div{display:flex;align-items:center;gap:2px;max-width:1240px;margin:0 auto;overflow-x:auto;scrollbar-width:none;padding-inline:max(4vw,16px)}
-@media(min-width:1348px){nav div{padding-inline:0}}
-nav b{flex:none;font-size:18px;margin-right:auto;padding-right:22px;display:flex;align-items:center;gap:8px}
-nav a{flex:none;color:inherit;text-decoration:none;font-weight:500;font-size:15.5px;padding:15px 12px;border-radius:8px}
-nav a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+/* nav: brand on the left, glass pill with links and the compare count */
+nav{position:fixed;inset:12px 0 auto;z-index:20;color:var(--cr);pointer-events:none}
+nav>div{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:1300px;margin:0 auto;padding-inline:max(2vw,10px)}
+nav>div>*{pointer-events:auto}
+nav .br{flex:none;display:flex;align-items:center;gap:8px;font:700 20px/1 Pridi,serif;color:inherit;text-decoration:none;border-radius:99px;padding:12px 16px;transition:background .3s}
+nav .gl{display:flex;align-items:center;gap:4px;border:1px solid #fff3d955;border-radius:99px;padding:5px;background:#ffffff1f;-webkit-backdrop-filter:blur(16px) saturate(1.3);backdrop-filter:blur(16px) saturate(1.3);transition:background .3s}
+nav .ls{display:flex;overflow-x:auto;scrollbar-width:none;border-radius:99px}
+nav .ls a{flex:none;color:inherit;text-decoration:none;font-weight:500;font-size:15.5px;padding:10px 13px;border-radius:99px}
+nav .ls a:hover{background:#fff3d92e}
+nav .ct2{flex:none;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 8px 0 16px;border-radius:99px;background:var(--dk);color:var(--cr);text-decoration:none;font-weight:600;font-size:15px}
+nav .ct2 i{font-style:normal;display:grid;place-content:center;width:30px;height:30px;border-radius:50%;background:var(--cr);color:var(--dk)}
+nav.past .gl,nav.past .br{background:#0f3d2ee8}
+@media(max-width:860px){nav .br span{display:none}nav .br{padding:10px 14px;background:#0f3d2e99}nav .ls a{padding:10px 11px;font-size:15px}}
 
 /* hero */
-.hero{position:relative;background:var(--field);color:var(--k);--ink:var(--k);--line:#11121445;--bg:var(--field);transition:background .6s;overflow:hidden;padding-block:clamp(20px,3vw,44px) clamp(28px,3.5vw,48px)}
-.hero .wrap{position:relative;display:grid;align-content:space-between;gap:34px;min-height:min(780px,calc(100svh - 130px));pointer-events:none}
-.hero .wrap>*{max-width:560px}
-.hero button,.hero input{pointer-events:auto}
-#hero3d{position:absolute;inset:0}
+#story{height:calc(100svh + 5*85svh);background:var(--field)}
+.stage{position:sticky;top:0;height:100svh;min-height:520px;overflow:hidden;color:var(--cr);--k:var(--cr);--ink:var(--cr);--mut:#fff3d9d0;--line:#fff3d966;--bg:transparent;background:var(--field)}
+.stage::before{content:"";position:absolute;inset:0;background:radial-gradient(75% 65% at 55% 42%,#ffffff2b,transparent 70%),radial-gradient(120% 90% at 50% 45%,transparent 55%,#0000004d)}
+#hero3d{position:absolute;inset:0;z-index:2}
 .v3{touch-action:pan-y;cursor:grab}.v3:active{cursor:grabbing}
 .v3 canvas{position:absolute;inset:0;width:100%!important;height:100%!important;display:block}
-.v3 .fb{position:absolute;height:112%;top:-4%;right:12%;transform:rotate(28deg)}
+.v3 .fb{position:absolute;height:74%;top:25%;right:16%;transform:rotate(28deg)}
 .v3.has3d .fb{display:none}
 .pin{position:absolute;left:0;top:0;pointer-events:none;display:none;font-weight:600;font-size:15px;line-height:1.25;white-space:nowrap;color:var(--k)}
-.has3d .pin{display:block}
+.has3d .pin{display:block}#hero3d .pin{opacity:0;transition:opacity .25s}#hero3d .pin.on{opacity:1}
 .pin i{position:absolute;right:calc(100% + 4px);top:50%;width:44px;border-top:2px solid var(--k)}
 .pin span{display:block;font-size:22px;font-weight:700}
-.hero .sub{font-size:19px;margin-top:18px;max-width:40ch;line-height:1.55}
+.sn{position:absolute;z-index:3;inset:0;max-width:1300px;margin:0 auto;padding:96px max(4vw,18px) 64px;display:grid;align-content:center;pointer-events:none;opacity:0;visibility:hidden;transform:translateY(46px);transition:opacity .4s,transform .55s cubic-bezier(.2,.8,.2,1),visibility 0s .4s}
+.sn.up{transform:translateY(-46px)}.sn.on{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+.sn>div{width:min(470px,42%);display:grid;gap:16px;justify-items:start}.sn.r>div{margin-left:auto}
+.sn a,.sn button,.sn input{pointer-events:auto}
+.sn h2{font-size:clamp(64px,10vw,150px);line-height:1.15}.sn h3{font:600 clamp(24px,2.4vw,34px)/1.3 Pridi,serif}.sn p{font-size:18px;line-height:1.6}
+.sn .sh{display:flex;flex-wrap:wrap;gap:8px}.sn .sh span{border:1.5px solid var(--line);border-radius:99px;padding:5px 15px;font-weight:600;font-size:15.5px}
+.sn a.go{text-decoration:none}.sn .go{min-height:52px;padding-inline:24px;font-weight:600;font-size:17px}
+.sn.s0{z-index:1;align-content:start;justify-items:center;text-align:center;padding-top:clamp(88px,12svh,140px);max-width:none}
+.sn.s0 h1{font-size:clamp(64px,min(11.2vw,21svh),190px);line-height:1.22}.sn.s0 h1 u{position:relative;text-decoration:none}
+.sn.s0 h1 svg{position:absolute;left:0;bottom:.13em;width:100%;height:.12em;overflow:visible}
+.s0b{z-index:3;align-content:end;padding-bottom:58px}.s0b>div{width:100%;max-width:none;display:flex;justify-content:space-between;align-items:end;gap:24px}.s0b p{max-width:27ch;font-size:19px;font-weight:500;line-height:1.5}
+.sn.s5>div{width:min(470px,44%);display:block}.s5 .near{align-items:baseline}.s5 h2{font-size:clamp(34px,4.4vw,58px)!important;margin-bottom:18px}
+.dots{position:absolute;z-index:4;left:50%;bottom:14px;transform:translateX(-50%);display:flex}
+.dots button{width:30px;height:32px;display:grid;place-content:center}.dots i{width:8px;height:8px;border-radius:9px;background:var(--cr);opacity:.45;transition:.3s}.dots [aria-current=true] i{opacity:1;height:18px}
+.pg{position:absolute;z-index:4;right:22px;top:50%;height:130px;width:2px;margin-top:-65px;background:#fff3d940;border-radius:9px}.pg i{position:absolute;inset:0 0 auto;height:26%;width:4px;left:-1px;border-radius:9px;background:var(--cr)}
 .sty{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
 .sty button{padding:10px 14px;border-radius:14px;border:1.5px solid var(--line);font-weight:600;min-height:48px;text-align:center}
-.sty button[aria-pressed=true]{background:var(--k);color:#fff;border-color:var(--k)}
+.sty button[aria-pressed=true]{background:var(--k);color:var(--dk);border-color:var(--k)}
 .read{display:flex;align-items:flex-end;gap:14px;margin-top:22px}
 .read strong{font-size:clamp(72px,9vw,120px);line-height:.86;font-weight:700;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
 .read span{font-size:22px;font-weight:600;line-height:1.2}
@@ -77,11 +97,12 @@ input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:9px;ba
 input[type=range]::-moz-range-track{height:4px;border-radius:9px;background:var(--k)}
 input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-13px;border-radius:50%;background:#fff;border:4px solid var(--k)}
 input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:#fff;border:4px solid var(--k)}
-.ends{display:flex;justify-content:space-between;font-size:14px;font-weight:500}
-#bpd{margin-top:14px;font-size:16px;min-height:5em}
+.ends{width:100%;display:flex;justify-content:space-between;font-size:14px;font-weight:500}
+#bpd{margin-top:12px;font-size:16px;min-height:4.8em}
 .near{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:15px;margin-top:8px}
 .near button{font-weight:600;text-decoration:underline;text-underline-offset:4px;min-height:32px}
 
+@media(min-width:861px){.sn.s0 h1 br{display:none}}
 /* catalogue */
 .tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-bottom:14px}
 .tabs .pill{flex:none;font-size:17px;font-weight:600;padding-inline:20px}
@@ -120,7 +141,7 @@ option,optgroup{background:light-dark(#fff,#1b1d20);color:light-dark(#111214,#f4
 
 /* tray */
 #tray{position:fixed;z-index:15;left:50%;bottom:16px;transform:translate(-50%,160%);display:flex;align-items:center;gap:14px;background:var(--k);color:#fff;border-radius:99px;padding:8px 8px 8px 22px;font-weight:500;transition:transform .35s cubic-bezier(.2,.8,.2,1);white-space:nowrap;visibility:hidden}
-#tray.on{transform:translate(-50%,0);visibility:visible}
+#tray{display:none}#tray.on{transform:translate(-50%,0);visibility:visible}
 #tray a{background:#fff;color:var(--k);text-decoration:none;font-weight:600;border-radius:99px;padding:10px 20px}
 
 /* compare */
@@ -137,10 +158,10 @@ option,optgroup{background:light-dark(#fff,#1b1d20);color:light-dark(#111214,#f4
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px);align-items:start}
 fieldset{border:0;padding:0;margin:0 0 22px}legend{font-weight:600;font-size:17px;padding:0;margin-bottom:10px}
 .opt{position:relative}.opt input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
-.opt:has(:checked){background:var(--k);color:#fff;border-color:var(--k)}.opt:has(:focus-visible){outline:3px solid var(--k);outline-offset:3px}
-.res{background:#fff;color:var(--k);border-radius:28px;overflow:hidden;--ink:#111214;--mut:#575a61;--line:#d9dadc;--bg:#fff}
+.opt:has(:checked){background:var(--k);color:var(--dk);border-color:var(--k)}.opt:has(:focus-visible){outline:3px solid var(--k);outline-offset:3px}
+.res{--k:#111214;background:#fff;color:var(--k);border-radius:28px;overflow:hidden;--ink:#111214;--mut:#575a61;--line:#d9dadc;--bg:#fff}
 .res .pic{border-radius:0;aspect-ratio:2/1;margin:0}.res .pic .rs{height:250%;top:-16%;left:56%;transform:rotate(58deg)}
-.res .pic .t{position:absolute;left:24px;top:22px;max-width:46%}.res .pic h3{font-size:clamp(24px,2.8vw,34px)}
+.res .pic .ph{inset:0 0 0 auto;width:auto;height:100%;aspect-ratio:9/10}.res .pic .t{position:absolute;left:24px;top:22px;max-width:46%}.res .pic h3{font-size:clamp(24px,2.8vw,34px)}
 .res .in{padding:22px 24px 24px}
 .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:16px}
 .facts small,.dl small{display:block;color:var(--mut);font-size:14px}.facts b{font-size:17px;line-height:1.3;display:block}
@@ -205,12 +226,12 @@ td:first-child{font-weight:600}
 .ic{width:72px;height:72px;display:block;margin-bottom:12px}
 dl{columns:3;column-gap:44px;margin:0}dl div{break-inside:avoid;padding:12px 0;border-top:1.5px solid var(--line)}
 dt{font-weight:700;font-size:18px}dd{margin:0;color:var(--mut);font-size:16px}
-footer{background:var(--k);color:#c9ccd2;font-size:15px}footer h2{color:#fff;margin-bottom:22px}
+footer{background:#0a2b20;color:#cfdccf;font-size:15px}footer h2{color:#fff;margin-bottom:22px}
 footer a{color:#fff}
 
 /* dialog */
 dialog{border:0;padding:0;margin:auto;width:min(1080px,calc(100vw - 24px));max-width:none;max-height:calc(100dvh - 24px);border-radius:28px;background:var(--bg);color:var(--ink);overflow:auto}
-dialog::backdrop{background:#000a}
+dialog::backdrop{background:#06140ecc}
 .dg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
 .dg .v3{position:relative;background:var(--fd);min-height:640px;overflow:hidden}
 .dg .v3 .fb{right:22%}
@@ -248,13 +269,16 @@ dialog::backdrop{background:#000a}
 
 @media(max-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.bar{grid-template-columns:repeat(2,minmax(0,1fr))}.bar input{grid-column:1/-1}.q4,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.tl,dl{columns:2}.bl{grid-template-columns:minmax(0,1fr) auto}.bl>*:nth-child(2),.bl>*:nth-child(3){grid-column:1/-1}.bl .n{grid-row:1;grid-column:2}}
 @media(max-width:860px){.two,.shu,.crt,.dg{grid-template-columns:minmax(0,1fr)}
-#hero3d{position:relative;inset:auto;height:min(460px,62svh);margin:0 calc(-1*max(4vw,16px)) }
-.hero{display:grid}.hero .wrap{display:contents}.hero .wrap>*{position:relative;max-width:none}#hero3d::after{content:'';position:absolute;inset:auto 0 0;height:28px;background:linear-gradient(transparent,var(--field));pointer-events:none}.hero .tx{order:0}#hero3d{order:1}.hero .cx{order:2}
+#story{height:calc(100svh + 5*70svh)}.pg{right:8px}
+.sn{padding:78px 18px 52px;align-content:end}.sn>div,.sn.r>div{width:100%;gap:10px;margin:0}.sn h2{font-size:clamp(60px,19vw,96px)}.sn p{font-size:16.5px}.sn h3{font-size:23px}
+.sn.s0{padding-top:clamp(70px,10svh,96px)}.sn.s0 h1{font-size:min(23vw,12.5svh);line-height:1.2}.sn.s0 h1 br{display:block}
+.s0b>div{display:grid;justify-items:start;gap:12px}.s0b p{font-size:17px;max-width:none}
+.sn.s5>div{width:100%}.s5 h2{font-size:clamp(28px,8vw,36px)!important;margin-bottom:10px}.s5 .read{margin-top:12px}.s5 .read strong{font-size:58px}.s5 .read span{font-size:18px}#bpd{font-size:15px;min-height:4.8em;margin-top:4px}.s5 input[type=range]{margin-top:0}
 .shu svg{max-width:420px;margin:0 auto}.dg .v3{min-height:400px}.dg .in{padding:22px 20px 26px}.g3{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){body{font-size:16px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 12px}.rk .nm{font-size:17px}.ln{font-size:15px}.ln2{font-size:14px}.pic{border-radius:16px}
 .q4,.g4{grid-template-columns:minmax(0,1fr)}.tl,dl{columns:1}.facts,.spd{grid-template-columns:repeat(2,minmax(0,1fr))}.sty button{padding-inline:4px;font-size:15px}
 .ana{grid-template-columns:112px minmax(0,1fr)}.ana>svg.r{margin-left:-158px}.ana ol{padding-left:30px}
-.ct{gap:0 10px}.ct h3{font-size:16px}.ct .v{font-size:15px}.ct .pic,.slot{border-radius:14px}.z3{grid-template-columns:minmax(0,1fr)}
+.ct{gap:0 10px}.ct .pic:has(.ph)~.add,.ct .add{top:5px;left:5px;width:36px;height:36px;font-size:20px}.ct h3{font-size:16px}.ct .v{font-size:15px}.ct .pic,.slot{border-radius:14px}.z3{grid-template-columns:minmax(0,1fr)}
 .zone div{padding:12px 8px}.zone b{font-size:16px}.zone span{font-size:13px}
 table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:12px;border-bottom:1.5px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td:first-child{padding-inline-start:0;font-size:17px}.stack td:not(:first-child)::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mut)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
@@ -281,28 +305,30 @@ table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 </symbol></defs></svg>
 
 <nav aria-label="หมวดหมู่"><div>
-  <b><svg width="20" height="26" viewBox="0 0 20 26" aria-hidden="true"><path d="M1 1l4 16h10l4-16-4.500 3L10 1 5.500 4z" fill="#fff" stroke="#111214" stroke-width="1.500"/><path d="M5 18h10v2a5 5 0 0 1-10 0z" fill="#111214"/></svg>แบดมินตันไกด์</b>
-  <a href="#rackets">ไม้แบด</a><a href="#compare">เปรียบเทียบ</a><a href="#finder">ช่วยเลือกไม้</a><a href="#basics">อ่านสเปก</a><a href="#brands">แบรนด์</a><a href="#tech">เทคโนโลยี</a><a href="#strings">เอ็น</a><a href="#shuttles">ลูกแบด</a><a href="#shoes">รองเท้า</a><a href="#gear">อุปกรณ์</a><a href="#court">คอร์ท</a><a href="#glossary">ศัพท์</a>
+  <a class="br" href="#story" aria-label="แบดมินตันไกด์ กลับบนสุด"><svg width="21" height="27" viewBox="0 0 20 26" aria-hidden="true"><path d="M1 1l4 16h10l4-16-4.500 3L10 1 5.500 4z" fill="#fff3d9"/><path d="M5 18.500h10v1.500a5 5 0 0 1-10 0z" fill="#ff5a2b"/></svg><span>แบดมินตันไกด์</span></a>
+  <div class="gl"><div class="ls"><a href="#rackets">ไม้แบด</a><a href="#finder">ช่วยเลือกไม้</a><a href="#basics">อ่านสเปก</a><a href="#brands">แบรนด์</a><a href="#tech">เทคโนโลยี</a><a href="#strings">เอ็น</a><a href="#shuttles">ลูกแบด</a><a href="#shoes">รองเท้า</a><a href="#gear">อุปกรณ์</a><a href="#court">คอร์ท</a><a href="#glossary">ศัพท์</a></div>
+  <a class="ct2" href="#compare" aria-label="ไปที่ตารางเปรียบเทียบ">เทียบ <i id="nc">0</i></a></div>
 </div></nav>
 
 <main>
-<header class="hero band" id="balance">
+<header id="story"><div class="stage" id="stage">
+  <div class="sn s0 on"><h1>ตบ. <br>หยอด. <br><u>เลื่อน.<svg viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9Q70 1 197 5" fill="none" stroke="#fff3d9" stroke-width="5" stroke-linecap="round"/></svg></u></h1></div>
   <div id="hero3d" class="v3" aria-label="ไม้แบด 3 มิติ ลากเพื่อหมุน"><svg class="fb" viewBox="-10 -10 250 695"><use href="#rkt"/></svg><div class="pin"><i></i>จุดบาลานซ์<span></span></div></div>
-  <div class="wrap">
-    <div class="tx">
-      <h1>คู่มืออุปกรณ์แบดมินตัน</h1>
-      <p class="sub">ไม้แบด 335 รุ่น เอ็น ลูก รองเท้า และขนาดคอร์ท เริ่มจากเลือกสไตล์ แล้วดูว่าจุดบาลานซ์อยู่ตรงไหนของไม้</p>
-    </div>
-    <div class="cx">
+  <div class="sn s0b on"><div><p>คู่มืออุปกรณ์แบดมินตัน ไม้ 335 รุ่นจาก 20 แบรนด์ พร้อมรูปจริงและจุดบาลานซ์</p><a class="pill solid go" href="#rackets">ดูไม้ทั้งหมด</a></div></div>
+  <div class="sn "><div><h2>บุก</h2><h3>หัวหนัก ตบลงพื้น</h3><p>น้ำหนักอยู่ที่หัวไม้ ลูกเลยพุ่งลงแรงโดยไม่ต้องออกแรงมาก แลกกับการกลับไม้ที่ช้ากว่า</p><div class="sh"><span>ลูกตบ</span><span>หัวหนัก</span><span>ก้านแข็ง</span></div><button class="pill solid go" data-go="attack">ดูไม้บุก <span id="n-attack"></span> รุ่น</button></div></div>
+  <div class="sn r"><div><h2>สปีด</h2><h3>หัวเบา ดาดกลางคอร์ท</h3><p>พลิกหน้าไม้ทันทุกลูก ได้เปรียบตอนรับลูกตบและตีดาดในเกมคู่ แต่ต้องออกแรงเองเวลาตบ</p><div class="sh"><span>ลูกดาด</span><span>หัวเบา</span><span>เฟรมลู่ลม</span></div><button class="pill solid go" data-go="speed">ดูไม้สปีด <span id="n-speed"></span> รุ่น</button></div></div>
+  <div class="sn "><div><h2>คอนโทรล</h2><h3>สมดุล หยอดชิดเน็ต</h3><p>เอ็นอุ้มลูกนานขึ้นอีกนิด เลือกมุมได้แม่น เหมาะกับคนที่ชนะด้วยการวางลูก</p><div class="sh"><span>ลูกหยอด</span><span>บาลานซ์กลาง</span><span>ฟีลนุ่ม</span></div><button class="pill solid go" data-go="control">ดูไม้คอนโทรล <span id="n-control"></span> รุ่น</button></div></div>
+  <div class="sn r"><div><h2>ออลราวด์</h2><h3>ครบทุกช็อต โยนถึงหลัง</h3><p>ไม่สุดทางไหนแต่ทำได้หมด เลือกแบบนี้ก่อนถ้ายังไม่รู้ว่าตัวเองเล่นสไตล์ไหน</p><div class="sh"><span>ลูกเคลียร์</span><span>บาลานซ์กลาง</span><span>เริ่มต้นง่าย</span></div><button class="pill solid go" data-go="all">ดูไม้ออลราวด์ <span id="n-all"></span> รุ่น</button></div></div>
+  <div class="sn s5"><div class="cx"><h2>ลองเลื่อนจุดบาลานซ์</h2>
       <div class="sty" id="sty" role="group" aria-label="สไตล์ไม้"></div>
       <div class="read"><strong id="bpv">302</strong><span><small>มม. จากปลายด้าม</small><b id="bpc">หัวหนัก</b></span></div>
       <input type="range" id="bpr" min="280" max="308" step="1" value="302" aria-label="เลื่อนจุดบาลานซ์">
       <div class="ends"><span>หัวเบา</span><span>หัวหนัก</span></div>
       <p id="bpd"></p>
       <div class="near" id="near"></div>
-    </div>
-  </div>
-</header>
+  </div></div>
+  <div class="dots" id="dots" role="group" aria-label="ฉาก"></div><div class="pg" aria-hidden="true"><i></i></div>
+</div></header>
 
 <section class="band" id="rackets"><div class="wrap">
   <div class="hd"><h2>ไม้แบด <span id="nR">335</span> รุ่น จาก <span id="nB">20</span> แบรนด์</h2>
@@ -329,7 +355,7 @@ table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-bl
   <div class="addsel"><select id="cadd" aria-label="เพิ่มไม้เพื่อเปรียบเทียบ"></select></div>
 </div></section>
 
-<section class="band fld" id="finder" style="--fd:var(--al)"><div class="wrap">
+<section class="band fld" id="finder" style="--fd:#a5350f"><div class="wrap">
   <div class="hd"><h2>ช่วยเลือกไม้ให้เข้ามือ</h2><p class="lead">ตอบสี่ข้อ ผลเปลี่ยนทันทีที่เลือก</p></div>
   <div class="two"><form id="qf"></form><div class="res" id="res" aria-live="polite"></div></div>
 </div></section>
@@ -367,7 +393,7 @@ table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-bl
   </div>
 </div></section>
 
-<section class="band fld" id="tech" style="--fd:var(--co)"><div class="wrap">
+<section class="band fld" id="tech" style="--fd:#4a2a86"><div class="wrap">
   <h2>เทคโนโลยีบนไม้ แปลเป็นภาษาคน</h2><p class="lead">สรุปหน้าที่ของแต่ละชื่อตามที่ผู้ผลิตอธิบาย</p>
   <div class="pills" id="fTech" style="margin-top:22px"></div><div class="tl" id="tlist"></div>
 </div></section>
@@ -383,7 +409,7 @@ table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-bl
   </div>
 </div></section>
 
-<section class="band fld" id="shuttles" style="--fd:var(--sp)"><div class="wrap">
+<section class="band fld" id="shuttles" style="--fd:#0f4c81"><div class="wrap">
   <div class="shu"><div><h2>ลูกแบด เลือกเบอร์ตามอากาศ</h2><p class="lead">ลูกมาตรฐานมีขน 16 ก้านบนหัวไม้ก๊อก หนัก 4.74–5.50 กรัม อากาศร้อนทำให้ลูกพุ่งเร็ว จึงใช้เบอร์ต่ำลง</p>
     <div class="spd"><div><b>76</b>ช้าสุด อากาศร้อนหรือสนามบนที่สูง</div><div><b>77</b>อากาศอุ่น ใช้บ่อยในเขตร้อน</div><div><b>78</b>อากาศเย็นสบาย</div><div><b>79</b>เร็วสุด อากาศหนาว</div></div>
     <p class="sm" style="margin-top:14px">Yonex ใช้เบอร์ 1–5 ซึ่งเทียบกับระบบนี้ได้จากตารางบนหลอด</p></div>
@@ -415,15 +441,15 @@ table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 
 <section class="band soft" id="gear"><div class="wrap"><div class="hd"><h2>อุปกรณ์อื่นที่ต้องมี</h2></div><div class="g3" id="glist" style="row-gap:44px"></div></div></section>
 
-<section class="band fld" id="court" style="--fd:var(--at)"><div class="wrap crt">
+<section class="band fld" id="court" style="--fd:#0f4a37"><div class="wrap crt">
   <div><h2>ขนาดคอร์ทและตาข่าย</h2>
     <div class="pills" id="carea" role="group" aria-label="แสดงพื้นที่" style="margin-top:20px"></div>
     <svg viewBox="0 0 640 316" role="img" aria-label="ผังคอร์ทแบดมินตัน">
       <rect x="20" y="20" width="600" height="273" fill="#d93f14"/>
       <g id="hl" fill="#ffd02e"></g>
       <g stroke="#fff" stroke-width="3" fill="none"><path d="M20 20H620V293H20ZM20 41H620M20 272H620M54 20V293M586 20V293M231 20V293M409 20V293M20 156.500H231M409 156.500H620"/></g>
-      <path d="M320 8V305" stroke="#111214" stroke-width="6"/>
-      <g id="ctx" fill="#111214" font-family="Anuphan,sans-serif" font-weight="600" font-size="19" text-anchor="middle"></g>
+      <path d="M320 8V305" stroke="#ffd02e" stroke-width="6"/>
+      <g id="ctx" fill="#12251d" font-family="Anuphan,sans-serif" font-weight="600" font-size="19" text-anchor="middle"></g>
     </svg></div>
   <div class="num">
     <div><b>13.40 × 6.10 ม.</b><span>คอร์ทคู่</span></div><div><b>13.40 × 5.18 ม.</b><span>คอร์ทเดี่ยว</span></div>
@@ -972,7 +998,8 @@ $('symH').setAttribute('d',arc(.2,2.6,1.018));
 $('symS').setAttribute('d',strings.map(([a,b,c,d])=>`M${HEAD.cx+b} ${(HEAD.cy-a).toFixed(1)}L${HEAD.cx+d} ${(HEAD.cy-c).toFixed(1)}`).join(''));
 
 const PAL=[['#15171c','#ffffff','#f4f4f0'],['#f6f6f2','#e0300d','#15171c'],['#1b2fc4','#ffd02e','#ffffff'],['#0b5a4b','#f4f4f0','#15171c'],['#8a0f2c','#f2c14b','#15171c'],['#15171c','#ff2e63','#ff2e63'],['#efeadd','#1b2fc4','#1b2fc4'],['#3a1078','#ffffff','#f4f4f0'],['#c41230','#15171c','#ffffff'],['#2b2f38','#4fc3ff','#ffffff']];
-const HC={attack:['#15171c','#ffffff','#f6f6f2'],speed:['#f8f8f5','#1b2fc4','#1b2fc4'],control:['#3a1078','#ffd02e','#f6f6f2'],all:['#1b2fc4','#ffffff','#f6f6f2']};
+const HC={attack:['#1a1512','#ffd02e','#fff3d9'],speed:['#fff3d9','#ffd02e','#fff3d9'],control:['#ffd02e','#fff3d9','#fff3d9'],all:['#0f4a37','#fff3d9','#fff3d9']};
+const DEEP={attack:'#a5350f',speed:'#0f4c81',control:'#4a2a86',all:'#87600a'};
 function pal(r){const k=r.b+r.n;let h=7;for(const c of k)h=(h*31+c.charCodeAt(0))>>>0;return PAL[h%PAL.length]}
 const vars=(p,bp)=>`--f:${p[0]};--a:${p[1]};--g:${p[2]};--by:${675-bp}px`;
 const draw=r=>{const p=pal(r),u=`viewBox="-10 -10 250 695" aria-hidden="true"><use href="#rkt"/></svg>`;return `<svg class="rs sh" ${u}<svg class="rs" style="${vars(p,r.bp)}" ${u}`};
@@ -1052,7 +1079,7 @@ function drawMap(L){
 }
 
 /* ---------- compare ---------- */
-function renderCmp(){
+function renderCmp(){$('nc').textContent=S.cmp.length;
   const s=S.cmp.map(i=>RK[i]),e=Array(3-s.length).fill(0);
   const row=(l,f)=>`<div class="lb">${l}</div>${s.map(r=>`<div class="v">${f(r)}</div>`).join('')}${e.map(()=>'<div></div>').join('')}`;
   const b=p=>`<div class="bar2"><i style="width:${p}%"></i></div>`;
@@ -1095,13 +1122,28 @@ document.addEventListener('paste',e=>{const f=cur&&[...(e.clipboardData?.files||
 
 /* ---------- hero ---------- */
 const BPD={hl:'สวิงไวและพลิกหน้าไม้ง่าย ได้เปรียบเวลารับลูกตบ ดันหน้าเน็ต และตีโต้เร็ว แต่ลูกเคลียร์และตบจะเบากว่า',ev:'ได้ทั้งความเร็วและแรง คุมทิศทางง่าย เป็นจุดเริ่มต้นที่ดีถ้ายังไม่รู้สไตล์ตัวเอง',hh:'ไม้มีโมเมนตัมสูง ตบหนักและเคลียร์ไกลโดยไม่ต้องออกแรงมาก แต่กลับไม้ช้าและล้าข้อมือเร็วกว่า'};
-const hero3=()=>window.R3?.mount($('hero3d'),{c:HC[S.hs],bp:S.bp,hero:1});
+const hero3=()=>{window.R3?.mount($('hero3d'),{c:HC[S.hs],bp:S.bp,hero:1});window.__sc?.()};
 function setBp(v){S.bp=v;const c=bc(v);
   $('bpr').value=v;$('bpv').textContent=v;$('bpc').textContent=BCT[c];$('bpd').textContent=BPD[c];
   $('hero3d').firstElementChild.style.cssText=vars(HC[S.hs],v);
   $('near').innerHTML='รุ่นใกล้เคียง '+RK.filter(r=>!r.old&&r.tr>1).map(r=>[Math.abs(r.bp-v)+(r.s===S.hs?0:.6)+(3-r.tr)*.2,r]).sort((a,b)=>a[0]-b[0]).slice(0,3).map(([,r])=>`<button data-open="${r.id}">${esc(r.n)}</button>`).join('');
   if(!$('dlg').open)window.R3?.set({c:HC[S.hs],bp:v})}
-function setStyle(k){S.hs=k;document.documentElement.style.setProperty('--field',ST[k].c);
+
+/* ---------- scroll story: 0 opening, 1-4 one style each, 5 the balance control ---------- */
+const SCN=['','attack','speed','control','all',''],hex=c=>[1,3,5].map(i=>parseInt(c.slice(i,i+2),16));
+function story(){
+  const el=$('story'),stg=$('stage'),nav=document.querySelector('nav'),sn=[...stg.querySelectorAll('.sn:not(.s0b)')],s0b=stg.querySelector('.s0b'),pin=stg.querySelector('.pin'),bar=stg.querySelector('.pg i');
+  $('dots').innerHTML=['เปิดเรื่อง','บุก','สปีด','คอนโทรล','ออลราวด์','จุดบาลานซ์'].map((t,i)=>`<button data-sc="${i}" aria-label="${t}"><i></i></button>`).join('');
+  for(const k in ST)$('n-'+k).textContent=RK.filter(r=>r.s===k).length;
+  let last=-1;
+  const go=()=>{const run=Math.max(1,el.offsetHeight-stg.offsetHeight),y=-el.getBoundingClientRect().top,raw=Math.max(0,Math.min(5,y/run*5)),i=Math.floor(raw),f=Math.max(0,Math.min(1,(raw-i-.22)/.56)),p=Math.min(5,i+f*f*(3-2*f)),n=Math.round(p);
+    const C=j=>hex(j===0?'#0f4a37':DEEP[SCN[j]||S.hs]),a=C(Math.floor(p)),b=C(Math.ceil(p)),t=p%1,col=`rgb(${a.map((v,k)=>Math.round(v+(b[k]-v)*t))})`;
+    stg.style.background=el.style.background=col;bar.style.top=raw/5*74+'%';nav.classList.toggle('past',y>run+stg.offsetHeight-90);
+    if(n!==last){last=n;sn.forEach((e,k)=>{e.classList.toggle('on',k===n);e.classList.toggle('up',k<n)});s0b.classList.toggle('on',n===0);s0b.classList.toggle('up',n>0);[...$('dots').children].forEach((d,k)=>d.setAttribute('aria-current',k===n))}
+    pin.classList.toggle('on',p>4.900);window.R3?.scene(p)};
+  window.__sc=go;addEventListener('scroll',go,{passive:true});addEventListener('resize',go);go()}
+const toScene=i=>{const e=$('story');scrollTo({top:e.offsetTop+(e.offsetHeight-$('stage').offsetHeight)*i/5})};
+function setStyle(k){S.hs=k;window.__sc?.();
   $('sty').innerHTML=['attack','speed','control','all'].map(s=>`<button data-hs="${s}" aria-pressed="${s===k}">${ST[s].t}</button>`).join('')}
 
 /* ---------- finder ---------- */
@@ -1112,7 +1154,7 @@ function quiz(){
   const fx=Math.max(1,Math.min(5,lv+pw-1)),wt=lv===1||pw===1?'4U–5U':pw===3&&lv===3?'3U':'4U';
   const ten=lv===1?'20–23':lv===2?(pw===3?'24–26':'22–25'):(pw===1?'24–26':'26–29'),tgt={hl:286,ev:294,hh:301}[bal];
   const L=RK.filter(r=>!r.old&&!/150/.test(r.w)).map(r=>[Math.abs(r.bp-tgt)*1.2+Math.abs(r.fx-fx)*3+Math.abs(r.lv-lv)*4+(r.s===st?0:3)+(r.c===bal?0:6),r]).sort((a,b)=>a[0]-b[0]).slice(0,5).map(a=>a[1]),t=L[0];
-  $('res').innerHTML=`<div class="pic" style="${fd(t)}">${draw(t)}<div class="t"><span>${esc(t.b)}</span><h3>${esc(t.n)}</h3><button class="pill solid" data-open="${t.id}" style="margin-top:14px">ดูไม้นี้</button></div></div>
+  $('res').innerHTML=`<div class="pic" style="${fd(t)}">${pic(t)}<div class="t"><span>${esc(t.b)}</span><h3>${esc(t.n)}</h3><button class="pill solid" data-open="${t.id}" style="margin-top:14px">ดูไม้นี้</button></div></div>
   <div class="in"><div class="facts"><div><small>บาลานซ์</small><b>${BCT[bal]}</b></div><div><small>ก้าน</small><b>${FX[fx]}</b></div><div><small>น้ำหนัก</small><b>${wt}</b></div><div><small>เอ็น (ปอนด์)</small><b>${ten}</b></div></div>
   ${L.slice(1).map(r=>`<button class="pk" data-open="${r.id}"><b>${esc(r.b)} ${esc(r.n)}</b><span>${ST[r.s].t} ${mm(r)} มม.</span></button>`).join('')}<p class="sm" style="border-top:1.5px solid var(--line);padding-top:12px">ใช้เป็นจุดเริ่มต้น ควรลองจับหรือยืมตีก่อนซื้อ</p></div>`;
 }
@@ -1176,7 +1218,7 @@ function start(d){
   if(d&&typeof d==='object'){for(const k of ['q','brand','style','bal','lv','sort','tb','view','hs','ss','ca','nw'])if(typeof d[k]==='string')S[k]=d[k];
     if(Array.isArray(d.cmp))S.cmp=d.cmp.filter(i=>RK[i]).slice(0,3);if(typeof d.bp==='number')S.bp=Math.max(X0,Math.min(X1,d.bp));if(d.quiz)Object.assign(S.quiz,d.quiz)}
   if(!ST[S.hs])S.hs='attack';
-  renderStatic();renderFilters();renderTech();renderStr();renderCourt();setStyle(S.hs);setBp(S.bp);renderList();renderCmp();quiz();leaders();
+  renderStatic();renderFilters();renderTech();renderStr();renderCourt();setStyle(S.hs);setBp(S.bp);renderList();renderCmp();quiz();leaders();story();
   const ro=new ResizeObserver(()=>{leaders();if(S.view==='map')drawMap(filtered())});ro.observe($('ana'));ro.observe($('rackets'));
   document.fonts?.ready.then(leaders);
   $('more').addEventListener('click',()=>{show+=PG;renderList()});
@@ -1189,9 +1231,11 @@ function start(d){
   $('qf').addEventListener('submit',e=>e.preventDefault());
   document.addEventListener('click',e=>{
     if(e.target===$('dlg')||e.target.closest('[data-close]')){$('dlg').close();return}
-    const t=e.target.closest('[data-cmp],[data-open],[data-hs],[data-style],[data-view],[data-tb],[data-ss],[data-ca],[data-brand],[data-nw],[data-pv],[data-del]');if(!t)return;const D=t.dataset;
+    const t=e.target.closest('[data-cmp],[data-open],[data-hs],[data-go],[data-sc],[data-style],[data-view],[data-tb],[data-ss],[data-ca],[data-brand],[data-nw],[data-pv],[data-del]');if(!t)return;const D=t.dataset;
     if(D.cmp){toggleCmp(+D.cmp);if('dc' in D)t.textContent=S.cmp.includes(+D.cmp)?'เอาออกจากการเทียบ':'เพิ่มในการเทียบ'}
     else if(D.open)openR(+D.open);
+    else if(D.sc)toScene(+D.sc);
+    else if(D.go){Object.assign(S,{q:'',brand:'all',style:D.go,bal:'all',lv:'all',nw:''});refilter();$('rackets').scrollIntoView()}
     else if(D.hs){setStyle(D.hs);setBp(DEF[D.hs]);save();$('sty').querySelector('[aria-pressed=true]').focus()}
     else if('nw' in D){S.nw=S.nw?'':'1';refilter();$('tabs').querySelector('[data-nw]').focus()}
     else if(D.pv)showP(D.pv);
@@ -1208,11 +1252,11 @@ function start(d){
     tip.innerHTML=`<b>${esc(r.b)} ${esc(r.n)}</b><br>${mm(r)} มม. ก้าน${FX[r.fx]}`;tip.style.opacity=1;tip.style.left=Math.max(0,Math.min(b.width-tip.offsetWidth,x-tip.offsetWidth/2))+'px';tip.style.top=e.clientY-b.top-tip.offsetHeight-14+'px'});
   mp.addEventListener('pointerleave',()=>tip.style.opacity=0);
   $('shots').innerHTML=SHOTS.map(p=>`<figure><img src="${p.src}" alt="${p.alt}"><figcaption>${p.t}<small>${p.by}</small></figcaption></figure>`).join('');
-  const im=new Image();im.onerror=()=>{SOK=false;renderList();renderCmp()};im.src='img/c0.webp';
+  const im=new Image();im.onerror=()=>{SOK=false;renderList();renderCmp();quiz()};im.src='img/c0.webp';
   loadMine().then(()=>{if(Object.keys(MY).length){renderList();renderCmp()}});
   save();
 }
-window.BG={HEAD,headPt,strings,hero3};
+window.BG={HEAD,headPt,strings,hero3,SC:['#fff3d9|#ff5a2b|#ffd02e'.split('|'),...SCN.slice(1,5).map(k=>HC[k])]};
 
 addEventListener('claude:export',e=>e.detail.setRows('#list',RK.map(r=>({'แบรนด์':r.b,'รุ่น':r.n,'สไตล์':ST[r.s].t,'จุดบาลานซ์ (มม.)':r.bp,'ที่มาบาลานซ์':r.m?'หน้าสินค้า':'ประมาณ','ปี':r.y||'','ลิงก์รูปจริง':plink(r),'โซน':BCT[r.c],'ก้าน':FX[r.fx],'น้ำหนัก':r.w,'เอ็นสูงสุด (ปอนด์)':r.t||'','ระดับ':LV[r.lv],'ราคา':TIER[r.tr],'เทคโนโลยี':r.tech.join(', '),'รายละเอียด':r.d+(r.old?' (เลิกผลิต)':''),'เลือกเทียบ':S.cmp.includes(r.id)?'ใช่':''}))));
 window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
@@ -1220,11 +1264,11 @@ window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.ho
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
-/* 3D racket: one renderer, moved between the hero and the detail dialog. Without WebGL the SVG drawing stays. */
+/* 3D scene: one renderer, moved between the scroll story and the detail dialog. Without WebGL the SVG drawing stays. */
 if(window.THREE&&window.BG)try{
-  const T=THREE,{headPt,strings}=BG,U=.01;                       // 1 unit = 100 mm, x = distance from the butt
+  const T=THREE,{headPt,strings,SC}=BG,U=.01;                       // 1 unit = 100 mm, x = distance from the butt
   const ren=new T.WebGLRenderer({antialias:true,alpha:true});
-  ren.outputEncoding=T.sRGBEncoding;ren.shadowMap.enabled=true;ren.shadowMap.type=T.PCFSoftShadowMap;ren.setPixelRatio(Math.min(2,devicePixelRatio||1));
+  ren.outputEncoding=T.sRGBEncoding;ren.shadowMap.enabled=true;ren.shadowMap.type=T.PCFSoftShadowMap;ren.setPixelRatio(Math.min(innerWidth<900?1.750:2,devicePixelRatio||1));
   const scene=new T.Scene(),cam=new T.PerspectiveCamera(26,1,.1,80);
   { // softbox studio for reflections
     const r=new T.Scene(),box=(w,h,x,y,z,c)=>{const m=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({color:new T.Color(c,c,c),side:T.DoubleSide}));m.position.set(x,y,z);m.lookAt(0,0,0);r.add(m)};
@@ -1232,10 +1276,11 @@ if(window.THREE&&window.BG)try{
     box(14,5,0,12,4,5);box(4,14,-12,1,6,3.500);box(3,12,12,2,5,2);box(10,3,0,-11,6,1);
     const p=new T.PMREMGenerator(ren);scene.environment=p.fromScene(r,.03).texture;p.dispose();
   }
-  const sun=new T.DirectionalLight(0xffffff,1.500);sun.position.set(-4,6,10);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);sun.shadow.radius=3;sun.shadow.bias=-.0008;
+  const sun=new T.DirectionalLight(0xffffff,1.500);sun.position.set(-4,6,10);sun.castShadow=true;sun.shadow.mapSize.setScalar(innerWidth<900?1024:2048);sun.shadow.radius=3;sun.shadow.bias=-.0008;
   Object.assign(sun.shadow.camera,{left:-7,right:7,top:7,bottom:-7,near:1,far:26});scene.add(sun,sun.target);
   const wall=new T.Mesh(new T.PlaneGeometry(60,40),new T.ShadowMaterial({opacity:.2}));wall.position.z=-1.500;wall.receiveShadow=true;scene.add(wall);
 
+  const lin=c=>new T.Color(c).convertSRGBToLinear();
   const mat=(o)=>new T.MeshPhysicalMaterial({roughness:.3,metalness:.05,clearcoat:1,clearcoatRoughness:.06,...o});
   const M={f:mat({}),a:mat({}),g:new T.MeshStandardMaterial({roughness:.85}),gd:new T.MeshStandardMaterial({roughness:.9}),s:new T.MeshStandardMaterial({color:0xffffff,roughness:.45}),k:new T.MeshStandardMaterial({color:0x08090a,roughness:.4}),w:new T.MeshStandardMaterial({color:0xffffff,roughness:.7,side:T.DoubleSide}),r:new T.MeshStandardMaterial({color:0xc02008,roughness:.6})};
   const add=(g,geo,m,p)=>{const o=new T.Mesh(geo,m);o.castShadow=true;if(p)o.position.set(...p);g.add(o);return o};
@@ -1262,43 +1307,94 @@ if(window.THREE&&window.BG)try{
   const spin=new T.Group(),tilt=new T.Group();spin.add(rk);tilt.add(spin);scene.add(tilt);
   const ring=add(tilt,new T.TorusGeometry(.17,.036,14,48),M.k);ring.rotation.y=Math.PI/2;
 
-  const bird=new T.Group();{ // shuttle: 16 overlapping feathers on a cork
-    const b=new T.Shape();b.moveTo(-.012,0);b.lineTo(-.03,.3);b.bezierCurveTo(-.1,.42,-.095,.6,-.05,.66);b.quadraticCurveTo(0,.69,.05,.66);b.bezierCurveTo(.095,.6,.1,.42,.03,.3);b.lineTo(.012,0);
-    const fg=new T.ShapeGeometry(b,10),sg=new T.CylinderGeometry(.006,.009,.66,6);
-    for(let i=0;i<16;i++){const g=new T.Group(),q=new T.Group();add(q,fg,M.w).rotation.y=.22;add(q,sg,M.s,[0,.33,.006]);q.position.z=.115;q.rotation.x=.31;g.add(q);g.rotation.y=i/16*Math.PI*2;bird.add(g)}
-    for(const [y,r] of [[.17,.172],[.26,.2]]){const t=add(bird,new T.TorusGeometry(r,.007,8,48),M.r,[0,y,0]);t.rotation.x=Math.PI/2}
-    add(bird,new T.CylinderGeometry(.135,.135,.1,32),M.r,[0,-.03,0]);add(bird,new T.SphereGeometry(.135,32,16,0,Math.PI*2,Math.PI/2,Math.PI/2),M.w,[0,-.08,0]);
-    bird.scale.setScalar(1.500);bird.rotation.set(.5,0,-2.300);scene.add(bird)}
+  /* shuttles: 16 overlapping feathers on a cork, merged into one mesh per material and instanced */
+  const merge=g=>{const by=new Map();g.updateMatrixWorld(true);g.traverse(o=>{if(!o.isMesh)return;const q=(o.geometry.index?o.geometry.toNonIndexed():o.geometry.clone()).applyMatrix4(o.matrixWorld);(by.get(o.material)||by.set(o.material,[]).get(o.material)).push(q)});
+    return [...by].map(([m,l])=>{const b=new T.BufferGeometry();for(const k of ['position','normal']){const n=l.reduce((a,q)=>a+q.attributes[k].array.length,0),A=new Float32Array(n);let c=0;for(const q of l){A.set(q.attributes[k].array,c);c+=q.attributes[k].array.length}b.setAttribute(k,new T.BufferAttribute(A,3))}return [b,m]})};
+  const W=new T.MeshStandardMaterial({color:lin('#f4eddf'),roughness:.75,side:T.DoubleSide}),Q=new T.MeshStandardMaterial({color:lin('#e6d8b8'),roughness:.6}),RD=new T.MeshStandardMaterial({color:lin('#e8451c'),roughness:.55}),YL=new T.MeshStandardMaterial({color:lin('#ffd02e'),roughness:.7}),CR=new T.MeshStandardMaterial({color:lin('#f3e6c8'),roughness:.9});
+  const N=innerWidth<900?11:16,birds=[],fe=new T.Shape();fe.moveTo(-.012,0);fe.lineTo(-.03,.3);fe.bezierCurveTo(-.1,.42,-.095,.6,-.05,.66);fe.quadraticCurveTo(0,.69,.05,.66);fe.bezierCurveTo(.095,.6,.1,.42,.03,.3);fe.lineTo(.012,0);
+  const fg=new T.ShapeGeometry(fe,6),sg=new T.CylinderGeometry(.006,.009,.66,5);
+  {const b=new T.Group();
+    for(let i=0;i<16;i++){const g=new T.Group(),q=new T.Group();add(q,fg,W).rotation.y=.22;add(q,sg,Q,[0,.33,.006]);q.position.z=.115;q.rotation.x=.31;g.add(q);g.rotation.y=i/16*Math.PI*2;b.add(g)}
+    for(const [y,r] of [[.17,.172],[.26,.2]])add(b,new T.TorusGeometry(r,.007,6,32),RD,[0,y,0]).rotation.x=Math.PI/2;
+    add(b,new T.CylinderGeometry(.135,.135,.1,24),RD,[0,-.03,0]);add(b,new T.SphereGeometry(.135,24,12,0,Math.PI*2,Math.PI/2,Math.PI/2),W,[0,-.08,0]);
+    for(const [g,m] of merge(b)){const o=new T.InstancedMesh(g,m,N);o.castShadow=true;o.frustumCulled=false;birds.push(o);scene.add(o)}}
+
+  /* opening props: braided cord, grip rolls, string reel, loose feathers */
+  const props=[],prop=(g,x,y,z,sc,rot,w)=>{scene.add(g);props.push({g,x,y,z,sc,rot,w})},rope=new T.Group();scene.add(rope);
+  {const c=new T.CatmullRomCurve3([[-3.9,.9],[-3.3,.1],[-2.2,-.75],[-.6,-1.25],[1.2,-1],[2.6,.1],[3.6,1],[4.5,.7],[4.4,-.4],[3.2,-1.1],[1.6,-1.9]].map(([x,y],i)=>new T.Vector3(x,y,-.9+Math.sin(i*1.300)*.35))),n=420,f=c.computeFrenetFrames(n,false);
+    for(let k=0;k<3;k++){const p=[];for(let i=0;i<=n;i++){const a=i/n*Math.PI*2*46+k*Math.PI*2/3;p.push(c.getPointAt(i/n).addScaledVector(f.normals[i],Math.cos(a)*.062).addScaledVector(f.binormals[i],Math.sin(a)*.062))}add(rope,new T.TubeGeometry(new T.CatmullRomCurve3(p),1300,.066,5,false),CR)}
+    const e=c.getPointAt(0),kn=add(rope,new T.TorusKnotGeometry(.13,.062,60,8,2,3),CR,[e.x,e.y,e.z]),tg=new T.CylinderGeometry(.012,.02,.75,5);kn.rotation.x=.6;
+    for(let i=0;i<34;i++){const g=new T.Group(),a=i*2.400,r=Math.sqrt(i/34)*.42;g.position.copy(e);g.rotation.set(Math.sin(a)*r,0,.62+Math.cos(a)*r);add(g,tg,CR,[0,.46,0]);rope.add(g)}}
+  const roll=m=>{const g=new T.Group();for(let i=0;i<5;i++)add(g,new T.TorusGeometry(.17+i*.05,.029,8,40),m).scale.z=6;add(g,new T.CylinderGeometry(.15,.15,.36,28,1,true),M.k).rotation.x=Math.PI/2;return g};
+  prop(roll(RD),-.3,-.8,.6,1.300,[.35,.55,.1],.5);prop(roll(YL),.76,.02,-.6,1.250,[.3,-.5,.4],.7);
+  {const g=new T.Group();for(const y of [-.2,.2])add(g,new T.CylinderGeometry(.34,.34,.05,36),W,[0,y,0]);add(g,new T.CylinderGeometry(.22,.22,.36,28),RD);for(let i=0;i<9;i++)add(g,new T.TorusGeometry(.235,.02,6,36),YL,[0,-.16+i*.04,0]).rotation.x=Math.PI/2;prop(g,.56,-.72,.7,1.350,[.45,0,.3],.6)}
+  for(const [x,y,z,r] of [[-.86,.3,1.200,1.900],[-.3,-.8,1,.4],[.36,-.86,-.6,2.600],[.92,.52,1,-.7]]){const g=new T.Group();add(g,fg,W);add(g,sg,Q,[0,.33,.006]);prop(g,x,y,z,1.500,[.6,.5,r],1)}
 
   const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
   let host,opt={},vis=true,bp=3.020,want=3.020,kick=0,vel=0,drag=0,dragT=0,ay=0,ayT=0,cx=0,t0=performance.now();
-  const lin=c=>new T.Color(c).convertSRGBToLinear();
-  function paint(c){M.f.color.copy(lin(c[0]));M.a.color.copy(lin(c[1]));M.g.color.copy(lin(c[2]));M.gd.color.copy(lin(c[2])).multiplyScalar(.55)}
-  function size(){if(!host)return;const w=host.clientWidth,hh=host.clientHeight;if(!w||!hh)return;ren.setSize(w,hh,false);cam.aspect=w/hh;
-    const wide=opt.hero&&w>860,free=wide?.5:1,tan=Math.tan(cam.fov*Math.PI/360);
-    const D=Math.max(6.500/2/tan,5/2/(tan*cam.aspect*free));cam.position.set(0,0,D);cam.updateProjectionMatrix();
-    cx=wide?D*tan*cam.aspect*.42:0;bird.visible=!!opt.hero;frame(performance.now(),true)}
+  const mix=(a,b,t)=>a+(b-a)*t,PC=SC.map(c=>c.map(lin)),tmp=new T.Color();
+  function paint(c,d,t){[M.f,M.a,M.g].forEach((m,i)=>{m.color.copy(d?tmp.copy(c[i]).lerp(d[i],t):lin(c[i]))});M.gd.color.copy(M.g.color).multiplyScalar(.55)}
+  /* racket pose per scene: x, y in half-screens, angle, scale */
+  const WIDE=[[.04,-.42,.34,.98],[.42,-.05,1.180,.97],[-.44,.12,.72,.94],[.42,-.02,1.330,.96],[-.44,-.16,.95,.94],[.42,0,1.030,1]],
+        TALL=[[.08,-.25,.8,.56],[.06,.42,1.050,.62],[-.05,.4,.6,.66],[.1,.4,1.250,.62],[-.14,.32,.9,.62],[-.06,.55,.52,.62]];
+  let hw=5,hh2=4,tall=false,P=0;
+  function size(){if(!host)return;const w=host.clientWidth,hh=host.clientHeight;if(!w||!hh)return;ren.setSize(w,hh,false);cam.aspect=w/hh;const tan=Math.tan(cam.fov*Math.PI/360);
+    let D;if(opt.hero){tall=w<861;hh2=tall?Math.max(4.300,2.550/cam.aspect):Math.max(3.850,4.700/cam.aspect);hw=hh2*cam.aspect;D=hh2/tan;rope.scale.set(tall?.62:hw/5.300,tall?.8:1,1)}
+    else D=Math.max(6.500/2/tan,5/2/(tan*cam.aspect));
+    cam.position.set(0,0,D);cam.updateProjectionMatrix();const H=!!opt.hero;for(const b of birds)b.visible=H;props.forEach(p=>p.g.visible=H);rope.visible=H;wall.visible=!H;sun.intensity=H?.85:1.500;frame(performance.now(),true)}
   const ro=new ResizeObserver(size),io=new IntersectionObserver(e=>{vis=e[e.length-1].isIntersecting});
   const v=new T.Vector3();
+  /* flight of shuttle i in scene k at time u (0..1): the real shape of each shot, from the racket head h */
+  const rnd=i=>{const x=Math.sin(i*127.100+3)*43758.5;return x-Math.floor(x)},E=new T.Vector3(),G=new T.Vector3();
+  const FLY=[(i,u,h,o)=>{const a=rnd(i)*2-1,w=Math.pow(1-u,.8),e=(i%2?1:-1)*(.35+.65*rnd(i));return o.set(h.x*(1-w)+e*hw*(tall?1:.95)*w,mix(hh2*1.150,h.y,u*u*.35+u*.65),(rnd(i+40)*2-.6)*w*1.400+.25)},
+    (i,u,h,o)=>o.set(h.x-.3+u*(tall?-1.500:-3)+(rnd(i)-.5)*.35,h.y+.1-u*(tall?2.700:6.300)-u*u*.6,.9+rnd(i+9)*.5),
+    (i,u,h,o)=>o.set(h.x+.4+u*hw*2.100,h.y+.55-u*u*.7+(rnd(i)-.5)*.55,.3+rnd(i+9)*.8),
+    (i,u,h,o)=>{const x=u*(tall?3:3.500);return o.set(h.x-x+(rnd(i)-.5)*.3,h.y+.3+x*1.100-x*x*(tall?1.050:.95),.8+rnd(i+9)*.4)},
+    (i,u,h,o)=>{const x=u*2-.75;return o.set(h.x+u*hw*1.750,h.y+(tall?.55:1.300)-x*x*(tall?1:1.700)+(rnd(i)-.5)*.4,.2+rnd(i+9)*.8)},
+    (i,u,h,o)=>o.set(rnd(i)*hw*1.050,mix(hh2*1.200,-hh2*1.200,u),-2.500-rnd(i+9)*2)];
+  const SPD=[.075,.3,.26,.17,.15,.035],SIZE=[.86,.92,.9,.92,.92,.7],ob=new T.Object3D(),UP=new T.Vector3(0,-1,0),pa=new T.Vector3(),pb=new T.Vector3(),hd=new T.Vector3();
+  const cyc=SPD.map(()=>0);let lt=0;
   function frame(now,once){
-    const t=calm?1.200:(now-t0)/1000;
-    vel+=(-(kick)*.05-vel*.09);kick+=vel;bp+=(want-bp)*(once&&calm?1:.12);drag+=(dragT-drag)*.14;ay+=(ayT-ay)*.14;
-    const an=1.030-(bp-2.940)*1.200+(calm?0:kick),mid=3.420;
-    tilt.rotation.z=an;tilt.position.set(cx+Math.cos(an)*(bp-mid),Math.sin(an)*(bp-mid),0);rk.position.x=-bp;
-    spin.rotation.x=.42+Math.sin(t*.5)*.5+drag;tilt.rotation.y=ay;
-    bird.position.set(cx-1.750,1.750+Math.sin(t*1.100)*.12,.6);bird.rotation.y=t*.7;
+    const t=calm?1.200:(now-t0)/1000,dt=Math.min(.05,Math.max(0,t-lt));lt=t;
+    vel+=(-(kick)*.05-vel*.09);kick+=vel;drag+=(dragT-drag)*.14;ay+=(ayT-ay)*.14;
+    if(!opt.hero){bp+=(want-bp)*(once&&calm?1:.12);
+      const an=1.030-(bp-2.940)*1.200+(calm?0:kick),mid=3.420;tilt.scale.setScalar(1);
+      tilt.rotation.z=an;tilt.position.set(Math.cos(an)*(bp-mid),Math.sin(an)*(bp-mid),0);rk.position.x=-bp;ring.visible=true;
+      spin.rotation.x=.42+Math.sin(t*.5)*.5+drag;tilt.rotation.y=ay;
+    }else{
+      const a=Math.floor(P),b=Math.min(5,a+1),f=P-a,T0=tall?TALL:WIDE,A=T0[a],B=T0[b],L=k=>mix(A[k],B[k],f);
+      paint(a===5?hc:PC[a],b===5?hc:PC[b],f);
+      const goal=a>=4&&f>.5||a===5?want:[3,3.020,2.860,2.940,2.960,want][Math.round(P)];bp+=(goal-bp)*(calm?1:.12);
+      const swing=calm?0:Math.sin(t*.9)*.03,an=L(2)+(P>4.500?-(bp-2.940)*1.200:0)+(calm?0:kick)+swing,k=L(3),mid=3.420,X0=L(0)*hw,Y0=L(1)*hh2+(calm?0:Math.sin(t*.7)*.06);
+      tilt.scale.setScalar(k);tilt.rotation.z=an;tilt.position.set(X0+Math.cos(an)*(bp-mid)*k,Y0+Math.sin(an)*(bp-mid)*k,0);rk.position.x=-bp;ring.visible=P>4.500;
+      spin.rotation.x=.42+Math.sin(t*.5)*.32+drag+P*Math.PI;tilt.rotation.y=ay+Math.sin(f*Math.PI)*.5;
+      hd.set(X0+Math.cos(an)*1.900*k,Y0+Math.sin(an)*1.900*k,0);
+      for(let j=0;j<6;j++)cyc[j]+=dt*SPD[j];
+      const sc=tall?.86:1;
+      for(let i=0;i<N;i++){
+        const M5=k=>k===0?(tall?8:12):k===5?6:tall?5:6,ph=k=>((i+.5)/M5(k)+cyc[k])%1,at=(k,o,du)=>FLY[k](i,Math.min(1,ph(k)+du),hd,o);
+        at(a,pa,0);at(b,pb,0);E.copy(pa).lerp(pb,f);at(a,pa,.02);at(b,pb,.02);G.copy(pa).lerp(pb,f).sub(E);if(G.lengthSq()<1e-8)G.set(0,-1,0);
+        const fade=k=>{const u=ph(k);return Math.min(1,u*7,(1-u)*7)},cnt=k=>k===5?(i<6&&!tall?1:0):k===0?(i<(tall?8:12)?1:0):i<(tall?5:6)?1:0;
+        ob.position.copy(E);ob.quaternion.setFromUnitVectors(UP,G.normalize());ob.rotateY(t*1.500+i);const w0=mix(1,0,Math.min(1,P*1.500));if(w0>0){ob.rotateX(Math.sin(t*.6+i*2)*.9*w0);ob.rotateZ((rnd(i+70)-.5)*2*w0)}
+        ob.scale.setScalar(Math.max(.0001,sc*mix(SIZE[a]*fade(a)*cnt(a),SIZE[b]*fade(b)*cnt(b),f)));ob.updateMatrix();for(const m of birds)m.setMatrixAt(i,ob.matrix)}
+      for(const m of birds)m.instanceMatrix.needsUpdate=true;
+      const o=Math.min(1,P),sh=P<1.100;rope.visible=sh;rope.position.set(0,-.36*hh2*(tall?.7:1.050)+.1-o*hh2*2.600,tall?-.4:0);rope.rotation.z=Math.sin(t*.4)*.02+o*.5;
+      props.forEach((q,i)=>{q.g.visible=sh&&!(tall&&i>3);if(!sh)return;const e=1+o*2.200*q.w;const xy=tall?[[-.72,-.3],[.74,.06],[.7,-.38],[-.8,.32],[0,0],[0,0],[0,0]][i]:[q.x,q.y];q.g.position.set(xy[0]*hw*e,xy[1]*hh2*e+Math.sin(t*.8+i*1.700)*.1+o*o*2,q.z);q.g.rotation.set(q.rot[0]+Math.sin(t*.5+i)*.25+o*2,q.rot[1]+t*.18*(i%2?1:-1),q.rot[2]+o*3);q.g.scale.setScalar(q.sc*(tall?.8:1))})
+    }
     ren.render(scene,cam);
-    const p=host.querySelector('.pin');if(p){v.setFromMatrixPosition(ring.matrixWorld).project(cam);p.style.transform=`translate(${(v.x+1)/2*host.clientWidth+66}px,${(1-v.y)/2*host.clientHeight}px) translateY(-50%)`}
+    const p=host.querySelector('.pin'),low=opt.hero&&tall;if(p){v.setFromMatrixPosition(ring.matrixWorld).project(cam);p.firstChild.hidden=!!low;p.style.transform=`translate(${(v.x+1)/2*host.clientWidth+(low?4:66)}px,${(1-v.y)/2*host.clientHeight+(low?48:0)}px) translateY(-50%)`}
   }
+  let hc=PC[1];
+  function to(p){const n=Math.round(p),o=Math.round(P);P=p;if(n!==o&&!calm)vel+=n>o?-.05:.05;if(calm&&host&&opt.hero)frame(0,true)}
   function loop(n){requestAnimationFrame(loop);if(vis&&!calm&&host&&!document.hidden)frame(n)}
-  function set(o){if(o.c)paint(o.c);if(o.bp){const n=o.bp/100;if(n!==want)kick+=(want-n)*.6;want=n;const s=host?.querySelector('.pin span');if(s)s.textContent=`≈${o.bp} มม.`}if(calm){bp=want;if(host)frame(0,true)}}
+  function set(o){if(o.c){if(opt.hero)hc=o.c.map(lin);else paint(o.c)}if(o.bp){const n=o.bp/100;if(n!==want)kick+=(want-n)*.6;want=n;const s=host?.querySelector('.pin span');if(s)s.textContent=`≈${o.bp} มม.`}if(calm&&host){if(!opt.hero)bp=want;frame(0,true)}}
   function mount(h,o){if(host){ro.disconnect();io.disconnect();host.classList.remove('has3d')}
     host=h;opt=o;vis=true;h.prepend(ren.domElement);h.classList.add('has3d');dragT=drag=ayT=ay=0;set(o);ro.observe(h);io.observe(h);size()}
   let px=null,py=0;
   addEventListener('pointerdown',e=>{if(e.target===ren.domElement){px=e.clientX;py=e.clientY;try{ren.domElement.setPointerCapture(e.pointerId)}catch(_){}}});
   addEventListener('pointermove',e=>{if(px===null)return;dragT+=(e.clientX-px)*.012;ayT=Math.max(-.7,Math.min(.7,ayT+(e.clientY-py)*.004));px=e.clientX;py=e.clientY;if(calm){drag=dragT;ay=ayT;frame(0,true)}});
   for(const k of ['pointerup','pointercancel'])addEventListener(k,()=>px=null);
-  window.R3={mount,set};BG.hero3();requestAnimationFrame(loop);
+  window.R3={mount,set,scene:to};BG.hero3();requestAnimationFrame(loop);
 }catch(e){console.warn('3D ใช้ไม่ได้ ใช้ภาพวาดแทน',e)}
 </script>
 </body>
