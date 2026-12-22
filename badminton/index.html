@@ -4,566 +4,420 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>คู่มืออุปกรณ์แบดมินตัน</title>
-<meta name="claude:search" content="เว็บคู่มืออุปกรณ์แบดมินตันภาษาไทยแบบครบ: คลังไม้แบดกว่า 160 รุ่นจาก 12 แบรนด์ กรองตามสปีด บุก คอนโทรล ออลราวด์ และจุดบาลานซ์ พร้อมเทคโนโลยี ก้าน น้ำหนัก และเครื่องมือเปรียบเทียบ ยังมีลูกแบด เอ็น รองเท้า กริป กระเป๋า ขนาดคอร์ท และแบบทดสอบเลือกไม้ หน้าตาเป็นพื้นสีน้ำเงินคอร์ทพร้อมภาพไม้แบดที่ลากดูจุดบาลานซ์ได้ คล้ายแคตตาล็อกร้านกีฬาหรือสเปกชีตไม้แบดมินตัน">
+<meta name="claude:search" content="เว็บคู่มืออุปกรณ์แบดมินตันภาษาไทย หน้าแรกมีไม้แบด 3 มิติที่หมุนและเลื่อนจุดบาลานซ์ได้ พื้นสีเปลี่ยนตามสไตล์บุก สปีด คอนโทรล ออลราวด์ มีคลังไม้ 166 รุ่นจาก 12 แบรนด์พร้อมภาพวาด ตัวกรอง แผนที่บาลานซ์ ตัวเปรียบเทียบ และตัวช่วยเลือกไม้ รวมเอ็น ลูกแบด รองเท้า ขนาดคอร์ท และคำศัพท์ คล้ายแคตตาล็อกร้านไม้แบด">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
---bg:light-dark(#ffffff,#0a1030);--ink:light-dark(#0b1433,#eef1ff);--mut:light-dark(#4a5478,#aab2da);
---court:light-dark(#1f3fd1,#13238a);--court2:light-dark(#1733b4,#0e1b6e);--tint:light-dark(#eef1ff,#111a4a);
---card:light-dark(#ffffff,#121b52);--line:light-dark(#d8ddf4,#27316e);--acc:light-dark(#f24822,#ff6d4a);
---sp:light-dark(#0284c7,#38bdf8);--at:light-dark(#e23b17,#ff6d4a);--co:light-dark(#5b3fe0,#a593ff);--al:light-dark(#b07800,#f5c242);
---hd:'Kanit','IBM Plex Sans Thai',system-ui,sans-serif}
+--bg:light-dark(#ffffff,#121315);--ink:light-dark(#111214,#f4f4f1);--mut:light-dark(#575a61,#adb1b9);
+--soft:light-dark(#f2f2ef,#1b1d20);--line:light-dark(#d9dadc,#34373d);
+--at:#ff5a2b;--sp:#4fc3ff;--co:#b79bff;--al:#ffd02e;--k:#111214;--field:var(--at)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 'IBM Plex Sans Thai',system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,h4{font-family:var(--hd);line-height:1.1;margin:0;font-weight:600}
-h2{font-size:clamp(30px,4.4vw,48px);margin-bottom:10px}
-h3{font-size:21px}
-p{margin:0 0 12px}
-a{color:inherit}
-img,svg{max-width:100%}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Anuphan,'IBM Plex Sans Thai','Noto Sans Thai',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{margin:0;font-weight:700;line-height:1.2;text-wrap:balance}
+h1{font-size:clamp(42px,6.2vw,80px);line-height:1.12;letter-spacing:-.015em}
+h2{font-size:clamp(32px,4.4vw,54px);line-height:1.15;letter-spacing:-.01em}
+h3{font-size:21px}h4{font-size:17px}
+p{margin:0}
 button,select,input{font:inherit;font-size:16px;color:inherit}
-:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.band{padding-block:clamp(36px,5vw,76px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+button{cursor:pointer;background:none;border:0;padding:0;text-align:start}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px;border-radius:6px}
+.band{padding-block:clamp(48px,7vw,104px);padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1240px;margin:0 auto}
-.lead{font-size:18px;color:var(--mut);max-width:66ch;margin-bottom:26px}
+.soft{background:var(--soft)}
+.fld{background:var(--fd);color:var(--k);--ink:var(--k);--mut:#2b2c30;--line:#11121438;--bg:var(--fd)}
+.lead{color:var(--mut);font-size:18px;max-width:62ch;margin-top:12px}
+.hd{margin-bottom:clamp(24px,3.4vw,44px)}
+.sm{font-size:15px;color:var(--mut)}
 .scroll{overflow-x:auto}
-.tint{background:var(--tint)}
-.blue{background:var(--court);color:#fff}
-.blue .lead{color:#d6ddff}
+
+/* pills */
+.pill{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 18px;border-radius:99px;border:1.5px solid var(--line);font-weight:500;white-space:nowrap;transition:background .2s,color .2s}
+.pill:hover{border-color:var(--ink)}
+.pill[aria-pressed=true],.pill.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.solid{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.fld .solid,.fld .pill[aria-pressed=true]{background:var(--k);color:#fff}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
 
 /* nav */
-nav{position:sticky;top:0;z-index:20;background:var(--court2);color:#fff;border-bottom:1px solid #ffffff22}
-nav .in{display:flex;gap:4px;align-items:center;max-width:1240px;margin:0 auto;padding:0 max(5vw,16px) 0 max(5vw,16px);overflow-x:auto;scrollbar-width:none}
-nav b{font-family:var(--hd);font-weight:600;font-size:18px;margin-right:14px;flex:none;display:flex;align-items:center;gap:8px}
-nav a{flex:none;text-decoration:none;padding:14px 12px;font-size:15px;color:#dfe5ff;border-bottom:3px solid transparent}
-nav a:hover{color:#fff;border-color:var(--acc)}
+nav{position:sticky;top:0;z-index:20;background:var(--field);color:var(--k);transition:background .6s}
+nav div{display:flex;align-items:center;gap:2px;max-width:1240px;margin:0 auto;overflow-x:auto;scrollbar-width:none;padding-inline:max(4vw,16px)}
+@media(min-width:1348px){nav div{padding-inline:0}}
+nav b{flex:none;font-size:18px;margin-right:auto;padding-right:22px;display:flex;align-items:center;gap:8px}
+nav a{flex:none;color:inherit;text-decoration:none;font-weight:500;font-size:15.5px;padding:15px 12px;border-radius:8px}
+nav a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
 
 /* hero */
-.hero{background:var(--court);color:#fff;position:relative;overflow:hidden;padding-bottom:28px}
-.hero::before{content:"";position:absolute;inset:0;pointer-events:none;
-background:linear-gradient(#ffffff2a,#ffffff2a) 0 34%/100% 3px no-repeat,linear-gradient(#ffffff2a,#ffffff2a) 50% 0/3px 34% no-repeat,linear-gradient(#ffffff1c,#ffffff1c) 0 88%/100% 3px no-repeat,linear-gradient(90deg,transparent 7%,#ffffff1c 7%,#ffffff1c calc(7% + 3px),transparent calc(7% + 3px),transparent 93%,#ffffff1c 93%,#ffffff1c calc(93% + 3px),transparent calc(93% + 3px))}
-.hero .wrap{position:relative}
-.hgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:end}
-.hero h1{font-size:clamp(38px,6vw,64px);line-height:1.05;font-weight:700}
-.hero p.sub{font-size:18px;color:#dce3ff;max-width:56ch;margin:16px 0 0}
-.stats{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:flex-end}
-.stats div{font-size:14px;color:#cfd8ff}
-.stats strong{display:block;font-family:var(--hd);font-size:clamp(30px,4vw,44px);color:#fff;line-height:1;font-weight:600}
-.stage{margin-top:22px;background:#0b1a7a40;border-radius:22px;padding:10px 10px 18px;border:1px solid #ffffff26}
-.stage svg{display:block;width:100%;height:auto}
-.wob{animation:wob .7s ease-out}
-@keyframes wob{0%{transform:rotate(-2.2deg)}35%{transform:rotate(1.4deg)}65%{transform:rotate(-.6deg)}100%{transform:rotate(0)}}
-.ctrl{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px 30px;align-items:center;padding:6px 14px 0}
-.ctrl label{font-size:15px;color:#dce3ff;display:block;margin-bottom:6px}
-input[type=range]{width:100%;accent-color:var(--acc);height:44px;margin:0}
-.read{display:flex;gap:16px;align-items:baseline;flex-wrap:wrap}
-.read .mm{font-family:var(--hd);font-size:44px;line-height:1;font-weight:600}
-.read .cls{font-family:var(--hd);font-size:22px;padding:4px 14px;border-radius:99px;background:#fff;color:var(--court2)}
-.read p{flex-basis:100%;margin:8px 0 0;color:#dce3ff;font-size:15.5px}
-.near{font-size:14px;color:#cfd8ff;margin-top:6px}
-.near span{display:inline-block;background:#ffffff1f;border-radius:99px;padding:2px 10px;margin:4px 4px 0 0;color:#fff}
+.hero{position:relative;background:var(--field);color:var(--k);--ink:var(--k);--line:#11121445;--bg:var(--field);transition:background .6s;overflow:hidden;padding-block:clamp(20px,3vw,44px) clamp(28px,3.5vw,48px)}
+.hero .wrap{position:relative;display:grid;align-content:space-between;gap:34px;min-height:min(780px,calc(100svh - 130px));pointer-events:none}
+.hero .wrap>*{max-width:560px}
+.hero button,.hero input{pointer-events:auto}
+#hero3d{position:absolute;inset:0}
+.v3{touch-action:pan-y;cursor:grab}.v3:active{cursor:grabbing}
+.v3 canvas{position:absolute;inset:0;width:100%!important;height:100%!important;display:block}
+.v3 .fb{position:absolute;height:112%;top:-4%;right:12%;transform:rotate(28deg)}
+.v3.has3d .fb{display:none}
+.pin{position:absolute;left:0;top:0;pointer-events:none;display:none;font-weight:600;font-size:15px;line-height:1.25;white-space:nowrap;color:var(--k)}
+.has3d .pin{display:block}
+.pin i{position:absolute;right:calc(100% + 4px);top:50%;width:44px;border-top:2px solid var(--k)}
+.pin span{display:block;font-size:22px;font-weight:700}
+.hero .sub{font-size:19px;margin-top:18px;max-width:40ch;line-height:1.55}
+.sty{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.sty button{padding:10px 14px;border-radius:14px;border:1.5px solid var(--line);font-weight:600;min-height:48px;text-align:center}
+.sty button[aria-pressed=true]{background:var(--k);color:#fff;border-color:var(--k)}
+.read{display:flex;align-items:flex-end;gap:14px;margin-top:22px}
+.read strong{font-size:clamp(72px,9vw,120px);line-height:.86;font-weight:700;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.read span{font-size:22px;font-weight:600;line-height:1.2}
+.read small{display:block;font-size:15px;font-weight:500}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:none;margin:8px 0 0;display:block}
+input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:9px;background:var(--k)}
+input[type=range]::-moz-range-track{height:4px;border-radius:9px;background:var(--k)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-13px;border-radius:50%;background:#fff;border:4px solid var(--k)}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:#fff;border:4px solid var(--k)}
+.ends{display:flex;justify-content:space-between;font-size:14px;font-weight:500}
+#bpd{margin-top:14px;font-size:16px;min-height:5em}
+.near{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:15px;margin-top:8px}
+.near button{font-weight:600;text-decoration:underline;text-underline-offset:4px;min-height:32px}
 
-/* anatomy & guides */
-.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
-.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
-.tint .panel{border-color:transparent}
-.panel h3{margin-bottom:10px}
-.panel p:last-child{margin-bottom:0}
-.small{font-size:14px;color:var(--mut)}
-.rows{display:grid;gap:8px;margin:6px 0 4px}
-.row{display:grid;grid-template-columns:7.5em minmax(0,1fr) 6.5em;gap:10px;align-items:center;font-size:15px}
-.row .tr{height:12px;background:var(--tint);border-radius:9px;overflow:hidden}
-.panel .row .tr{background:light-dark(#e9edfc,#0c1440)}
-.row .tr i{display:block;height:100%;border-radius:9px;background:var(--court)}
-.row b{font-weight:600}
-.row em{font-style:normal;color:var(--mut);text-align:end;font-size:14px}
-.zone{display:flex;height:54px;border-radius:14px;overflow:hidden;font-family:var(--hd);font-size:15px;color:#fff;margin:10px 0 6px}
-.zone div{display:grid;place-content:center;text-align:center;line-height:1.2;padding:0 6px}
-.zone small{font-family:'IBM Plex Sans Thai';font-size:13px;opacity:.9}
-.terms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
-.terms div{border-top:3px solid var(--c);padding-top:10px}
-.terms h4{font-size:19px;color:var(--c)}
-.parts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 22px;margin-top:20px}
-.parts div h4{font-size:17px;margin-bottom:4px}
-.parts div p{font-size:15px;color:var(--mut);margin:0}
-.parts span{display:inline-grid;place-content:center;width:26px;height:26px;border-radius:50%;background:var(--acc);color:#fff;font-size:13px;font-weight:600;margin-right:8px;vertical-align:2px;font-family:var(--hd)}
+/* catalogue */
+.tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-bottom:14px}
+.tabs .pill{flex:none;font-size:17px;font-weight:600;padding-inline:20px}
+.tabs .pill i{width:14px;height:14px;border-radius:50%;background:var(--fd);box-shadow:0 0 0 1.5px var(--k)}
+.tabs .pill[data-c][aria-pressed=true]{background:var(--fd);color:var(--k);border-color:var(--fd)}
+.bar{display:grid;grid-template-columns:minmax(0,2fr) repeat(4,minmax(0,1fr));gap:8px}
+.bar input,select{width:100%;min-height:48px;border-radius:14px;border:1.5px solid transparent;background:var(--soft);padding:8px 16px}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(-45deg,transparent 50%,currentColor 50%);background-size:6px 6px;background-position:right 20px center,right 14px center;background-repeat:no-repeat;padding-right:36px;text-overflow:ellipsis}
+option,optgroup{background:light-dark(#fff,#1b1d20);color:light-dark(#111214,#f4f4f1)}
+.meta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin:18px 0}
+.meta b{font-size:20px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 18px}
+.rk{position:relative;display:flex;flex-direction:column}
+.pic{position:relative;background:var(--fd);border-radius:20px;aspect-ratio:1/1.12;overflow:hidden;margin-bottom:14px}
+.pic .rs{position:absolute;height:172%;width:auto;aspect-ratio:250/695;max-width:none;top:-7%;left:28%;transform-origin:50% 22%;transform:rotate(30deg);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.pic .sh{opacity:.17;--f:#000!important;--a:#000!important;--g:#000!important;--s:#000!important;margin:16px 0 0 14px}
+.rk:hover .rs{transform:rotate(22deg) scale(1.04)}
+.tag{position:absolute;right:14px;bottom:12px;color:var(--k);font-weight:600;font-size:15px}
+.rk .nm{font-size:20px;font-weight:700;line-height:1.25}
+.rk .nm::after{content:"";position:absolute;inset:0;border-radius:20px}
+.rk .br{font-size:15px;color:var(--mut)}
+.add{position:absolute;z-index:2;top:10px;left:10px;width:44px;height:44px;border-radius:50%;background:#fff;color:var(--k);display:grid;place-content:center;font-size:24px;line-height:1;font-weight:500}
+.add[aria-pressed=true]{background:var(--k);color:#fff}
+.sc{position:relative;height:22px;margin:10px 0 2px}
+.sc::before{content:"";position:absolute;left:0;right:0;top:10px;height:2px;background:var(--line)}
+.sc u{position:absolute;top:5px;width:2px;height:12px;background:var(--line)}
+.sc i{position:absolute;top:3px;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--fd);border:2.5px solid var(--ink)}
+.ln{font-weight:600;font-size:15.5px}.ln2{font-size:14.5px;color:var(--mut)}
+#more{margin:40px auto 0;display:flex}#more[hidden]{display:none}
+.empty{grid-column:1/-1;padding:60px 16px;text-align:center;background:var(--soft);border-radius:20px}
+#map{position:relative}#map svg{display:block;width:100%}
+#map text{fill:var(--ink);font-family:inherit}
+#map circle{cursor:pointer;stroke:light-dark(#111214,#121315);stroke-width:1.5}
+#map circle:hover,#map circle.on{stroke:var(--ink);stroke-width:4}
+#tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);border-radius:10px;padding:7px 12px;font-size:14.5px;line-height:1.35;opacity:0;white-space:nowrap;z-index:3}
 
-/* rackets */
-.filters{display:grid;gap:12px;margin-bottom:18px}
-.frow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.frow>span{font-size:14px;color:var(--mut);width:5.5em;flex:none}
-.chip{min-height:40px;padding:6px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--card);cursor:pointer;font-size:15px}
-.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.search{display:flex;gap:10px;flex-wrap:wrap}
-.search input,.search select,.quiz select{min-height:46px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);padding:8px 14px}
-.search input{flex:1 1 260px}
-.count{font-size:15px;color:var(--mut);margin:4px 0 14px}
-.count b{color:var(--ink)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px}
-.rk{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:10px;position:relative}
-.rk .top{display:flex;justify-content:space-between;gap:8px;align-items:center;font-size:14px;color:var(--mut)}
-.st{font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;color:#fff;background:var(--c)}
-.rk h3{font-size:23px}
-.rk .leg{font-size:13px;color:var(--acc);font-weight:600}
-.gauge{position:relative;height:30px;margin-top:4px}
-.gauge .tk{position:absolute;left:0;right:0;top:12px;height:8px;border-radius:6px;background:linear-gradient(90deg,var(--sp) 0 50%,var(--al) 50% 67.5%,var(--at) 67.5%);opacity:.3}
-.gauge .pt{position:absolute;top:6px;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:var(--ink);border:3px solid var(--card);box-shadow:0 0 0 2px var(--ink)}
-.gl{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mut);margin-top:-2px}
-.sp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px;font-size:14.5px;margin:4px 0}
-.sp div{display:flex;flex-direction:column}
-.sp small{font-size:13px;color:var(--mut)}
-.sp b{font-weight:600}
-.dots{display:inline-flex;gap:3px;vertical-align:middle;margin-right:6px}
-.dots i{width:12px;height:6px;border-radius:3px;background:var(--line)}
-.dots i.on{background:var(--ink)}
-.tags{display:flex;flex-wrap:wrap;gap:6px}
-.tags span{font-size:13px;padding:2px 9px;border-radius:7px;background:var(--tint);color:var(--ink)}
-.rk p{font-size:15px;color:var(--mut);margin:0}
-.rk .cmpb{margin-top:auto;min-height:44px;border-radius:12px;border:1.5px dashed var(--line);background:none;cursor:pointer;font-size:15px}
-.rk .cmpb[aria-pressed=true]{border-style:solid;border-color:var(--acc);color:var(--acc);font-weight:600}
-.empty{padding:40px;text-align:center;color:var(--mut);border:1.5px dashed var(--line);border-radius:18px}
+/* tray */
+#tray{position:fixed;z-index:15;left:50%;bottom:16px;transform:translate(-50%,160%);display:flex;align-items:center;gap:14px;background:var(--k);color:#fff;border-radius:99px;padding:8px 8px 8px 22px;font-weight:500;transition:transform .35s cubic-bezier(.2,.8,.2,1);white-space:nowrap;visibility:hidden}
+#tray.on{transform:translate(-50%,0);visibility:visible}
+#tray a{background:#fff;color:var(--k);text-decoration:none;font-weight:600;border-radius:99px;padding:10px 20px}
 
 /* compare */
-.cmp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.cc{background:var(--card);border-radius:18px;padding:20px;border:1px solid var(--line)}
-.cc h3{font-size:22px;margin:4px 0 12px}
-.cc .x{float:right;min-height:36px;min-width:36px;border-radius:10px;border:1px solid var(--line);background:none;cursor:pointer}
-.mx{margin:12px 0}
-.mx small{display:flex;justify-content:space-between;font-size:14px;color:var(--mut)}
-.mx .tr{height:12px;border-radius:8px;background:var(--tint);overflow:hidden;margin-top:4px}
-.mx .tr i{display:block;height:100%;background:var(--c,var(--court));border-radius:8px}
-.cslot{border:1.5px dashed var(--line);border-radius:18px;display:grid;place-content:center;text-align:center;color:var(--mut);padding:30px;min-height:200px}
+.ct{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 18px}
+.ct .pic{aspect-ratio:1/.92}
+.ct h3{overflow-wrap:anywhere}
+.ct .lb{grid-column:1/-1;border-top:1.5px solid var(--line);padding-top:12px;margin-top:14px;font-size:15px;color:var(--mut)}
+.ct .v{font-weight:600;font-size:17px}
+.bar2{height:10px;border-radius:9px;background:var(--line);margin-top:8px;overflow:hidden}.bar2 i{display:block;height:100%;background:var(--ink);border-radius:9px}
+.slot{border:2px dashed var(--line);border-radius:20px;display:grid;place-content:center;text-align:center;color:var(--mut);padding:14px;aspect-ratio:1/.92}
+.addsel{max-width:420px;margin-top:20px}.soft select{background-color:var(--bg)}
 
-/* brands & tech */
-.brand{display:flex;flex-direction:column;gap:6px}
-.brand .bn{font-family:var(--hd);font-size:28px;font-weight:600;line-height:1}
-.brand .meta{font-size:14px;color:var(--acc);font-weight:600}
-.tech{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
-.tech div{background:var(--card);border-radius:14px;padding:16px;border:1px solid var(--line)}
-.tech b{font-family:var(--hd);font-weight:600;font-size:17px;display:block}
-.tech small{color:var(--acc);font-weight:600;font-size:13px}
-.tech p{font-size:15px;color:var(--mut);margin:6px 0 0}
+/* finder */
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px);align-items:start}
+fieldset{border:0;padding:0;margin:0 0 22px}legend{font-weight:600;font-size:17px;padding:0;margin-bottom:10px}
+.opt{position:relative}.opt input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.opt:has(:checked){background:var(--k);color:#fff;border-color:var(--k)}.opt:has(:focus-visible){outline:3px solid var(--k);outline-offset:3px}
+.res{background:#fff;color:var(--k);border-radius:28px;overflow:hidden;--ink:#111214;--mut:#575a61;--line:#d9dadc;--bg:#fff}
+.res .pic{border-radius:0;aspect-ratio:2/1;margin:0}.res .pic .rs{height:250%;top:-16%;left:56%;transform:rotate(58deg)}
+.res .pic .t{position:absolute;left:24px;top:22px;max-width:46%}.res .pic h3{font-size:clamp(24px,2.8vw,34px)}
+.res .in{padding:22px 24px 24px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:16px}
+.facts small,.dl small{display:block;color:var(--mut);font-size:14px}.facts b{font-size:17px;line-height:1.3;display:block}
+.pk{display:flex;width:100%;justify-content:space-between;align-items:center;gap:12px;border-top:1.5px solid var(--line);padding:11px 0}
+.pk:hover b{text-decoration:underline;text-underline-offset:4px}
+.pk span{font-size:14.5px;color:var(--mut);text-align:end}
+
+/* basics */
+.ana{position:relative;display:grid;grid-template-columns:270px minmax(0,1fr);height:760px}
+.ana>svg.r{height:100%;width:270px}
+.ana ol{list-style:none;margin:0;padding:0 0 0 44px;display:grid;grid-template-rows:repeat(8,1fr)}
+.ana li{align-self:center}.ana li p{font-size:15px;color:var(--mut);line-height:1.45}
+.ana .ld{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.spec+.spec{border-top:1.5px solid var(--line);margin-top:28px;padding-top:28px}
+.spec h3,.q4 h3{font-size:26px;margin-bottom:6px}
+.zone{display:flex;border-radius:18px;overflow:hidden;color:var(--k);margin:16px 0 14px}
+.zone div{padding:16px 14px}.zone b{display:block;font-size:19px}.zone span{font-size:14.5px;font-weight:500}
+.z3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;font-size:15px;color:var(--mut)}
+.wr{display:grid;grid-template-columns:2.4em minmax(0,1fr) 5.6em;gap:12px;align-items:center;padding:4px 0}
+.wr b{font-size:18px}.wr .bar2{margin:0;height:14px}.wr span{font-size:15px;text-align:end}
+.q4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,2.6vw,36px);margin-top:clamp(40px,5vw,72px)}
+.q4>div{border-top:3px solid var(--ink);padding-top:16px}
+.q4 svg{display:block;width:100%;height:170px;margin:6px 0 10px}.q4 svg text{fill:var(--ink);font:600 13px Anuphan,sans-serif}
+.tn{display:grid;gap:10px;height:170px;align-content:center;margin:6px 0 10px}
+.tn div{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:8px;align-items:center;font-size:14.5px}
+.tn .t{position:relative;height:24px;background:var(--soft);border-radius:7px}.tn .t i{position:absolute;top:0;bottom:0;border-radius:7px;background:var(--at);color:var(--k);font:600 13px/24px Anuphan,sans-serif;text-align:center;white-space:nowrap}
+
+/* brands */
+.bl{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.5fr) minmax(0,1.7fr) auto;gap:8px 28px;align-items:center;width:100%;border-top:1.5px solid var(--line);padding:20px 0;transition:padding .25s,background .25s}
+.bl:last-child{border-bottom:1.5px solid var(--line)}
+.bl:hover{background:var(--al);color:var(--k);--mut:#2b2c30;padding-inline:18px;border-radius:14px}
+.bl>b{font-size:clamp(28px,3.4vw,42px);line-height:1.1;font-weight:700}
+.bl .n{font-weight:600;white-space:nowrap}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(22px,3vw,44px)}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,2.6vw,36px)}
+.it{border-top:1.5px solid var(--line);padding-top:16px}
+.it h3{margin-bottom:6px}.it p{color:var(--mut);font-size:16px}.it p+p{margin-top:8px;font-size:15px}
+.gap{margin-top:clamp(34px,4.6vw,64px)}
+.tl{columns:3;column-gap:44px;margin-top:26px}
+.tl div{break-inside:avoid;border-top:1.5px solid var(--line);padding:14px 0 22px}
+.tl small{font-size:14px;font-weight:500}.tl h3{font-size:20px;margin:0 0 4px}.tl p{font-size:16px}
 
 /* tables */
-table{border-collapse:collapse;width:100%;font-size:15px}
-th,td{text-align:start;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-family:var(--hd);font-weight:500;font-size:15px;color:var(--mut)}
-td b{font-weight:600}
-.mb{display:inline-block;width:64px;height:8px;border-radius:5px;background:var(--line);vertical-align:middle;overflow:hidden}
-.mb i{display:block;height:100%;background:var(--c,var(--court))}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th{font-weight:500;font-size:15px;color:var(--mut);text-align:start}
+th,td{padding:13px 14px 13px 0;border-bottom:1.5px solid var(--line);vertical-align:middle}
+td:first-child{font-weight:600}
+.mb{display:inline-flex;gap:3px;vertical-align:middle}.mb i{width:16px;height:10px;border-radius:3px;background:var(--line)}.mb i.y{background:var(--ink)}
+.th{display:inline-block;width:46px;border-radius:9px;background:var(--at);margin-right:10px;vertical-align:middle}
 
-/* shuttle */
-.speed{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-radius:16px;overflow:hidden;margin:14px 0}
-.speed div{padding:16px;color:#fff}
-.speed strong{font-family:var(--hd);font-size:36px;display:block;line-height:1}
-.speed span{font-size:14px}
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;counter-reset:s}
-.steps div{background:var(--card);border-radius:16px;padding:18px;border:1px solid var(--line)}
+/* shuttle, shoe, court */
+.shu{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:30px;align-items:center}
+.shu svg{width:100%;height:auto;margin-block:-60px -40px}
+.spd{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+.spd div{border-top:4px solid var(--k);padding-top:10px;font-size:15px;line-height:1.45}
+.spd b{display:block;font-size:clamp(40px,5vw,64px);line-height:1;letter-spacing:-.03em}
+.shoe{width:100%;height:auto;display:block}
+.crt{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.crt svg{width:100%;height:auto;display:block;margin-top:18px}
+.num{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 24px}
+.num b{display:block;white-space:nowrap;font-size:clamp(21px,2vw,28px);line-height:1.1}.num span{font-size:15px}
+.ic{width:72px;height:72px;display:block;margin-bottom:12px}
+dl{columns:3;column-gap:44px;margin:0}dl div{break-inside:avoid;padding:12px 0;border-top:1.5px solid var(--line)}
+dt{font-weight:700;font-size:18px}dd{margin:0;color:var(--mut);font-size:16px}
+footer{background:var(--k);color:#c9ccd2;font-size:15px}footer h2{color:#fff;margin-bottom:22px}
+footer a{color:#fff}
 
-/* court */
-.court{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}
-.court svg{width:100%;height:auto}
-.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px}
-.facts strong{font-family:var(--hd);font-size:30px;display:block;line-height:1.05;font-weight:600}
-.facts span{font-size:14.5px;color:#d6ddff}
+/* dialog */
+dialog{border:0;padding:0;margin:auto;width:min(1080px,calc(100vw - 24px));max-width:none;max-height:calc(100dvh - 24px);border-radius:28px;background:var(--bg);color:var(--ink);overflow:auto}
+dialog::backdrop{background:#000a}
+.dg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+.dg .v3{position:relative;background:var(--fd);min-height:640px;overflow:hidden}
+.dg .v3 .fb{right:22%}
+.dg .in{padding:30px}
+.dg h2{font-size:clamp(28px,3.4vw,40px)}
+.dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px;margin:20px 0}.dl b{font-size:17px}
+.dg .t{border-top:1.5px solid var(--line);padding:10px 0;font-size:15px}.dg .t b{display:block;font-size:16px}
+.x{position:sticky;z-index:5;float:right;top:14px;margin:14px 14px -58px 0;width:44px;height:44px;border-radius:50%;background:var(--k);color:#fff;display:grid;place-content:center;font-size:20px}
+.act{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
 
-/* quiz */
-.quiz{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:28px;align-items:start}
-.quiz form{display:grid;gap:14px}
-.quiz label{display:grid;gap:6px;font-size:15px;font-weight:500}
-.quiz select{width:100%}
-.res{background:var(--card);border-radius:20px;padding:22px;border:1px solid var(--line)}
-.res .big{display:flex;flex-wrap:wrap;gap:12px;margin:10px 0 16px}
-.res .big div{background:var(--tint);border-radius:14px;padding:10px 14px;flex:1 1 140px}
-.res .big small{display:block;font-size:13px;color:var(--mut)}
-.res .big b{font-family:var(--hd);font-weight:600;font-size:20px}
-.pick{display:grid;gap:10px}
-.pick div{display:flex;justify-content:space-between;gap:10px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);align-items:center;flex-wrap:wrap}
-.pick b{font-family:var(--hd);font-weight:600;font-size:17px}
-.pick span{font-size:14px;color:var(--mut)}
-
-/* glossary */
-dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 26px;margin:0}
-dl div{padding:10px 0;border-bottom:1px solid var(--line)}
-dt{font-family:var(--hd);font-weight:600;font-size:17px}
-dd{margin:2px 0 0;font-size:15px;color:var(--mut)}
-footer{background:var(--court2);color:#d6ddff;font-size:14.5px}
-footer b{color:#fff;font-family:var(--hd);font-weight:600;font-size:20px}
-footer .g3 p{margin:6px 0 0}
-.note{font-size:14px;color:var(--mut);margin-top:14px}
-.blue .note{color:#cdd6ff}
-
-@media(max-width:980px){.g4,.parts{grid-template-columns:repeat(2,minmax(0,1fr))}.g3,dl,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.cmp{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:760px){.hgrid,.ctrl,.g2,.court,.quiz{grid-template-columns:minmax(0,1fr)}.stats{justify-content:flex-start}.terms{grid-template-columns:minmax(0,1fr)}.speed{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.g3,.g4,.parts,dl,.steps,.cmp,.facts{grid-template-columns:minmax(0,1fr)}.frow>span{width:100%}.row{grid-template-columns:6em minmax(0,1fr) 5.5em}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.wob{animation:none}}
-@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.bar{grid-template-columns:repeat(2,minmax(0,1fr))}.bar input{grid-column:1/-1}.q4,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.tl,dl{columns:2}.bl{grid-template-columns:minmax(0,1fr) auto}.bl>*:nth-child(2),.bl>*:nth-child(3){grid-column:1/-1}.bl .n{grid-row:1;grid-column:2}}
+@media(max-width:860px){.two,.shu,.crt,.dg{grid-template-columns:minmax(0,1fr)}
+#hero3d{position:relative;inset:auto;height:min(460px,62svh);margin:0 calc(-1*max(4vw,16px)) }
+.hero{display:grid}.hero .wrap{display:contents}.hero .wrap>*{position:relative;max-width:none}#hero3d::after{content:'';position:absolute;inset:auto 0 0;height:28px;background:linear-gradient(transparent,var(--field));pointer-events:none}.hero .tx{order:0}#hero3d{order:1}.hero .cx{order:2}
+.shu svg{max-width:420px;margin:0 auto}.dg .v3{min-height:400px}.dg .in{padding:22px 20px 26px}.g3{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){body{font-size:16px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 12px}.rk .nm{font-size:17px}.ln{font-size:15px}.ln2{font-size:14px}.pic{border-radius:16px}
+.q4,.g4{grid-template-columns:minmax(0,1fr)}.tl,dl{columns:1}.facts,.spd{grid-template-columns:repeat(2,minmax(0,1fr))}.sty button{padding-inline:4px;font-size:15px}
+.ana{grid-template-columns:112px minmax(0,1fr)}.ana>svg.r{margin-left:-158px}.ana ol{padding-left:30px}
+.ct{gap:0 10px}.ct h3{font-size:16px}.ct .v{font-size:15px}.ct .pic,.slot{border-radius:14px}.z3{grid-template-columns:minmax(0,1fr)}
+.zone div{padding:12px 8px}.zone b{font-size:16px}.zone span{font-size:13px}
+table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:12px;border-bottom:1.5px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td:first-child{padding-inline-start:0;font-size:17px}.stack td:not(:first-child)::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mut)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="rkt" viewBox="-10 -10 250 695">
+  <path id="symS" d="" fill="none" style="stroke:var(--s,#fff)" stroke-width="1.5"/>
+  <path id="symF" d="" fill="none" style="stroke:var(--f)" stroke-width="13"/>
+  <path id="symA" d="" fill="none" style="stroke:var(--a)" stroke-width="13"/>
+  <path id="symH" d="" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2.5"/>
+  <path d="M96 281Q112 292 111.500 316H118.500Q118 292 134 281Q115 290 96 281Z" style="fill:var(--f)"/>
+  <rect x="111.500" y="300" width="7" height="182" style="fill:var(--f)"/>
+  <rect x="111.500" y="318" width="7" height="34" style="fill:var(--a)"/>
+  <rect x="112.500" y="300" width="1.800" height="182" fill="#fff" opacity=".35"/>
+  <path d="M111 470H119L127 492H103Z" style="fill:var(--a)"/>
+  <rect x="102" y="490" width="26" height="180" rx="4" style="fill:var(--g)"/>
+  <path d="M102 512l26-12M102 530l26-12M102 548l26-12M102 566l26-12M102 584l26-12M102 602l26-12M102 620l26-12M102 638l26-12M102 656l26-12" stroke="#000" stroke-opacity=".28" stroke-width="2"/>
+  <rect x="121" y="490" width="7" height="180" fill="#000" opacity=".14"/>
+  <rect x="99.500" y="662" width="31" height="13" rx="4" style="fill:var(--f)"/>
+  <rect class="bm" x="106" y="-4" width="18" height="8" rx="4" fill="#fff" stroke="#111214" stroke-width="2.500" style="transform:translateY(var(--by,-99px))"/>
+</symbol></defs></svg>
 
-<nav aria-label="หมวดหมู่">
-  <div class="in">
-    <b><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="18" r="4" fill="#ff6d4a"/><path d="M8.5 16 5 3h14l-3.5 13" fill="#fff"/><path d="M9.5 4l1.5 12M14.5 4 13 16M12 3v13" stroke="#13238a" stroke-width="1"/></svg>แบดมินตันไกด์</b>
-    <a href="#balance">จุดบาลานซ์</a>
-    <a href="#basics">พื้นฐานไม้</a>
-    <a href="#rackets">คลังไม้แบด</a>
-    <a href="#compare">เปรียบเทียบ</a>
-    <a href="#finder">ช่วยเลือกไม้</a>
-    <a href="#brands">แบรนด์</a>
-    <a href="#tech">เทคโนโลยี</a>
-    <a href="#strings">เอ็น</a>
-    <a href="#shuttles">ลูกแบด</a>
-    <a href="#shoes">รองเท้า</a>
-    <a href="#gear">อุปกรณ์อื่น</a>
-    <a href="#court">คอร์ท</a>
-    <a href="#care">ดูแลไม้</a>
-    <a href="#glossary">ศัพท์</a>
-  </div>
-</nav>
+<nav aria-label="หมวดหมู่"><div>
+  <b><svg width="20" height="26" viewBox="0 0 20 26" aria-hidden="true"><path d="M1 1l4 16h10l4-16-4.500 3L10 1 5.500 4z" fill="#fff" stroke="#111214" stroke-width="1.500"/><path d="M5 18h10v2a5 5 0 0 1-10 0z" fill="#111214"/></svg>แบดมินตันไกด์</b>
+  <a href="#rackets">ไม้แบด</a><a href="#compare">เปรียบเทียบ</a><a href="#finder">ช่วยเลือกไม้</a><a href="#basics">อ่านสเปก</a><a href="#brands">แบรนด์</a><a href="#tech">เทคโนโลยี</a><a href="#strings">เอ็น</a><a href="#shuttles">ลูกแบด</a><a href="#shoes">รองเท้า</a><a href="#gear">อุปกรณ์</a><a href="#court">คอร์ท</a><a href="#glossary">ศัพท์</a>
+</div></nav>
 
+<main>
 <header class="hero band" id="balance">
+  <div id="hero3d" class="v3" aria-label="ไม้แบด 3 มิติ ลากเพื่อหมุน"><svg class="fb" viewBox="-10 -10 250 695"><use href="#rkt"/></svg><div class="pin"><i></i>จุดบาลานซ์<span></span></div></div>
   <div class="wrap">
-    <div class="hgrid">
-      <div>
-        <h1>คู่มืออุปกรณ์แบดมินตัน</h1>
-        <p class="sub">ไม้แบดทุกแบรนด์ แยกตามสไตล์สปีด บุก คอนโทรล และออลราวด์ พร้อมจุดบาลานซ์ ความแข็งก้าน น้ำหนัก เทคโนโลยี และทุกอย่างตั้งแต่เอ็น ลูกแบด รองเท้า ไปจนถึงขนาดคอร์ท</p>
-      </div>
-      <div class="stats" id="stats">
-        <div><strong id="nR">50</strong>รุ่นไม้แบด</div>
-        <div><strong id="nB">7</strong>แบรนด์ไม้</div>
-        <div><strong id="nT">30</strong>เทคโนโลยี</div>
-        <div><strong id="nS">20</strong>เอ็น</div>
-      </div>
+    <div class="tx">
+      <h1>คู่มืออุปกรณ์แบดมินตัน</h1>
+      <p class="sub">ไม้แบด 166 รุ่น เอ็น ลูก รองเท้า และขนาดคอร์ท เริ่มจากเลือกสไตล์ แล้วดูว่าจุดบาลานซ์อยู่ตรงไหนของไม้</p>
     </div>
-
-    <div class="stage">
-      <svg id="rsvg" viewBox="0 0 1000 380" role="img" aria-label="ภาพไม้แบดวางบนจุดหมุน แสดงตำแหน่งจุดบาลานซ์">
-        <defs>
-          <pattern id="str" width="11" height="11" patternUnits="userSpaceOnUse"><path d="M0 .6H11M.6 0V11" stroke="#ffffffb0" stroke-width="1.1"/></pattern>
-          <pattern id="wrapP" width="22" height="40" patternUnits="userSpaceOnUse" patternTransform="skewX(-35)"><rect width="22" height="40" fill="#f4f6ff"/><rect width="3" height="40" fill="#c7cff2"/></pattern>
-          <linearGradient id="fr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2f3f"/><stop offset=".5" stop-color="#11141d"/><stop offset="1" stop-color="#2d3245"/></linearGradient>
-          <linearGradient id="sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6274"/><stop offset=".45" stop-color="#1b1f2a"/><stop offset="1" stop-color="#3a4052"/></linearGradient>
-          <clipPath id="hc"><rect x="577" y="36" width="344" height="270" rx="160" ry="128"/></clipPath>
-        </defs>
-        <!-- shadow -->
-        <ellipse cx="500" cy="306" rx="410" ry="9" fill="#00000033"/>
-        <!-- ruler -->
-        <g id="ruler" font-family="IBM Plex Sans Thai" font-size="15" fill="#dce3ff"></g>
-        <!-- fulcrum -->
-        <g id="ful">
-          <path d="M0 0 L-26 112 H26 Z" fill="#ff6d4a"/>
-          <path d="M0 0 L-26 112 H-6 Z" fill="#c8391a"/>
-          <circle r="5" fill="#fff"/>
-        </g>
-        <!-- racket -->
-        <g id="rk">
-          <rect x="577" y="36" width="344" height="270" rx="160" ry="128" fill="#ffffff10"/>
-          <g clip-path="url(#hc)"><rect x="577" y="36" width="344" height="270" fill="url(#str)"/></g>
-          <rect x="577" y="36" width="344" height="270" rx="160" ry="128" fill="none" stroke="url(#fr)" stroke-width="15"/>
-          <rect x="583" y="42" width="332" height="258" rx="154" ry="122" fill="none" stroke="#ff6d4a" stroke-width="2.5" opacity=".9"/>
-          <path d="M552 171 C566 171 574 160 585 140 M552 171 C566 171 574 182 585 202" stroke="#1b1f2a" stroke-width="7" fill="none" stroke-linecap="round"/>
-          <rect x="322" y="166" width="262" height="10" rx="5" fill="url(#sh)"/>
-          <rect x="300" y="160" width="28" height="22" rx="5" fill="#1b1f2a"/>
-          <rect x="66" y="152" width="240" height="38" rx="9" fill="url(#wrapP)"/>
-          <rect x="66" y="152" width="240" height="38" rx="9" fill="none" stroke="#c7cff2"/>
-          <rect x="50" y="150" width="20" height="42" rx="6" fill="#1b1f2a"/>
-          <text x="770" y="180" text-anchor="middle" font-family="Kanit" font-size="28" fill="#ffffffd0">หัวไม้</text>
-          <text x="450" y="152" text-anchor="middle" font-family="IBM Plex Sans Thai" font-size="16" fill="#ffffffd0">ก้าน</text>
-          <text x="186" y="142" text-anchor="middle" font-family="IBM Plex Sans Thai" font-size="16" fill="#ffffffd0">ด้ามจับ</text>
-        </g>
-        <!-- shuttle -->
-        <g transform="translate(944 54) rotate(30)">
-          <path d="M-18 -46 L18 -46 L9 0 H-9 Z" fill="#ffffff"/>
-          <path d="M-12 -46 L-5 0 M0 -46 V0 M12 -46 L5 0" stroke="#c7cff2" stroke-width="1.5"/>
-          <path d="M-10 0 H10 V6 A10 10 0 0 1 -10 6 Z" fill="#ff6d4a"/>
-        </g>
-      </svg>
-      <div class="ctrl">
-        <div>
-          <label for="bpr">ลากเพื่อเลื่อนจุดบาลานซ์ (วัดจากปลายด้าม ไม้ยาว 675 มม.)</label>
-          <input type="range" id="bpr" min="270" max="315" step="1" value="300">
-          <div class="near" id="near"></div>
-        </div>
-        <div class="read">
-          <span class="mm" id="bpv">300 มม.</span><span class="cls" id="bpc">หัวหนัก</span>
-          <p id="bpd"></p>
-        </div>
-      </div>
+    <div class="cx">
+      <div class="sty" id="sty" role="group" aria-label="สไตล์ไม้"></div>
+      <div class="read"><strong id="bpv">302</strong><span><small>มม. จากปลายด้าม</small><b id="bpc">หัวหนัก</b></span></div>
+      <input type="range" id="bpr" min="280" max="308" step="1" value="302" aria-label="เลื่อนจุดบาลานซ์">
+      <div class="ends"><span>หัวเบา</span><span>หัวหนัก</span></div>
+      <p id="bpd"></p>
+      <div class="near" id="near"></div>
     </div>
   </div>
 </header>
 
-<section class="band" id="basics">
-  <div class="wrap">
-    <h2>สเปกไม้แบดอ่านยังไง</h2>
-    <p class="lead">ไม้แบดสองอันที่หน้าตาคล้ายกันอาจให้ความรู้สึกต่างกันสุดขั้ว ตัวกำหนดหลักมีห้าอย่าง คือจุดบาลานซ์ น้ำหนัก ความแข็งก้าน ขนาดด้าม และความตึงเอ็นที่รับได้</p>
-
-    <div class="g2">
-      <div class="panel">
-        <h3>จุดบาลานซ์ แบ่งเป็นสามโซน</h3>
-        <p>วัดระยะจากปลายด้ามถึงจุดที่ไม้สมดุล ยิ่งตัวเลขมาก น้ำหนักยิ่งไปอยู่ที่หัว</p>
-        <div class="zone">
-          <div style="flex:20;background:var(--sp)">หัวเบา<small>ต่ำกว่า 290 มม.</small></div>
-          <div style="flex:8;background:var(--al)">สมดุล<small>290–297</small></div>
-          <div style="flex:17;background:var(--at)">หัวหนัก<small>298 มม. ขึ้นไป</small></div>
-        </div>
-        <p class="small">เกณฑ์โดยประมาณสำหรับไม้ยังไม่ขึ้นเอ็น แต่ละแบรนด์ใช้เส้นแบ่งต่างกันเล็กน้อย การขึ้นเอ็นและพันกริปเพิ่มจะทำให้ค่าเปลี่ยนไปราว 2–5 มม.</p>
-        <div class="terms">
-          <div style="--c:var(--sp)"><h4>หัวเบา</h4><p class="small">สวิงไว รับลูกไว ป้องกันดี เหมาะกับเกมหน้าเน็ตและการเล่นคู่</p></div>
-          <div style="--c:var(--al)"><h4>สมดุล</h4><p class="small">ทำได้ทุกอย่าง ควบคุมทิศทางง่าย เหมาะกับมือใหม่ถึงคนเล่นออลราวด์</p></div>
-          <div style="--c:var(--at)"><h4>หัวหนัก</h4><p class="small">โมเมนตัมสูง ตบหนัก เคลียร์ไกล แต่สวิงช้าและล้าข้อมือกว่า</p></div>
-        </div>
-      </div>
-
-      <div class="panel">
-        <h3>น้ำหนัก (ระบบ U)</h3>
-        <p>ยิ่งเลขมาก ไม้ยิ่งเบา น้ำหนักเป็นเฟรมเปล่าไม่รวมเอ็นและกริป</p>
-        <div class="rows" id="wrows"></div>
-        <p class="small">Yonex ยังมีรุ่น F (เฉลี่ยราว 73 ก.) ไม้หนักกว่าให้ความนิ่งและแรงปะทะ ไม้เบาสวิงง่ายและไม่ล้าแขน</p>
-        <h3 style="margin-top:18px">ขนาดด้าม (G)</h3>
-        <p class="small">ระบบ Yonex และ Victor: เลขยิ่งมาก ด้ามยิ่งเล็ก G4 ใหญ่สุดในที่พบบ่อย G5 เป็นมาตรฐานเอเชีย G6 เล็กสุด คนมือใหญ่มักเลือกด้ามเล็กแล้วพันกริปเพิ่ม เพราะปรับให้หนาขึ้นได้ แต่ทำให้เล็กลงไม่ได้</p>
-      </div>
-    </div>
-
-    <div class="g3" style="margin-top:22px">
-      <div class="panel">
-        <h3>ความแข็งก้าน (Flex)</h3>
-        <div class="rows" id="frows"></div>
-        <p class="small">ก้านอ่อนดีดคืนช่วยส่งแรงให้คนสวิงช้า ก้านแข็งตอบสนองไวและแม่นแต่ต้องมีความเร็วแขนเอง</p>
-      </div>
-      <div class="panel">
-        <h3>ความตึงเอ็น (ปอนด์)</h3>
-        <div class="rows" id="trows"></div>
-        <p class="small">ตึงมาก คุมทิศได้แม่น เสียงแน่น แต่จุดหวานเล็กและต้องใช้แรง ตึงน้อย ลูกดีดไกล ให้อภัยกว่า ห้ามเกินค่าสูงสุดที่ระบุบนไม้ 1 กก. ≈ 2.2 ปอนด์</p>
-      </div>
-      <div class="panel">
-        <h3>ทรงหัวไม้</h3>
-        <p><b>Isometric (ทรงเหลี่ยม)</b> ขยายจุดหวานไปที่มุมบนของหน้าไม้ พบในไม้ส่วนใหญ่ปัจจุบัน</p>
-        <p><b>Oval (ทรงไข่)</b> จุดหวานเล็กแต่แน่นตรงกลาง ฟีลคลาสสิก</p>
-        <p><b>Aero / Box frame</b> เฟรมลู่ลมช่วยให้สวิงไว ส่วนเฟรมเหลี่ยมเพิ่มความแข็งแรงตอนตบ</p>
-      </div>
-    </div>
-
-    <h3 style="margin-top:34px">ส่วนประกอบของไม้</h3>
-    <div class="parts" id="parts"></div>
+<section class="band" id="rackets"><div class="wrap">
+  <div class="hd"><h2>ไม้แบด <span id="nR">166</span> รุ่น จาก <span id="nB">12</span> แบรนด์</h2>
+  <p class="lead">สีบอกสไตล์ แถบขาวบนก้านไม้คือจุดบาลานซ์ แตะที่ไม้เพื่อหมุนดูแบบ 3 มิติและอ่านสเปกเต็ม</p></div>
+  <div class="tabs" id="tabs"></div>
+  <div class="bar">
+    <input id="q" type="search" placeholder="ค้นหารุ่นหรือเทคโนโลยี เช่น Astrox, Namd" aria-label="ค้นหาไม้แบด">
+    <select id="fbrand" aria-label="แบรนด์"></select>
+    <select id="fbal" aria-label="บาลานซ์"><option value="all">ทุกบาลานซ์</option><option value="hl">หัวเบา</option><option value="ev">สมดุล</option><option value="hh">หัวหนัก</option></select>
+    <select id="flv" aria-label="ระดับผู้เล่น"><option value="all">ทุกระดับ</option><option value="1">มือใหม่</option><option value="2">ทั่วไป</option><option value="3">ขั้นสูง</option></select>
+    <select id="sort" aria-label="เรียงลำดับ"><option value="mix">เรียง: คละสไตล์</option><option value="bp-desc">หัวหนักก่อน</option><option value="bp-asc">หัวเบาก่อน</option><option value="fx-desc">ก้านแข็งก่อน</option><option value="fx-asc">ก้านอ่อนก่อน</option><option value="brand">แบรนด์ A–Z</option><option value="tier">ราคาประหยัดก่อน</option></select>
   </div>
-</section>
+  <div class="meta"><div><b id="count"></b> <button class="pill" id="clr" hidden style="margin-left:8px">ล้างตัวกรอง</button></div>
+    <div class="pills" role="group" aria-label="มุมมอง"><button class="pill" data-view="grid">ภาพ</button><button class="pill" data-view="map">แผนที่บาลานซ์</button></div></div>
+  <div class="grid" id="list"></div>
+  <button id="more" class="pill solid" hidden>แสดงเพิ่ม</button>
+  <div id="map" hidden><svg role="img" aria-label="แผนที่จุดบาลานซ์ของไม้ทุกรุ่น แยกแถวตามสไตล์ ดูข้อมูลเดียวกันได้ในมุมมองภาพ"></svg><div id="tip"></div></div>
+  <p class="sm gap" style="max-width:85ch">จุดบาลานซ์เป็นค่าประมาณของเฟรมเปล่า ไม้แต่ละล็อตต่างกันได้ 2–3 มม. ควรดูสติกเกอร์บนไม้ก่อนซื้อ ลายและสีไม้เป็นภาพวาดประกอบ ไม่ใช่สีจริงของรุ่น คลังนี้รวมรุ่นหลักและรุ่นในตำนาน ยังไม่ครบทุกรุ่นทั่วโลก ชื่อที่ลงท้ายว่า series หมายถึงทั้งตระกูล ระดับราคา ฿ ประหยัด ฿฿ กลาง ฿฿฿ ท็อป</p>
+</div></section>
 
-<section class="band tint" id="rackets">
-  <div class="wrap">
-    <h2>คลังไม้แบดทุกแบรนด์</h2>
-    <p class="lead">กรองตามแบรนด์ สไตล์ และโซนบาลานซ์ แตะ “เพิ่มเปรียบเทียบ” เพื่อวางเทียบกันได้สูงสุดสามรุ่น</p>
-    <div class="filters">
-      <div class="search">
-        <input id="q" type="search" placeholder="ค้นหารุ่นหรือเทคโนโลยี เช่น Astrox, Namd, หัวหนัก" aria-label="ค้นหาไม้แบด">
-        <select id="sort" aria-label="เรียงลำดับ">
-          <option value="bp-desc">บาลานซ์: หัวหนักก่อน</option>
-          <option value="bp-asc">บาลานซ์: หัวเบาก่อน</option>
-          <option value="fx-desc">ก้าน: แข็งก่อน</option>
-          <option value="fx-asc">ก้าน: อ่อนก่อน</option>
-          <option value="brand">แบรนด์ A–Z</option>
-          <option value="tier">ราคา: ประหยัดก่อน</option>
-        </select>
-      </div>
-      <div class="frow" id="fBrand"><span>แบรนด์</span></div>
-      <div class="frow" id="fStyle"><span>สไตล์</span></div>
-      <div class="frow" id="fBal"><span>บาลานซ์</span></div>
-      <div class="frow" id="fLv"><span>ระดับ</span></div>
-    </div>
-    <details class="panel" style="margin-bottom:18px">
-      <summary style="cursor:pointer;font-family:var(--hd);font-size:19px;min-height:32px">ไม่เจอรุ่นที่หา? อ่านชื่อรุ่นแล้วเดาสเปกได้</summary>
-      <div class="g3" style="margin-top:14px">
-        <div><h4>Yonex: Pro › Tour › Game › Play</h4><p class="small">ชื่อเดียวกันมีหลายระดับ Pro ใช้วัสดุดีที่สุด ผลิตในญี่ปุ่น Tour ฟีลใกล้ Pro ราคาต่ำลง Game ก้านนุ่มขึ้น Play สำหรับเริ่มต้น บาลานซ์ใกล้เคียงกันทั้งตระกูล ส่วน D คือเล่นหลัง S คือเล่นหน้า F คือเบาพิเศษ</p></div>
-        <div><h4>Victor: ตัวอักษรนำหน้า</h4><p class="small">TK = Thruster บุก ARS = Auraspeed สปีด JS = Jetspeed หัวเบา DX = DriveX คอนโทรล BS = Brave Sword ออลราวด์ HX = HyperNano เลขยิ่งมาก รุ่นยิ่งสูง</p></div>
-        <div><h4>Li-Ning: เลขยิ่งมากยิ่งสูง</h4><p class="small">Axforce บุก Bladex สปีด Halbertec และ Aeronaut ออลราวด์ ตัว C คือ Combat (ค่อนบุก) I คือ Instinct (ค่อนสปีด) Windstorm ตามด้วยน้ำหนักเป็นกรัม</p></div>
-      </div>
-    </details>
-    <p class="count" id="count"></p>
-    <div class="grid" id="list"></div>
-    <button id="more" class="chip" style="display:block;margin:22px auto 0;padding:10px 26px" hidden>แสดงเพิ่ม</button>
-    <p class="note">คลังนี้รวมรุ่นหลักที่วางขายและรุ่นในตำนาน ยังไม่ครอบคลุมทุกรุ่นทั่วโลก เพราะมีรุ่นเฉพาะประเทศ รุ่นลิมิเต็ด และรุ่นใหม่ออกทุกปี รายการแบบ “series” คือทั้งตระกูลที่ใช้ชื่อเดียวกัน ตัวเลขจุดบาลานซ์เป็นค่าประมาณของเฟรมเปล่า น้ำหนักรุ่นที่พบบ่อยที่สุด รวบรวมจากข้อมูลผู้ผลิตและการวัดทั่วไป ไม้ล็อตต่างกันคลาดเคลื่อนได้ ±2–3 มม. ควรเช็กสติกเกอร์บนไม้ก่อนซื้อ ระดับราคา ฿ ประหยัด ฿฿ กลาง ฿฿฿ ระดับท็อป</p>
-  </div>
-</section>
+<section class="band soft" id="compare"><div class="wrap">
+  <div class="hd"><h2>วางเทียบกันสามรุ่น</h2><p class="lead">กดเครื่องหมาย + บนภาพไม้ หรือเลือกจากรายการด้านล่าง</p></div>
+  <div class="ct" id="cmp"></div>
+  <div class="addsel"><select id="cadd" aria-label="เพิ่มไม้เพื่อเปรียบเทียบ"></select></div>
+</div></section>
 
-<section class="band" id="compare">
-  <div class="wrap">
-    <h2>เปรียบเทียบแบบวางคู่</h2>
-    <p class="lead">เลือกไม้จากคลังด้านบนได้สูงสุดสามรุ่น ระบบจะวางบาลานซ์ ก้าน และน้ำหนักให้ดูทีละแถว</p>
-    <div class="cmp" id="cmp"></div>
-  </div>
-</section>
+<section class="band fld" id="finder" style="--fd:var(--al)"><div class="wrap">
+  <div class="hd"><h2>ช่วยเลือกไม้ให้เข้ามือ</h2><p class="lead">ตอบสี่ข้อ ผลเปลี่ยนทันทีที่เลือก</p></div>
+  <div class="two"><form id="qf"></form><div class="res" id="res" aria-live="polite"></div></div>
+</div></section>
 
-<section class="band tint" id="finder">
-  <div class="wrap quiz">
+<section class="band" id="basics"><div class="wrap">
+  <div class="hd"><h2>อ่านสเปกไม้ให้เป็น</h2><p class="lead">ไม้สองอันที่หน้าตาคล้ายกันอาจตีต่างกันมาก เริ่มจากรู้จักส่วนประกอบ แล้วดูตัวเลขที่เปลี่ยนฟีลไม้</p></div>
+  <div class="two">
+    <div class="ana" id="ana"><svg class="r" viewBox="-10 -10 250 695" style="--f:#1b2fc4;--a:#ff5a2b;--g:#d9dadc;--s:var(--mut)" aria-hidden="true"><use href="#rkt"/></svg><ol id="parts"></ol><svg class="ld" aria-hidden="true"></svg></div>
     <div>
-      <h2>ช่วยเลือกไม้ให้เข้ามือ</h2>
-      <p class="lead">ตอบสี่ข้อ ระบบจะแนะนำโซนบาลานซ์ ก้าน น้ำหนัก ความตึงเอ็น และรุ่นที่ใกล้เคียงจากคลัง</p>
-      <form id="qf">
-        <label>ระดับการเล่น
-          <select id="qLv"><option value="1">มือใหม่ เพิ่งเริ่มเล่น</option><option value="2" selected>ทั่วไป เล่นประจำ</option><option value="3">ขั้นสูง แข่งขัน</option></select></label>
-        <label>สไตล์ที่ชอบ
-          <select id="qSt"><option value="attack">ตบหนัก บุกหลังคอร์ท</option><option value="speed">เร็ว รับไว ตีต่อเนื่อง</option><option value="control" selected>วางลูกแม่น คุมเกม</option><option value="all">ทำได้หมดทุกอย่าง</option></select></label>
-        <label>ประเภทที่เล่นบ่อย
-          <select id="qFm"><option value="s">เดี่ยว</option><option value="db">คู่ เล่นหลัง</option><option value="df">คู่ เล่นหน้าเน็ต</option><option value="x" selected>หลากหลาย</option></select></label>
-        <label>แรงแขนและความเร็วสวิง
-          <select id="qPw"><option value="1">ค่อนข้างน้อย</option><option value="2" selected>ปานกลาง</option><option value="3">แรงมาก สวิงไว</option></select></label>
-      </form>
-    </div>
-    <div class="res" id="res" aria-live="polite"></div>
-  </div>
-</section>
-
-<section class="band" id="brands">
-  <div class="wrap">
-    <h2>แบรนด์ไม้แบดหลัก</h2>
-    <p class="lead">แต่ละแบรนด์มีซีรีส์ที่ตั้งชื่อตามสไตล์การเล่น จำชื่อซีรีส์ได้ ก็เดาบุคลิกไม้ได้เกือบทันที</p>
-    <div class="g3" id="blist"></div>
-    <p class="note">แบรนด์อื่นที่พบในตลาดแต่ยังไม่ได้ใส่รุ่นในคลัง: Forza (เดนมาร์ก), Felet, Kawasaki, Maxbolt, Head, Prince, Black Knight, Hundred, Flypower, Kizuna และลูกขนไก่ RSL</p>
-  </div>
-</section>
-
-<section class="band tint" id="tech">
-  <div class="wrap">
-    <h2>พจนานุกรมเทคโนโลยี</h2>
-    <p class="lead">ชื่อเทคโนโลยีบนไม้เป็นภาษาการตลาดของแต่ละแบรนด์ ด้านล่างสรุปว่าแต่ละอย่างทำหน้าที่อะไรตามที่ผู้ผลิตอธิบาย</p>
-    <div class="frow" id="fTech" style="margin-bottom:16px"><span>แบรนด์</span></div>
-    <div class="tech" id="tlist"></div>
-  </div>
-</section>
-
-<section class="band" id="strings">
-  <div class="wrap">
-    <h2>เอ็นแบดมินตัน</h2>
-    <p class="lead">เอ็นเส้นเล็กดีดดีและเสียงใส เส้นใหญ่ทนกว่า เอ็นเปลี่ยนฟีลไม้ได้มากพอ ๆ กับการเปลี่ยนไม้ คะแนนด้านล่างเป็นการประเมินเทียบกันคร่าว ๆ เต็ม 5</p>
-    <div class="scroll">
-      <table class="stack" id="stbl">
-        <thead><tr><th>รุ่น</th><th>ขนาด</th><th>แรงดีด</th><th>คอนโทรล</th><th>ความทน</th><th>ลักษณะเด่น</th></tr></thead>
-        <tbody></tbody>
-      </table>
-    </div>
-    <div class="g3" style="margin-top:26px">
-      <div class="panel"><h3>เลือกตามขนาดเส้น</h3><p><b>0.61–0.65 มม.</b> แรงดีดสูง เสียงแหลมใส ขาดง่าย เหมาะกับคนชอบฟีลคม</p><p><b>0.66–0.68 มม.</b> สมดุลระหว่างดีดกับทน</p><p><b>0.69–0.72 มม.</b> ทน เปลี่ยนน้อย เหมาะมือใหม่และคนตีหนักบ่อย</p></div>
-      <div class="panel"><h3>เอ็นไฮบริด</h3><p>ใช้เอ็นสองแบบบนไม้เดียว เส้นแนวตั้ง (Main) เน้นความทน เส้นแนวนอน (Cross) เน้นแรงดีด เช่น Aerobite ที่ผลิตมาเป็นคู่</p><p class="small">ช่างบางคนตั้งเส้น Cross ตึงกว่าเส้น Main 1–2 ปอนด์</p></div>
-      <div class="panel"><h3>เมื่อไหร่ควรเปลี่ยนเอ็น</h3><p>เล่นสัปดาห์ละ 1–2 ครั้ง เปลี่ยนทุก 2–3 เดือน เพราะเอ็นจะคลายความตึงลงเรื่อย ๆ แม้ยังไม่ขาด</p><p class="small">ถ้าเส้นเอ็นขาด ให้ตัดเส้นที่เหลือออกทันที เพื่อไม่ให้เฟรมรับแรงไม่สมดุลจนบิด</p></div>
+      <div class="spec"><h3>จุดบาลานซ์</h3><p>ระยะจากปลายด้ามถึงจุดที่ไม้วางสมดุล ตัวเลขยิ่งมาก น้ำหนักยิ่งไปอยู่ที่หัว</p>
+        <div class="zone"><div style="flex:1;background:var(--sp)"><b>หัวเบา</b><span>ต่ำกว่า 290 มม.</span></div><div style="flex:1;background:var(--al)"><b>สมดุล</b><span>290–297 มม.</span></div><div style="flex:1;background:var(--at)"><b>หัวหนัก</b><span>298 มม. ขึ้นไป</span></div></div>
+        <div class="z3"><p>สวิงไว รับลูกไว เหมาะกับหน้าเน็ตและเกมคู่</p><p>คุมทิศง่าย เหมาะกับมือใหม่ถึงออลราวด์</p><p>ตบหนัก เคลียร์ไกล แต่กลับไม้ช้าและล้ากว่า</p></div>
+        <p class="sm" style="margin-top:12px">เส้นแบ่งเป็นค่าโดยประมาณ แต่ละแบรนด์ใช้ต่างกันเล็กน้อย เอ็นและกริปที่เพิ่มเข้าไปทำให้ค่าเปลี่ยนราว 2–5 มม.</p></div>
+      <div class="spec"><h3>น้ำหนัก (U)</h3><p style="margin-bottom:12px">เลขยิ่งมาก ไม้ยิ่งเบา นับเฉพาะเฟรมเปล่า</p><div id="wrows"></div><p class="sm" style="margin-top:10px">Yonex มีรุ่น F เฉลี่ยราว 73 กรัม ไม้หนักให้ความนิ่งตอนปะทะ ไม้เบาสวิงง่ายและล้าน้อยกว่า</p></div>
     </div>
   </div>
-</section>
-
-<section class="band tint" id="shuttles">
-  <div class="wrap">
-    <h2>ลูกแบด ขนเป็ด ขนห่าน และไนลอน</h2>
-    <p class="lead">ลูกมาตรฐานมีขน 16 ก้าน ปักบนหัวไม้ก๊อกครึ่งทรงกลม น้ำหนัก 4.74–5.50 กรัม ความเร็วลูกเลือกตามอุณหภูมิและความสูงจากระดับน้ำทะเล</p>
-    <div class="speed">
-      <div style="background:#0369a1"><strong>76</strong><span>ช้าสุด อากาศร้อน หรือสนามบนที่สูง</span></div>
-      <div style="background:#1f3fd1"><strong>77</strong><span>อากาศอุ่น ใช้บ่อยในประเทศเขตร้อน</span></div>
-      <div style="background:#5b3fe0"><strong>78</strong><span>อากาศเย็นสบาย</span></div>
-      <div style="background:#c8391a"><strong>79</strong><span>เร็วสุด อากาศหนาว</span></div>
-    </div>
-    <p class="small">อากาศร้อนทำให้ลูกพุ่งเร็วขึ้น จึงต้องใช้เบอร์ต่ำลง Yonex ใช้ระบบเบอร์ 1–5 ซึ่งแปลงเทียบได้กับระบบ 76–79 ตามตารางบนหลอด</p>
-    <div class="scroll" style="margin-top:18px">
-      <table class="stack" id="shtbl">
-        <thead><tr><th>รุ่น</th><th>ชนิด</th><th>ระดับ</th><th>เหมาะกับ</th></tr></thead>
-        <tbody></tbody>
-      </table>
-    </div>
-    <div class="steps" style="margin-top:24px">
-      <div><h3>ทดสอบความเร็วลูก</h3><p>ยืนที่เส้นหลัง ตีลูกลูกเดียวด้วยลูกหน้ามือแบบเต็มแรงเสิร์ฟ ขนานกับเส้นข้าง ลูกที่ความเร็วถูกต้องควรตกห่างจากเส้นหลังฝั่งตรงข้าม 530–990 มม. ตามกติกา BWF</p></div>
-      <div><h3>ปรับลูกโดยไม่เปลี่ยนเบอร์</h3><p>ลูกช้าไป ให้ดัดปลายขนออกด้านนอกเล็กน้อย ลูกเร็วไป ให้ดัดเข้าด้านใน ทำทุกก้านเท่ากัน</p></div>
-      <div><h3>ยืดอายุลูกขนไก่</h3><p>เก็บหลอดในที่ชื้นพอเหมาะ บางคนพ่นไอน้ำหรือเก็บไว้ในห้องที่มีความชื้นก่อนเล่น ขนจะยืดหยุ่นและหักยากขึ้น หลีกเลี่ยงที่ร้อนจัดหรือแห้งมาก</p></div>
-    </div>
+  <div class="q4">
+    <div><h3>ความแข็งก้าน</h3><svg id="flex" viewBox="0 0 260 170" aria-hidden="true"></svg><p class="sm">ก้านอ่อนดีดช่วยคนสวิงช้า ก้านแข็งตอบสนองไวและแม่น แต่ต้องมีความเร็วแขนเอง</p></div>
+    <div><h3>ความตึงเอ็น</h3><div class="tn" id="tens"></div><p class="sm">หน่วยเป็นปอนด์ ตึงมากคุมแม่นแต่จุดหวานเล็ก ตึงน้อยลูกดีดไกลและให้อภัยกว่า ห้ามเกินค่าที่ระบุบนไม้</p></div>
+    <div><h3>ขนาดด้าม (G)</h3><svg id="grip" viewBox="0 0 260 170" aria-hidden="true"></svg><p class="sm">ระบบ Yonex และ Victor เลขยิ่งมากด้ามยิ่งเล็ก G5 พบบ่อยในเอเชีย เลือกเล็กไว้ก่อนได้ เพราะพันกริปให้หนาขึ้นได้</p></div>
+    <div><h3>ทรงหัวไม้</h3><svg id="shape" viewBox="0 0 260 170" aria-hidden="true"></svg><p class="sm">Isometric ขยายจุดหวาน ใช้ในไม้ส่วนใหญ่ปัจจุบัน Oval จุดหวานเล็กแต่แน่นตรงกลาง</p></div>
   </div>
-</section>
+</div></section>
 
-<section class="band" id="shoes">
-  <div class="wrap">
-    <h2>รองเท้าแบดมินตัน</h2>
-    <p class="lead">แบดมินตันมีการเบรก สไลด์ และกระโดดซ้ำ ๆ จึงต้องใช้รองเท้าคอร์ทเฉพาะ ไม่ใช่รองเท้าวิ่ง ซึ่งพื้นสูงและเสี่ยงข้อเท้าพลิกเวลาเคลื่อนที่ด้านข้าง</p>
-    <div class="g4" id="shoeF"></div>
-    <div class="scroll" style="margin-top:24px">
-      <table class="stack" id="shoeT">
-        <thead><tr><th>ซีรีส์</th><th>แบรนด์</th><th>จุดเด่น</th><th>เทคโนโลยี</th></tr></thead>
-        <tbody></tbody>
-      </table>
-    </div>
+<section class="band soft" id="brands"><div class="wrap">
+  <div class="hd"><h2>รู้ชื่อซีรีส์ ก็เดานิสัยไม้ได้</h2><p class="lead">แต่ละแบรนด์ตั้งชื่อซีรีส์ตามสไตล์การเล่น แตะแบรนด์เพื่อดูไม้ทั้งหมดของแบรนด์นั้น</p></div>
+  <div id="blist"></div>
+  <p class="sm" style="margin-top:18px">แบรนด์ที่พบในตลาดแต่ยังไม่มีรุ่นในคลัง: Forza (เดนมาร์ก), Felet, Kawasaki, Maxbolt, Head, Prince, Black Knight, Hundred, Flypower, Kizuna และลูกขนไก่ RSL</p>
+  <div class="g3 gap">
+    <div class="it"><h3>Yonex: Pro, Tour, Game, Play</h3><p>Pro ใช้วัสดุดีที่สุด Tour ฟีลใกล้ Pro ในราคาต่ำลง Game ก้านนุ่มขึ้น Play สำหรับเริ่มต้น บาลานซ์ใกล้กันทั้งตระกูล ตัว D คือเล่นหลัง S คือเล่นหน้า F คือเบาพิเศษ</p></div>
+    <div class="it"><h3>Victor: ตัวอักษรนำหน้า</h3><p>TK คือ Thruster บุก ARS คือ Auraspeed สปีด JS คือ Jetspeed หัวเบา DX คือ DriveX คอนโทรล BS คือ Brave Sword ออลราวด์ HX คือ HyperNano</p></div>
+    <div class="it"><h3>Li-Ning: เลขยิ่งมากยิ่งสูง</h3><p>Axforce บุก Bladex สปีด Halbertec และ Aeronaut ออลราวด์ ตัว C คือ Combat ค่อนบุก ตัว I คือ Instinct ค่อนสปีด Windstorm ตามด้วยน้ำหนักเป็นกรัม</p></div>
   </div>
-</section>
+</div></section>
 
-<section class="band tint" id="gear">
-  <div class="wrap">
-    <h2>อุปกรณ์อื่นทั้งหมด</h2>
-    <p class="lead">ของชิ้นเล็กที่ทำให้เล่นสบายขึ้น ปลอดภัยขึ้น และทำให้ไม้อยู่ได้นานขึ้น</p>
-    <div class="g3" id="glist"></div>
-  </div>
-</section>
+<section class="band fld" id="tech" style="--fd:var(--co)"><div class="wrap">
+  <h2>เทคโนโลยีบนไม้ แปลเป็นภาษาคน</h2><p class="lead">สรุปหน้าที่ของแต่ละชื่อตามที่ผู้ผลิตอธิบาย</p>
+  <div class="pills" id="fTech" style="margin-top:22px"></div><div class="tl" id="tlist"></div>
+</div></section>
 
-<section class="band blue" id="court">
-  <div class="wrap court">
-    <svg viewBox="0 0 640 320" role="img" aria-label="ผังคอร์ทแบดมินตันพร้อมขนาด">
-      <rect x="20" y="20" width="600" height="273" fill="#1733b4" stroke="#fff" stroke-width="3"/>
-      <g stroke="#fff" stroke-width="2.4" fill="none">
-        <line x1="20" y1="41" x2="620" y2="41"/><line x1="20" y1="272" x2="620" y2="272"/>
-        <line x1="54" y1="20" x2="54" y2="293"/><line x1="586" y1="20" x2="586" y2="293"/>
-        <line x1="231" y1="20" x2="231" y2="293"/><line x1="409" y1="20" x2="409" y2="293"/>
-        <line x1="20" y1="156.5" x2="231" y2="156.5"/><line x1="409" y1="156.5" x2="620" y2="156.5"/>
-      </g>
-      <line x1="320" y1="10" x2="320" y2="303" stroke="#ff6d4a" stroke-width="5"/>
-      <g font-family="IBM Plex Sans Thai" font-size="13" fill="#fff">
-        <text x="320" y="316" text-anchor="middle">ตาข่าย สูง 1.55 ม. ที่เสา</text>
-        <text x="320" y="14" text-anchor="middle" opacity="0">.</text>
-        <text x="270" y="150" text-anchor="middle">1.98 ม.</text>
-        <text x="40" y="160" text-anchor="middle" transform="rotate(-90 40 160)">0.76 ม.</text>
-        <text x="135" y="104">ฝั่งเสิร์ฟขวา</text>
-        <text x="135" y="220">ฝั่งเสิร์ฟซ้าย</text>
-        <text x="520" y="34" text-anchor="middle" font-size="12">เส้นข้างคู่ 0.46 ม.</text>
-      </g>
-    </svg>
-    <div>
-      <h2>ขนาดคอร์ทและตาข่าย</h2>
-      <p class="lead">ตามกติกา BWF เส้นทุกเส้นกว้าง 40 มม. และนับเป็นส่วนหนึ่งของพื้นที่ที่มันล้อมรอบ</p>
-      <div class="facts">
-        <div><strong>13.40 × 6.10 ม.</strong><span>คอร์ทประเภทคู่</span></div>
-        <div><strong>13.40 × 5.18 ม.</strong><span>คอร์ทประเภทเดี่ยว</span></div>
-        <div><strong>1.524 ม.</strong><span>ความสูงตาข่ายกลางคอร์ท</span></div>
-        <div><strong>1.98 ม.</strong><span>เส้นเสิร์ฟสั้น วัดจากตาข่าย</span></div>
-        <div><strong>0.76 ม.</strong><span>เส้นเสิร์ฟยาวประเภทคู่ อยู่ด้านในเส้นหลัง</span></div>
-        <div><strong>1.15 ม.</strong><span>จุดตีลูกเสิร์ฟต้องต่ำกว่านี้จากพื้น</span></div>
-      </div>
-      <p class="note">ไม้แบดตามกติกา ยาวรวมไม่เกิน 680 มม. กว้างไม่เกิน 230 มม. หัวไม้ยาวไม่เกิน 290 มม. พื้นที่เอ็นไม่เกิน 280 × 220 มม.</p>
-    </div>
+<section class="band" id="strings"><div class="wrap">
+  <div class="hd"><h2>เอ็น เส้นเล็กดีดดี เส้นใหญ่ทนกว่า</h2><p class="lead">คะแนนเต็ม 5 เป็นการประเมินเทียบกันคร่าว ๆ เรียงดูตามสิ่งที่ให้ความสำคัญ</p></div>
+  <div class="pills" id="sso" role="group" aria-label="เรียงเอ็น" style="margin-bottom:12px"></div>
+  <table class="stack" id="stbl"><thead><tr><th>รุ่น</th><th>ขนาดเส้น</th><th>แรงดีด</th><th>คอนโทรล</th><th>ความทน</th><th>ลักษณะเด่น</th></tr></thead><tbody></tbody></table>
+  <div class="g3 gap">
+    <div class="it"><h3>เลือกตามขนาดเส้น</h3><p>0.61–0.65 มม. ดีดสูง เสียงใส ขาดง่าย 0.66–0.68 มม. สมดุล 0.69–0.72 มม. ทน เหมาะกับมือใหม่และคนตีหนักบ่อย</p></div>
+    <div class="it"><h3>เอ็นไฮบริด</h3><p>เส้นแนวตั้งเน้นทน เส้นแนวนอนเน้นดีด เช่น Aerobite ที่ผลิตมาเป็นคู่ ช่างบางคนตั้งเส้นแนวนอนตึงกว่า 1–2 ปอนด์</p></div>
+    <div class="it"><h3>เปลี่ยนเมื่อไหร่</h3><p>เล่นสัปดาห์ละ 1–2 ครั้ง เปลี่ยนทุก 2–3 เดือน เพราะเอ็นคลายตัวแม้ยังไม่ขาด ถ้าขาดให้ตัดเส้นที่เหลือออกทันที กันเฟรมบิด</p></div>
   </div>
-</section>
+</div></section>
 
-<section class="band" id="care">
-  <div class="wrap">
-    <h2>ดูแลไม้ให้อยู่นาน</h2>
-    <p class="lead">ไม้คาร์บอนแข็งแรงตามแนวที่ออกแบบ แต่เปราะเมื่อโดนกระแทกที่ขอบหรือโดนความร้อนสูง</p>
-    <div class="g4" id="clist"></div>
+<section class="band fld" id="shuttles" style="--fd:var(--sp)"><div class="wrap">
+  <div class="shu"><div><h2>ลูกแบด เลือกเบอร์ตามอากาศ</h2><p class="lead">ลูกมาตรฐานมีขน 16 ก้านบนหัวไม้ก๊อก หนัก 4.74–5.50 กรัม อากาศร้อนทำให้ลูกพุ่งเร็ว จึงใช้เบอร์ต่ำลง</p>
+    <div class="spd"><div><b>76</b>ช้าสุด อากาศร้อนหรือสนามบนที่สูง</div><div><b>77</b>อากาศอุ่น ใช้บ่อยในเขตร้อน</div><div><b>78</b>อากาศเย็นสบาย</div><div><b>79</b>เร็วสุด อากาศหนาว</div></div>
+    <p class="sm" style="margin-top:14px">Yonex ใช้เบอร์ 1–5 ซึ่งเทียบกับระบบนี้ได้จากตารางบนหลอด</p></div>
+    <svg id="bigsh" viewBox="0 0 420 480" aria-hidden="true"></svg></div>
+  <div class="g3 gap">
+    <div class="it"><h3>ทดสอบความเร็ว</h3><p>ยืนที่เส้นหลัง ตีลูกใต้มือเต็มแรงขนานเส้นข้าง ลูกที่พอดีจะตกก่อนถึงเส้นหลังฝั่งตรงข้าม 530–990 มม. ตามกติกา BWF</p></div>
+    <div class="it"><h3>ปรับความเร็วลูก</h3><p>ลูกเร็วไป ดัดปลายขนออกด้านนอกให้ต้านลมมากขึ้น ลูกช้าไป ดัดเข้าด้านใน เริ่มจากทุก 4 ก้านให้สมมาตร ดัดแล้วคืนรูปไม่ได้</p></div>
+    <div class="it"><h3>ยืดอายุลูกขนไก่</h3><p>เก็บในที่ชื้นพอเหมาะ บางคนพ่นไอน้ำก่อนเล่น ขนจะเหนียวและหักยากขึ้น เลี่ยงที่ร้อนจัดหรือแห้งมาก</p></div>
   </div>
-</section>
+  <table class="stack gap" id="shtbl"><thead><tr><th>รุ่น</th><th>ชนิด</th><th>ระดับ</th><th>เหมาะกับ</th></tr></thead><tbody></tbody></table>
+</div></section>
 
-<section class="band tint" id="glossary">
-  <div class="wrap">
-    <h2>ศัพท์แบดมินตันที่ควรรู้</h2>
-    <p class="lead">คำที่เจอบ่อยบนสเปกไม้ ในร้าน และในสนาม</p>
-    <dl id="gl"></dl>
-  </div>
-</section>
+<section class="band" id="shoes"><div class="wrap">
+  <div class="two" style="align-items:center"><div><h2>รองเท้าคอร์ท ไม่ใช่รองเท้าวิ่ง</h2><p class="lead">แบดมินตันเบรกและพุ่งด้านข้างตลอดเวลา รองเท้าวิ่งพื้นสูงจึงเสี่ยงข้อเท้าพลิก</p></div>
+  <svg class="shoe" viewBox="0 0 560 250" role="img" aria-label="ภาพรองเท้าแบดมินตันพื้นเตี้ย">
+    <ellipse cx="285" cy="232" rx="250" ry="9" fill="#000" opacity=".12"/>
+    <path d="M42 196C36 160 52 120 58 74C60 56 78 50 94 58C112 68 138 72 160 58C172 50 186 52 194 62C224 100 276 128 338 138C402 148 486 152 512 186C518 196 516 204 510 206H46Z" fill="#fff" stroke="#111214" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M46 204C40 168 53 128 59 86C84 108 104 150 100 205Z" fill="#1b2fc4"/>
+    <path d="M168 204C176 160 196 128 226 92C250 110 276 122 300 130C270 150 246 176 236 204Z" fill="#ff5a2b"/>
+    <path d="M262 204C270 180 288 154 318 135L340 139C316 160 302 182 296 204Z" fill="#111214"/>
+    <path d="M430 152C476 156 504 168 514 192L510 206H418C408 184 414 164 430 152Z" fill="#1b2fc4"/>
+    <path d="M200 70l-28 22M216 86l-30 24M236 102l-30 24M258 116l-28 22" stroke="#111214" stroke-width="7" stroke-linecap="round"/>
+    <path d="M40 200H514C526 200 526 216 512 218L60 220C42 220 34 212 40 200Z" fill="#fff" stroke="#111214" stroke-width="4"/>
+    <path d="M52 220H506C500 230 486 231 470 231H84C66 231 54 230 52 220Z" fill="#c9793a" stroke="#111214" stroke-width="4"/>
+  </svg></div>
+  <div class="g4 gap" id="shoeF"></div>
+  <table class="stack gap" id="shoeT"><thead><tr><th>ซีรีส์</th><th>แบรนด์</th><th>จุดเด่น</th><th>เทคโนโลยี</th></tr></thead><tbody></tbody></table>
+</div></section>
 
-<footer class="band">
-  <div class="wrap g3">
-    <div><b>แบดมินตันไกด์</b><p>คู่มืออุปกรณ์แบดมินตันภาษาไทย รวบรวมสเปกจากข้อมูลผู้ผลิตและการวัดที่เผยแพร่ทั่วไป</p></div>
-    <div><p>ชื่อรุ่นและเทคโนโลยีเป็นเครื่องหมายการค้าของแต่ละแบรนด์ สเปกอาจเปลี่ยนตามปีผลิตและตลาด ควรตรวจสอบกับผู้จำหน่ายอีกครั้ง</p></div>
-    <div><p>กติกาและขนาดคอร์ทอ้างอิงกติกาแบดมินตันของ BWF (Badminton World Federation)</p></div>
+<section class="band soft" id="gear"><div class="wrap"><div class="hd"><h2>อุปกรณ์อื่นที่ต้องมี</h2></div><div class="g3" id="glist" style="row-gap:44px"></div></div></section>
+
+<section class="band fld" id="court" style="--fd:var(--at)"><div class="wrap crt">
+  <div><h2>ขนาดคอร์ทและตาข่าย</h2>
+    <div class="pills" id="carea" role="group" aria-label="แสดงพื้นที่" style="margin-top:20px"></div>
+    <svg viewBox="0 0 640 316" role="img" aria-label="ผังคอร์ทแบดมินตัน">
+      <rect x="20" y="20" width="600" height="273" fill="#d93f14"/>
+      <g id="hl" fill="#ffd02e"></g>
+      <g stroke="#fff" stroke-width="3" fill="none"><path d="M20 20H620V293H20ZM20 41H620M20 272H620M54 20V293M586 20V293M231 20V293M409 20V293M20 156.500H231M409 156.500H620"/></g>
+      <path d="M320 8V305" stroke="#111214" stroke-width="6"/>
+      <g id="ctx" fill="#111214" font-family="Anuphan,sans-serif" font-weight="600" font-size="19" text-anchor="middle"></g>
+    </svg></div>
+  <div class="num">
+    <div><b>13.40 × 6.10 ม.</b><span>คอร์ทคู่</span></div><div><b>13.40 × 5.18 ม.</b><span>คอร์ทเดี่ยว</span></div>
+    <div><b>1.55 ม.</b><span>ตาข่ายที่เสา</span></div><div><b>1.524 ม.</b><span>ตาข่ายกลางคอร์ท</span></div>
+    <div><b>1.98 ม.</b><span>ตาข่ายถึงเส้นเสิร์ฟสั้น</span></div><div><b>0.76 ม.</b><span>เส้นเสิร์ฟยาวคู่ถึงเส้นหลัง</span></div>
+    <div><b>1.15 ม.</b><span>ลูกเสิร์ฟต้องอยู่ต่ำกว่าระดับนี้ตอนตี</span></div><div><b>680 มม.</b><span>ความยาวไม้สูงสุด กว้างไม่เกิน 230 มม.</span></div>
   </div>
-</footer>
+</div></section>
+
+<section class="band" id="care"><div class="wrap"><div class="hd"><h2>ดูแลไม้ให้อยู่นาน</h2><p class="lead">คาร์บอนแข็งแรงตามแนวที่ออกแบบ แต่เปราะเมื่อขอบถูกกระแทกหรือโดนความร้อนสูง</p></div><div class="g4" id="clist"></div></div></section>
+<section class="band soft" id="glossary"><div class="wrap"><div class="hd"><h2>ศัพท์ที่ได้ยินในสนาม</h2></div><dl id="gl"></dl></div></section>
+</main>
+
+<footer class="band"><div class="wrap"><h2>แบดมินตันไกด์</h2><div class="g3">
+  <p>สเปกเป็นค่าประมาณที่เรียบเรียงจากความรู้ทั่วไปเกี่ยวกับแต่ละรุ่น อาจต่างตามปีผลิตและตลาด ตรวจสอบกับผู้จำหน่ายก่อนซื้อ</p>
+  <p>ชื่อรุ่นและเทคโนโลยีเป็นเครื่องหมายการค้าของแต่ละแบรนด์ เว็บนี้ไม่ได้สังกัดแบรนด์ใด</p>
+  <p>กติกาและขนาดคอร์ทอ้างอิงจาก BWF ระบบคะแนน 3×15 ดูได้ที่ <a href="https://bwfbadminton.com/news-single/2026/04/26/key-changes-under-the-3x15-scoring-system">ประกาศของ BWF</a></p>
+</div></div></footer>
+
+<div id="tray" role="status"><span></span><a href="#compare">เปรียบเทียบ</a></div>
+<dialog id="dlg" aria-labelledby="dn"></dialog>
 
 <script>
 {
@@ -639,7 +493,7 @@ const R=[
 ['Yonex','Arcsaber 7 Tour','control',294,1,'4U',27,2,2,['Pocketing Booster','Isometric'],'7 Pro ในราคากลาง'],
 ['Yonex','Arcsaber 7 Play','control',294,2,'4U',26,1,1,YI,'7 ราคาประหยัด'],
 ['Yonex','Arcsaber 73 Light','control',294,1,'5U',24,1,1,YI,'คอนโทรลเบามาก สำหรับมือใหม่'],
-['Yonex','Arcsaber 11','control',293,4,'3U, 4U',28,3,3,['Sonic Metal','Isometric'],'รุ่นดั้งเดิมปี 2015 ไม้คอนโทรลยอดนิยมตลอดกาล',1],
+['Yonex','Arcsaber 11','control',293,4,'3U, 4U',28,3,3,['Sonic Metal','Isometric'],'รุ่นดั้งเดิมก่อน 11 Pro ไม้คอนโทรลยอดนิยม',1],
 ['Yonex','Arcsaber 10','control',292,3,'3U',27,3,3,['Isometric'],'ไม้คอนโทรลคลาสสิก',1],
 ['Yonex','Arcsaber Z-Slash','control',293,4,'3U, 4U',28,3,3,['Isometric'],'ไม้คอนโทรลยุค 2010',1],
 ['Yonex','Arcsaber FD','control',293,1,'3U, 4U',27,2,3,['Isometric'],'FD มาจาก Flex Drive ก้านอ่อนมาก',1],
@@ -767,7 +621,7 @@ const BR=[
 const TE=[
 ['Yonex','Rotational Generator System','กระจายน้ำหนักที่ปลายด้าม ข้อต่อตัว T และหัวไม้อย่างสมดุล ไม้หัวหนักจึงหมุนกลับมาตีลูกต่อไปได้เร็วขึ้น ใช้ในตระกูล Astrox'],
 ['Yonex','Namd','วัสดุกราไฟต์ที่ใช้นาโนเมทีเรียลยึดเส้นใยคาร์บอน ก้านโค้งงอและคืนตัวเร็ว ส่งแรงสู่ลูกได้ดีขึ้น'],
-['Yonex','Energy Boost Cap Plus','ฝาปิดปลายด้ามที่ปรับรูปทรงหัวไม้ให้แรงสวิงพุ่งไปข้างหน้าเต็มที่'],
+['Yonex','Energy Boost Cap Plus','ฝาครอบตรงโคนก้านเหนือด้ามจับ ออกแบบทรงให้ก้านงอตัวได้มากขึ้นและไม้นิ่งขึ้นตอนตี'],
 ['Yonex','Isometric','หัวไม้ทรงเหลี่ยมที่เส้นเอ็นแนวตั้งและแนวนอนยาวใกล้เคียงกัน ขยายจุดหวานให้กว้างขึ้น'],
 ['Yonex','Sonic Flare System','ผสมกราไฟต์โมดูลัสสูงกับ Torayca M40X เพิ่มแรงดีดให้ลูกพุ่งเร็ว ใช้ในตระกูล Nanoflare'],
 ['Yonex','Torayca M40X','เส้นใยคาร์บอนจาก Toray ที่แข็งและเหนียวกว่ารุ่นก่อน ช่วยให้เฟรมบางลงแต่ยังแข็งแรง'],
@@ -849,7 +703,7 @@ const GEAR=[
 ['อุปกรณ์ซัพพอร์ต','สนับเข่า สนับข้อเท้า ผ้ารัดข้อมือซับเหงื่อ ผ้าคาดหัว','ช่วยพยุงข้อต่อ แต่ไม่ใช่สิ่งทดแทนการอบอุ่นร่างกายและการพักฟื้น'],
 ['เครื่องขึ้นเอ็น','แบบตุ้มถ่วง (Drop weight) ราคาประหยัดและแม่นถ้าใช้ถูก แบบหมุนมือ (Crank) เร็วขึ้น แบบไฟฟ้าตั้งแรงดึงคงที่แม่นยำที่สุด','ระบบยึดไม้ 6 จุดขึ้นไปช่วยกันเฟรมบิดระหว่างขึ้นเอ็น'],
 ['อุปกรณ์เสริมไม้','แผ่นยางกันกระแทกหัวไม้ (Grommet) ปลอกหุ้มหัวไม้ เทปป้องกันขอบเฟรม ฝาปิดก้น','เปลี่ยน Grommet ที่แตกทุกครั้งที่ขึ้นเอ็นใหม่ เพื่อกันเอ็นบาดเฟรม'],
-['ตาข่ายและเสา','ตาข่ายลึก 760 มม. ตาข่ายกว้าง 15–20 มม. ขอบบนเป็นแถบผ้าขาวกว้าง 75 มม. ตามกติกา BWF','เสาตั้งบนเส้นข้างคอร์ทประเภทคู่ ไม่ว่าจะเล่นเดี่ยวหรือคู่'],
+['ตาข่ายและเสา','ตาข่ายลึก 760 มม. ช่องตากว้าง 15–20 มม. ขอบบนเป็นแถบผ้าขาวกว้าง 75 มม. ตามกติกา BWF','เสาตั้งบนเส้นข้างคอร์ทประเภทคู่ ไม่ว่าจะเล่นเดี่ยวหรือคู่'],
 ['พื้นคอร์ท','พื้นยาง PVC แบบปูทับบนพื้นไม้ เป็นมาตรฐานการแข่งขัน ยึดเกาะดีและซับแรงกระแทก','สนามในร่มควรไม่มีลมจากพัดลมหรือแอร์เป่าผ่านคอร์ท เพราะลูกเบามาก'],
 ['อุปกรณ์ฝึกซ้อม','เครื่องยิงลูก บันไดฝึกฝีเท้า กรวย ยางยืด และไม้ถ่วงน้ำหนักสำหรับฝึกแรงสวิง','ไม้ถ่วงน้ำหนักใช้แค่วอร์มอัพสั้น ๆ ไม่ควรใช้ตีลูกจริงนาน']
 ];
@@ -878,178 +732,329 @@ const GL=[
 ['Prestretch','การดึงเอ็นค้างก่อนขึ้น เพื่อลดการคลายตัว'],
 ['Unstrung','ไม้เปล่ายังไม่ขึ้นเอ็น สเปกบาลานซ์ส่วนใหญ่วัดแบบนี้'],
 ['Let','ขอเล่นใหม่โดยไม่นับแต้ม เช่นลูกจากคอร์ทข้าง ๆ เข้ามา'],
-['Rally point','ระบบนับคะแนนที่ทุกลูกได้แต้ม เล่น 21 แต้ม 2 ใน 3 เกม'],
-['Setting','เมื่อเสมอ 20–20 ต้องนำ 2 แต้ม สูงสุดเกมจบที่ 30']
+['Rally point','ทุกลูกได้แต้ม ชนะ 2 ใน 3 เกม เดิมเกมละ 21 แต้ม ตั้งแต่ 4 มกราคม 2027 มาตรฐาน BWF เปลี่ยนเป็นเกมละ 15 แต้ม'],
+['Setting','ช่วงดิวซ์ต้องนำ 2 แต้ม ระบบ 15 แต้มเริ่มที่ 14–14 สูงสุด 21 ส่วนระบบ 21 แต้มเริ่มที่ 20–20 สูงสุด 30']
 ];
 
 const PARTS=[['หัวไม้','เฟรมที่ร้อยเอ็น ขนาดและทรงกำหนดจุดหวาน'],['ข้อต่อ T','จุดเชื่อมหัวไม้กับก้าน ไม้ดีขึ้นรูปเป็นชิ้นเดียว'],['ก้าน','กำหนดความแข็ง ความยืดหยุ่น และการคืนตัว'],['ด้ามจับ','ไส้ไม้หรือโฟมหุ้มกริป กำหนดขนาด G'],['เอ็น','เส้นใยไนลอนสังเคราะห์ กำหนดแรงดีดและฟีล'],['Grommet','ปลอกยางกันเอ็นบาดเฟรม'],['ฝาปิดก้น','บางรุ่นมีเทคโนโลยีปรับน้ำหนักซ่อนอยู่'],['กริป','ผิวสัมผัสที่มือ เปลี่ยนได้ตามชอบ']];
 
 const $=id=>document.getElementById(id);
-const S={q:'',brand:'all',style:'any',bal:'all',lv:'all',sort:'bp-desc',cmp:[2,9,13],bp:300,quiz:{lv:'2',st:'control',fm:'x',pw:'2'},tb:'all'};
+const PG=24;let show=PG;
+const S={q:'',brand:'all',style:'any',bal:'all',lv:'all',sort:'mix',cmp:[2,9,13],bp:302,quiz:{lv:'2',st:'control',fm:'x',pw:'2'},tb:'all',view:'grid',hs:'attack',ss:'r',ca:'s'};
+const DEF={attack:302,speed:286,control:294,all:296};
+S.cmp=['Astrox 99 Pro','Nanoflare 800 Pro','Arcsaber 11 Pro'].map(n=>RK.findIndex(r=>r.n===n));
 
-function dots(n){return '<span class="dots" aria-hidden="true">'+[1,2,3,4,5].map(i=>`<i class="${i<=n?'on':''}"></i>`).join('')+'</span>'}
-const pct=bp=>Math.max(0,Math.min(100,(bp-270)/40*100));
+/* ---------- racket drawing: shared by the SVG symbol and the 3D model ---------- */
+const HEAD={n:2.35,a:138,b:107,cx:115,cy:142};           // mm, superellipse, slightly wider at the top
+function headPt(t,k=1,n=HEAD.n){const c=Math.cos(t),s=Math.sin(t),p=2/n;
+  const u=Math.sign(c)*Math.pow(Math.abs(c),p),v=Math.sign(s)*Math.pow(Math.abs(s),p);
+  return [u*HEAD.a*k,v*HEAD.b*k*(1+.05*u)]}              // [toward the tip, sideways]
+function halfW(u){return HEAD.b*Math.pow(Math.max(0,1-Math.pow(Math.abs(u),HEAD.n)),1/HEAD.n)*(1+.05*u)}
+const arc=(a,b,k=1,n)=>{let d='';for(let i=0;i<=60;i++){const [l,w]=headPt(a+(b-a)*i/60,k,n);d+=(i?'L':'M')+(HEAD.cx+w).toFixed(1)+' '+(HEAD.cy-l).toFixed(1)}return d};
+const strings=(()=>{const L=[];                          // [l1,w1,l2,w2]
+  for(let w=-99;w<=99;w+=9){let u=0;while(u<1&&halfW(u)>Math.abs(w))u+=.005;let v=0;while(v<1&&halfW(-v)>Math.abs(w))v+=.005;L.push([u*HEAD.a,w,-v*HEAD.a,w])}
+  for(let l=-126;l<=126;l+=9){const h=halfW(l/HEAD.a);L.push([l,-h,l,h])}return L})();
+$('symF').setAttribute('d',arc(0,Math.PI*2));
+$('symA').setAttribute('d',arc(.55,1.15)+arc(-.55,-1.15)+arc(2.5,2.95)+arc(-2.5,-2.95));
+$('symH').setAttribute('d',arc(.2,2.6,1.018));
+$('symS').setAttribute('d',strings.map(([a,b,c,d])=>`M${HEAD.cx+b} ${(HEAD.cy-a).toFixed(1)}L${HEAD.cx+d} ${(HEAD.cy-c).toFixed(1)}`).join(''));
 
-function card(r){
-  const on=S.cmp.includes(r.id);
-  return `<article class="rk">
-  <div class="top"><span>${esc(r.b)}</span><span class="st" style="--c:${ST[r.s].c}">${ST[r.s].t}</span></div>
-  <h3>${esc(r.n)}</h3>${r.old?'<span class="leg">รุ่นในตำนาน เลิกผลิตแล้ว</span>':''}
-  <div class="gauge" title="จุดบาลานซ์ ${r.bp} มม."><div class="tk"></div><div class="pt" style="left:${pct(r.bp)}%"></div></div>
-  <div class="gl"><span>หัวเบา</span><span><b>≈${r.bp} มม.</b> · ${BCT[r.c]}</span><span>หัวหนัก</span></div>
-  <div class="sp">
-    <div><small>ก้าน</small><b>${dots(r.fx)}${FX[r.fx]}</b></div>
-    <div><small>น้ำหนัก</small><b>${esc(r.w)}</b></div>
-    <div><small>เอ็นสูงสุด</small><b>${r.t} ปอนด์</b></div>
-    <div><small>ระดับ · ราคา</small><b>${LV[r.lv]} · ${TIER[r.tr]}</b></div>
-  </div>
-  <div class="tags">${r.tech.map(t=>`<span>${esc(t)}</span>`).join('')}</div>
-  <p>${esc(r.d)}</p>
-  <button class="cmpb" data-id="${r.id}" aria-pressed="${on}">${on?'อยู่ในรายการเปรียบเทียบ':'+ เพิ่มเปรียบเทียบ'}</button>
-  </article>`;
-}
+const PAL=[['#15171c','#ffffff','#f4f4f0'],['#f6f6f2','#e0300d','#15171c'],['#1b2fc4','#ffd02e','#ffffff'],['#0b5a4b','#f4f4f0','#15171c'],['#8a0f2c','#f2c14b','#15171c'],['#15171c','#ff2e63','#ff2e63'],['#efeadd','#1b2fc4','#1b2fc4'],['#3a1078','#ffffff','#f4f4f0'],['#c41230','#15171c','#ffffff'],['#2b2f38','#4fc3ff','#ffffff']];
+const HC={attack:['#15171c','#ffffff','#f6f6f2'],speed:['#f8f8f5','#1b2fc4','#1b2fc4'],control:['#3a1078','#ffd02e','#f6f6f2'],all:['#1b2fc4','#ffffff','#f6f6f2']};
+function pal(r){const k=r.b+r.n.split(' ').slice(0,2).join(' ');let h=7;for(const c of k)h=(h*31+c.charCodeAt(0))>>>0;return PAL[h%PAL.length]}
+const vars=(p,bp)=>`--f:${p[0]};--a:${p[1]};--g:${p[2]};--by:${675-bp}px`;
+const draw=r=>{const p=pal(r),u=`viewBox="-10 -10 250 695" aria-hidden="true"><use href="#rkt"/></svg>`;return `<svg class="rs sh" ${u}<svg class="rs" style="${vars(p,r.bp)}" ${u}`};
+const fd=r=>`--fd:${ST[r.s].c}`;
+const X0=280,X1=308,pct=bp=>Math.max(0,Math.min(100,(bp-X0)/(X1-X0)*100));
+const scale=r=>`<div class="sc" aria-hidden="true"><u style="left:${pct(290)}%"></u><u style="left:${pct(298)}%"></u><i style="left:${pct(r.bp)}%"></i></div>`;
+const lbs=r=>`${r.t} ปอนด์`;
 
+/* ---------- catalogue ---------- */
+function card(r){const on=S.cmp.includes(r.id);
+  return `<article class="rk" style="${fd(r)}"><div class="pic">${draw(r)}<span class="tag">${ST[r.s].t}</span></div>
+  <button class="nm" data-open="${r.id}">${esc(r.n)}</button><span class="br">${esc(r.b)}${r.old?' · เลิกผลิต':''}</span>${scale(r)}
+  <p class="ln">≈${r.bp} มม. ${BCT[r.c]}</p><p class="ln2">ก้าน${FX[r.fx]} · ${esc(r.w)} · ${TIER[r.tr]}</p>
+  <button class="add" data-cmp="${r.id}" aria-pressed="${on}" aria-label="${on?'เอา':'เพิ่ม'} ${esc(r.n)} ${on?'ออกจาก':'ใน'}รายการเปรียบเทียบ">${on?'✓':'+'}</button></article>`}
+const MIX=(()=>{const q={attack:[],speed:[],control:[],all:[]},seen={};      // interleave styles, best tier first, families spread out
+  [...RK].map(r=>{const k=r.s+r.b;seen[k]=(seen[k]||0)+1;return [r.old*1e4+(3-r.tr)*100+seen[k],r]}).sort((a,b)=>a[0]-b[0]).forEach(([,r])=>q[r.s].push(r));
+  const o=[];let i=0;const K=['attack','speed','all','control'];while(o.length<RK.length){const k=K[i%4];if(q[k].length)o.push(q[k].shift());i++;if(i%4===0)K.push(K.shift())}
+  const m={};o.forEach((r,j)=>m[r.id]=j);return m})();
 function filtered(){
   const q=S.q.trim().toLowerCase();
-  let L=RK.filter(r=>(S.brand==='all'||r.b===S.brand)&&(S.style==='any'||r.s===S.style)&&(S.bal==='all'||r.c===S.bal)&&(S.lv==='all'||r.lv==+S.lv)
-    &&(!q||[r.b,r.n,ST[r.s].t,BCT[r.c],FX[r.fx],r.d,...r.tech].join(' ').toLowerCase().includes(q)));
+  const L=RK.filter(r=>(S.brand==='all'||r.b===S.brand)&&(S.style==='any'||r.s===S.style)&&(S.bal==='all'||r.c===S.bal)&&(S.lv==='all'||r.lv==+S.lv)
+    &&(!q||q.split(/\s+/).every(w=>[r.b,r.n,ST[r.s].t,BCT[r.c],FX[r.fx],r.d,...r.tech].join(' ').toLowerCase().includes(w))));
   const k=S.sort;
-  L.sort((a,b)=>k==='bp-desc'?b.bp-a.bp:k==='bp-asc'?a.bp-b.bp:k==='fx-desc'?b.fx-a.fx||b.bp-a.bp:k==='fx-asc'?a.fx-b.fx||a.bp-b.bp:k==='tier'?a.tr-b.tr||a.b.localeCompare(b.b):a.b.localeCompare(b.b)||b.bp-a.bp);
-  return L;
+  return L.sort((a,b)=>k==='bp-desc'?b.bp-a.bp:k==='bp-asc'?a.bp-b.bp:k==='fx-desc'?b.fx-a.fx||b.bp-a.bp:k==='fx-asc'?a.fx-b.fx||a.bp-b.bp:k==='tier'?a.tr-b.tr||a.b.localeCompare(b.b):k==='brand'?a.b.localeCompare(b.b)||b.bp-a.bp:MIX[a.id]-MIX[b.id]);
 }
-
-function chips(el,key,opts){
-  el.innerHTML=el.firstElementChild.outerHTML+opts.map(([v,t])=>`<button class="chip" data-k="${key}" data-v="${esc(v)}" aria-pressed="${S[key]===v}">${esc(t)}</button>`).join('');
-}
-
 function renderFilters(){
-  const brands=[...new Set(RK.map(r=>r.b))];
-  chips($('fBrand'),'brand',[['all','ทั้งหมด'],...brands.map(b=>[b,b])]);
-  chips($('fStyle'),'style',[['any','ทุกสไตล์'],...Object.entries(ST).map(([k,v])=>[k,v.t])]);
-  chips($('fBal'),'bal',[['all','ทุกโซน'],['hl','หัวเบา'],['ev','สมดุล'],['hh','หัวหนัก']]);
-  chips($('fLv'),'lv',[['all','ทุกระดับ'],['1','มือใหม่'],['2','ทั่วไป'],['3','ขั้นสูง']]);
+  $('tabs').innerHTML=`<button class="pill" data-style="any" aria-pressed="${S.style==='any'}">ทุกสไตล์</button>`+Object.entries(ST).map(([k,v])=>`<button class="pill" data-c data-style="${k}" style="--fd:${v.c}" aria-pressed="${S.style===k}"><i></i>${v.t}</button>`).join('');
+  $('q').value=S.q;$('fbrand').value=S.brand;$('fbal').value=S.bal;$('flv').value=S.lv;$('sort').value=S.sort;
 }
-
-let show=36;
 function renderList(){
-  const L=filtered();
-  $('count').innerHTML=`แสดง <b>${L.length}</b> จาก ${RK.length} รุ่น`;
-  $('list').innerHTML=L.length?L.slice(0,show).map(card).join(''):'<div class="empty">ไม่พบไม้ที่ตรงเงื่อนไข ลองล้างตัวกรองบางอย่าง</div>';
-  const m=$('more');m.hidden=L.length<=show;m.textContent=`แสดงเพิ่มอีก ${Math.min(36,L.length-show)} รุ่น (เหลือ ${L.length-show})`;
+  const L=filtered(),map=S.view==='map';
+  $('count').textContent=L.length===RK.length?`ทั้งหมด ${L.length} รุ่น`:`พบ ${L.length} รุ่น`;
+  $('clr').hidden=!(S.q||S.brand!=='all'||S.style!=='any'||S.bal!=='all'||S.lv!=='all');
+  document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.view===S.view));
+  $('list').hidden=map;$('list').style.display=map?'none':'';$('map').hidden=!map;
+  $('list').innerHTML=L.length?L.slice(0,show).map(card).join(''):'<div class="empty">ไม่พบไม้ที่ตรงเงื่อนไข ลองล้างตัวกรอง</div>';
+  $('more').hidden=map||L.length<=show;$('more').textContent=`แสดงเพิ่ม เหลืออีก ${L.length-show} รุ่น`;
+  if(map)drawMap(L);
+}
+/* balance map: one row per style, x = balance point, dots stacked where values repeat */
+function drawMap(L){
+  const svg=$('map').firstElementChild,W=svg.clientWidth;if(!W)return;
+  const m={l:14,r:14},x=v=>m.l+(v-282.500)/(305-282.500)*(W-m.l-m.r),per=x(1)-x(0),d=W<600?12:18,cols=Math.max(1,Math.floor((per-4)/d));
+  let y=56,g='',dots='';
+  for(const [k,v] of Object.entries(ST)){
+    const by={};L.filter(r=>r.s===k).forEach(r=>(by[r.bp]??=[]).push(r));
+    const rows=Math.max(1,...Object.values(by).map(a=>Math.ceil(a.length/cols))),h=rows*d+16;
+    y+=34;g+=`<text x="${m.l}" y="${y-8}" font-size="17" font-weight="700">${v.t}</text>`;
+    const base=y+h;g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${base}" y2="${base}" style="stroke:var(--line)" stroke-width="1.500"/>`;
+    for(const [bp,a] of Object.entries(by))a.forEach((r,i)=>{const row=Math.floor(i/cols),n=Math.min(cols,a.length-row*cols),c=i%cols;
+      dots+=`<circle data-open="${r.id}" class="${S.cmp.includes(r.id)?'on':''}" cx="${(x(+bp)+(c-(n-1)/2)*d).toFixed(1)}" cy="${base-8-row*d-d/2+4}" r="${d/2-1}" style="fill:${v.c}"/>`});
+    y=base;
+  }
+  const H=y+40,z=[[282.500,289.500,'หัวเบา'],[289.500,297.500,'สมดุล'],[297.500,305,'หัวหนัก']];
+  const bg=z.map(([a,b,t],i)=>`<rect x="${x(a)}" y="0" width="${x(b)-x(a)}" height="${H-30}" style="fill:${i===1?'var(--soft)':'transparent'}"/><text x="${(x(a)+x(b))/2}" y="28" font-size="17" font-weight="600" text-anchor="middle">${t}</text>`).join('');
+  const ax=[285,290,295,300,W<600?304:305].filter(v=>v<305||W>=600).map(v=>`<text x="${Math.min(x(v),W-m.r-12)}" y="${H-8}" font-size="14" text-anchor="middle">${v}${v===300?' มม.':''}</text>`).join('');
+  svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.setAttribute('height',H);svg.innerHTML=bg+g+dots+ax;
 }
 
+/* ---------- compare ---------- */
 function renderCmp(){
-  const sel=S.cmp.map(i=>RK[i]).filter(Boolean);
-  const bar=(lab,val,p,c)=>`<div class="mx"><small><span>${lab}</span><b>${val}</b></small><div class="tr"><i style="width:${p}%;--c:${c}"></i></div></div>`;
-  const wnum=w=>{const m=String(w).match(/(\d)U/);return m?+m[1]:6};
-  let h=sel.map(r=>`<div class="cc"><button class="x" data-rm="${r.id}" aria-label="เอาออก">✕</button>
-    <span class="st" style="--c:${ST[r.s].c}">${ST[r.s].t}</span><h3>${esc(r.b)} ${esc(r.n)}</h3>
-    ${bar('จุดบาลานซ์',r.bp+' มม. · '+BCT[r.c],pct(r.bp),'var(--at)')}
-    ${bar('ความแข็งก้าน',FX[r.fx],r.fx*20,'var(--co)')}
-    ${bar('ความเบา',esc(r.w),Math.min(100,(wnum(r.w)-1)*17),'var(--sp)')}
-    ${bar('เอ็นสูงสุด',r.t+' ปอนด์',(r.t-20)/16*100,'var(--al)')}
-    ${bar('ระดับผู้เล่น',LV[r.lv],r.lv*33.3,'var(--court)')}
-    <div class="tags" style="margin-top:12px">${r.tech.map(t=>`<span>${esc(t)}</span>`).join('')}</div></div>`).join('');
-  for(let i=sel.length;i<3;i++)h+=`<div class="cslot">ช่องว่าง<br>กด “+ เพิ่มเปรียบเทียบ” ที่การ์ดไม้ในคลัง</div>`;
-  $('cmp').innerHTML=h;
+  const s=S.cmp.map(i=>RK[i]),e=Array(3-s.length).fill(0);
+  const row=(l,f)=>`<div class="lb">${l}</div>${s.map(r=>`<div class="v">${f(r)}</div>`).join('')}${e.map(()=>'<div></div>').join('')}`;
+  const b=p=>`<div class="bar2"><i style="width:${p}%"></i></div>`;
+  $('cmp').innerHTML=s.map(r=>`<div class="rk" style="${fd(r)}"><div class="pic">${draw(r)}<span class="tag">${ST[r.s].t}</span></div><h3><button class="nm" data-open="${r.id}" style="font-size:inherit">${esc(r.n)}</button></h3><span class="br">${esc(r.b)}</span><button class="add" data-cmp="${r.id}" aria-label="เอา ${esc(r.n)} ออก">×</button></div>`).join('')
+    +e.map(()=>'<div class="slot">ยังว่าง</div>').join('')
+    +(s.length?row('จุดบาลานซ์',r=>`≈${r.bp} มม. ${BCT[r.c]}<div style="${fd(r)}">${scale(r)}</div>`)+row('ความแข็งก้าน',r=>FX[r.fx]+b(r.fx*20))+row('น้ำหนัก',r=>esc(r.w))+row('เอ็นสูงสุด',r=>lbs(r)+b(r.t/35*100))
+    +row('ระดับและราคา',r=>`${LV[r.lv]} ${TIER[r.tr]}`)+row('เทคโนโลยี',r=>`<span style="font-weight:500;font-size:15px">${r.tech.map(esc).join('<br>')}</span>`)+row('เหมาะกับ',r=>`<span style="font-weight:400;font-size:15px">${esc(r.d)}</span>`):'');
+  $('cadd').innerHTML=`<option value="">${s.length<3?'เพิ่มไม้':'เปลี่ยนไม้ตัวแรกเป็น'}…</option>`+[...new Set(RK.map(r=>r.b))].map(b=>`<optgroup label="${b}">${RK.filter(r=>r.b===b&&!S.cmp.includes(r.id)).map(r=>`<option value="${r.id}">${esc(r.n)}</option>`).join('')}</optgroup>`).join('');
+}
+let trayT;
+function toggleCmp(id){
+  const i=S.cmp.indexOf(id);if(i>=0)S.cmp.splice(i,1);else{if(S.cmp.length>=3)S.cmp.shift();S.cmp.push(id)}
+  document.querySelectorAll(`#list [data-cmp]`).forEach(b=>{const on=S.cmp.includes(+b.dataset.cmp);b.setAttribute('aria-pressed',on);b.textContent=on?'✓':'+'});
+  if(S.view==='map')drawMap(filtered());renderCmp();save();
+  const t=$('tray');t.firstElementChild.textContent=`เลือกไว้ ${S.cmp.length} จาก 3 รุ่น`;t.classList.add('on');clearTimeout(trayT);trayT=setTimeout(()=>t.classList.remove('on'),4500);
 }
 
-function renderRuler(){
-  const g=$('ruler');let h='';
-  const X=mm=>60+mm*1.2963;
-  const z=[[270,290,'#38bdf8'],[290,298,'#f5c242'],[298,315,'#ff6d4a']];
-  h+=z.map(([a,b,c])=>`<rect x="${X(a)}" y="330" width="${X(b)-X(a)}" height="8" rx="2" fill="${c}"/>`).join('');
-  h+=`<line x1="${X(0)}" y1="346" x2="${X(675)}" y2="346" stroke="#ffffff70" stroke-width="2"/>`;
-  for(let m=0;m<=675;m+=25){const big=m%100===0;h+=`<line x1="${X(m)}" y1="346" x2="${X(m)}" y2="${big?360:353}" stroke="#ffffffa0" stroke-width="${big?2:1}"/>`;if(big)h+=`<text x="${X(m)}" y="377" text-anchor="middle">${m}</text>`}
-  h+=`<text x="${X(675)}" y="377" text-anchor="end">675 มม.</text>`;
-  g.innerHTML=h;
+/* ---------- detail dialog ---------- */
+function openR(id){
+  const r=RK[id],d=$('dlg'),p=pal(r);
+  const sim=RK.filter(o=>o!==r&&!o.old).map(o=>[Math.abs(o.bp-r.bp)+Math.abs(o.fx-r.fx)*2+(o.s===r.s?0:4)+Math.abs(o.tr-r.tr)+(o.b===r.b?1:0),o]).sort((a,b)=>a[0]-b[0]).slice(0,3);
+  d.innerHTML=`<button class="x" data-close aria-label="ปิด">✕</button><div class="dg" style="${fd(r)}"><div class="v3" id="dl3"><svg class="fb" viewBox="-10 -10 250 695" style="${vars(p,r.bp)}"><use href="#rkt"/></svg><div class="pin"><i></i>จุดบาลานซ์<span></span></div></div>
+  <div class="in"><p class="sm">${esc(r.b)} · ${ST[r.s].t}${r.old?' · เลิกผลิตแล้ว':''}</p><h2 id="dn">${esc(r.n)}</h2><p style="margin-top:10px">${esc(r.d)}</p>
+  <div class="dl"><div><small>จุดบาลานซ์</small><b>≈${r.bp} มม. ${BCT[r.c]}</b></div><div><small>ก้าน</small><b>${FX[r.fx]}</b></div><div><small>น้ำหนัก</small><b>${esc(r.w)}</b></div><div><small>เอ็นสูงสุด</small><b>${lbs(r)}</b></div><div><small>ระดับ</small><b>${LV[r.lv]}</b></div><div><small>ราคา</small><b>${TIER[r.tr]}</b></div></div>
+  ${r.tech.map(t=>{const e=TE.find(x=>x[1]===t);return `<div class="t"><b>${esc(t)}</b>${e?e[2]:''}</div>`}).join('')}
+  <div class="act"><button class="pill solid" data-cmp="${r.id}" data-dc>${S.cmp.includes(r.id)?'เอาออกจากการเทียบ':'เพิ่มในการเทียบ'}</button></div>
+  <h4 style="margin:22px 0 6px">ฟีลใกล้เคียง</h4>${sim.map(([,o])=>`<button class="pk" data-open="${o.id}"><b>${esc(o.b)} ${esc(o.n)}</b><span>≈${o.bp} มม.</span></button>`).join('')}</div></div>`;
+  if(!d.open)d.showModal();d.scrollTop=0;
+  window.R3?.mount($('dl3'),{c:p,bp:r.bp});
 }
+$('dlg').addEventListener('close',()=>hero3());
 
-const BPD={hl:'น้ำหนักอยู่ค่อนมาทางด้าม ไม้สวิงไวและพลิกหน้าไม้ง่าย ได้เปรียบเวลารับลูกตบ ดันหน้าเน็ต และตีโต้แบบเร็ว แต่ลูกเคลียร์และตบจะเบากว่า',ev:'น้ำหนักกระจายกลาง ๆ ได้ทั้งความเร็วและแรง คุมทิศทางง่าย เป็นจุดเริ่มต้นที่ดีสำหรับคนที่ยังไม่รู้สไตล์ตัวเอง',hh:'น้ำหนักไปอยู่ที่หัว ไม้มีโมเมนตัมสูง ลูกตบหนักและเคลียร์ไปไกลโดยไม่ต้องออกแรงมาก แต่สวิงกลับช้ากว่าและข้อมือล้าเร็วกว่า'};
-function setBp(v,anim){
-  S.bp=v;const c=bc(v),x=60+v*1.2963;
-  $('ful').setAttribute('transform',`translate(${x} 182)`);
-  const rk=$('rk');rk.style.transformOrigin=`${x/10}% 47.9%`;rk.style.transformBox='view-box';
-  if(anim){rk.classList.remove('wob');void rk.getBBox();rk.classList.add('wob')}
-  $('bpv').textContent=v+' มม.';$('bpc').textContent=BCT[c];$('bpd').textContent=BPD[c];
-  const nr=RK.filter(r=>!r.old).map(r=>[Math.abs(r.bp-v),r]).sort((a,b)=>a[0]-b[0]).slice(0,4);
-  $('near').innerHTML='รุ่นที่บาลานซ์ใกล้เคียง '+nr.map(([,r])=>`<span>${esc(r.b)} ${esc(r.n)} · ${r.bp}</span>`).join('');
-}
+/* ---------- hero ---------- */
+const BPD={hl:'สวิงไวและพลิกหน้าไม้ง่าย ได้เปรียบเวลารับลูกตบ ดันหน้าเน็ต และตีโต้เร็ว แต่ลูกเคลียร์และตบจะเบากว่า',ev:'ได้ทั้งความเร็วและแรง คุมทิศทางง่าย เป็นจุดเริ่มต้นที่ดีถ้ายังไม่รู้สไตล์ตัวเอง',hh:'ไม้มีโมเมนตัมสูง ตบหนักและเคลียร์ไกลโดยไม่ต้องออกแรงมาก แต่กลับไม้ช้าและล้าข้อมือเร็วกว่า'};
+const hero3=()=>window.R3?.mount($('hero3d'),{c:HC[S.hs],bp:S.bp,hero:1});
+function setBp(v){S.bp=v;const c=bc(v);
+  $('bpr').value=v;$('bpv').textContent=v;$('bpc').textContent=BCT[c];$('bpd').textContent=BPD[c];
+  $('hero3d').firstElementChild.style.cssText=vars(HC[S.hs],v);
+  $('near').innerHTML='รุ่นใกล้เคียง '+RK.filter(r=>!r.old&&r.tr>1).map(r=>[Math.abs(r.bp-v)+(r.s===S.hs?0:.6)+(3-r.tr)*.2,r]).sort((a,b)=>a[0]-b[0]).slice(0,3).map(([,r])=>`<button data-open="${r.id}">${esc(r.n)}</button>`).join('');
+  if(!$('dlg').open)window.R3?.set({c:HC[S.hs],bp:v})}
+function setStyle(k){S.hs=k;document.documentElement.style.setProperty('--field',ST[k].c);
+  $('sty').innerHTML=['attack','speed','control','all'].map(s=>`<button data-hs="${s}" aria-pressed="${s===k}">${ST[s].t}</button>`).join('')}
 
+/* ---------- finder ---------- */
+const QZ=[['lv','ระดับการเล่น',[['1','มือใหม่'],['2','เล่นประจำ'],['3','แข่งขัน']]],['st','สไตล์ที่ชอบ',[['attack','ตบหนัก'],['speed','เร็ว ตีโต้'],['control','วางลูกแม่น'],['all','ทำได้หมด']]],['fm','ประเภทที่เล่นบ่อย',[['s','เดี่ยว'],['db','คู่ เล่นหลัง'],['df','คู่ เล่นหน้า'],['x','หลากหลาย']]],['pw','แรงแขน',[['1','น้อย'],['2','ปานกลาง'],['3','แรง สวิงไว']]]];
 function quiz(){
   const lv=+S.quiz.lv,st=S.quiz.st,fm=S.quiz.fm,pw=+S.quiz.pw;
-  let bal=st==='attack'?'hh':st==='speed'?'hl':'ev';
-  if(fm==='df')bal='hl';else if(fm==='db'&&st!=='speed')bal='hh';
-  let fx=Math.max(1,Math.min(5,lv+pw-1));
-  const wt=lv===1||pw===1?'4U–5U (เบา)':pw===3&&lv===3?'3U':'4U';
-  const ten=lv===1?'20–23 ปอนด์':lv===2?(pw===3?'24–26 ปอนด์':'22–25 ปอนด์'):(pw===1?'24–26 ปอนด์':'26–29 ปอนด์');
-  const tgt={hl:286,ev:294,hh:301}[bal];
-  const list=RK.filter(r=>!r.old).map(r=>[Math.abs(r.bp-tgt)*1.2+Math.abs(r.fx-fx)*3+Math.abs(r.lv-lv)*4+(r.s===st?0:3)+(r.c===bal?0:6),r]).sort((a,b)=>a[0]-b[0]).slice(0,5);
-  $('res').innerHTML=`<h3>ไม้ที่เหมาะกับคุณ</h3>
-  <div class="big"><div><small>บาลานซ์</small><b>${BCT[bal]}</b></div><div><small>ก้าน</small><b>${FX[fx]}</b></div><div><small>น้ำหนัก</small><b>${wt}</b></div><div><small>ความตึงเอ็น</small><b>${ten}</b></div></div>
-  <div class="pick">${list.map(([,r])=>`<div><span><b>${esc(r.b)} ${esc(r.n)}</b><br><span>${ST[r.s].t} · ${r.bp} มม. · ก้าน${FX[r.fx]} · ${TIER[r.tr]}</span></span><button class="chip" data-add="${r.id}">${S.cmp.includes(r.id)?'อยู่ในรายการเทียบ':'+ เทียบ'}</button></div>`).join('')}</div>
-  <p class="note">คำแนะนำเป็นจุดเริ่มต้น ควรลองจับไม้จริงหรือยืมเพื่อนตีก่อนซื้อ</p>`;
+  let bal=st==='attack'?'hh':st==='speed'?'hl':'ev';if(fm==='df')bal='hl';else if(fm==='db'&&st!=='speed')bal='hh';
+  const fx=Math.max(1,Math.min(5,lv+pw-1)),wt=lv===1||pw===1?'4U–5U':pw===3&&lv===3?'3U':'4U';
+  const ten=lv===1?'20–23':lv===2?(pw===3?'24–26':'22–25'):(pw===1?'24–26':'26–29'),tgt={hl:286,ev:294,hh:301}[bal];
+  const L=RK.filter(r=>!r.old).map(r=>[Math.abs(r.bp-tgt)*1.2+Math.abs(r.fx-fx)*3+Math.abs(r.lv-lv)*4+(r.s===st?0:3)+(r.c===bal?0:6),r]).sort((a,b)=>a[0]-b[0]).slice(0,5).map(a=>a[1]),t=L[0];
+  $('res').innerHTML=`<div class="pic" style="${fd(t)}">${draw(t)}<div class="t"><span>${esc(t.b)}</span><h3>${esc(t.n)}</h3><button class="pill solid" data-open="${t.id}" style="margin-top:14px">ดูไม้นี้</button></div></div>
+  <div class="in"><div class="facts"><div><small>บาลานซ์</small><b>${BCT[bal]}</b></div><div><small>ก้าน</small><b>${FX[fx]}</b></div><div><small>น้ำหนัก</small><b>${wt}</b></div><div><small>เอ็น (ปอนด์)</small><b>${ten}</b></div></div>
+  ${L.slice(1).map(r=>`<button class="pk" data-open="${r.id}"><b>${esc(r.b)} ${esc(r.n)}</b><span>${ST[r.s].t} ≈${r.bp} มม.</span></button>`).join('')}<p class="sm" style="border-top:1.5px solid var(--line);padding-top:12px">ใช้เป็นจุดเริ่มต้น ควรลองจับหรือยืมตีก่อนซื้อ</p></div>`;
 }
 
+/* ---------- reference sections ---------- */
+const IC=[ // drawn for GEAR in order
+'<circle cx="32" cy="38" r="22" fill="#fff" stroke="#111214" stroke-width="3"/><circle cx="32" cy="38" r="13" fill="none" stroke="#111214" stroke-width="3"/><circle cx="32" cy="38" r="5" fill="#ff5a2b"/><path d="M32 16H64V26H46" fill="#fff" stroke="#111214" stroke-width="3"/>',
+'<path d="M12 26Q8 26 9 34L14 60H58L63 34Q64 26 58 26Z" fill="#1b2fc4"/><path d="M24 26V18Q36 6 48 18V26" fill="none" stroke="#111214" stroke-width="4"/><path d="M14 42H60" stroke="#fff" stroke-width="3"/>',
+'<path d="M24 10L6 22L14 34L20 30V62H52V30L58 34L66 22L48 10Q36 20 24 10Z" fill="#ffd02e" stroke="#111214" stroke-width="3" stroke-linejoin="round"/>',
+'<path d="M22 8H52L48 64H26Z" fill="#111214"/><circle cx="37" cy="36" r="9" fill="#4fc3ff"/><path d="M23 18H51M27 56H47" stroke="#fff" stroke-width="3"/>',
+'<rect x="8" y="46" width="56" height="14" rx="4" fill="#111214"/><rect x="33" y="30" width="6" height="18" fill="#111214"/><ellipse cx="30" cy="24" rx="20" ry="14" fill="#fff" stroke="#ff5a2b" stroke-width="4"/><path d="M50 24H68" stroke="#ff5a2b" stroke-width="4"/>',
+'<path d="M8 54Q36 -14 64 54" fill="none" stroke="#111214" stroke-width="8"/><g fill="#b79bff"><circle cx="14" cy="44" r="5"/><circle cx="23" cy="29" r="5"/><circle cx="36" cy="21" r="5"/><circle cx="49" cy="29" r="5"/><circle cx="58" cy="44" r="5"/></g>',
+'<path d="M10 14V64M62 14V64" stroke="#111214" stroke-width="5"/><path d="M10 28H62M10 36H62M10 44H62M20 20V44M31 20V44M42 20V44M52 20V44" stroke="#111214" stroke-width="1.500"/><rect x="10" y="14" width="52" height="7" fill="#fff" stroke="#111214" stroke-width="2"/>',
+'<path d="M20 14H52L68 60H4Z" fill="#ff5a2b"/><path d="M36 14V60M13 36H59M24 14L12 60M48 14L60 60" stroke="#fff" stroke-width="2.500"/>',
+'<path d="M10 60L36 12L62 60Z" fill="#ff5a2b"/><path d="M23 36H49M17 48H55" stroke="#fff" stroke-width="6"/><rect x="4" y="58" width="64" height="7" rx="3" fill="#111214"/>'];
 function renderStatic(){
-  const W=[['2U','90–94 ก.',100],['3U','85–89 ก.',86],['4U','80–84 ก.',72],['5U','75–79 ก.',58],['6U','70–74 ก.',44],['7U','65–69 ก.',30]];
-  $('wrows').innerHTML=W.map(([a,b,p])=>`<div class="row"><b>${a}</b><div class="tr"><i style="width:${p}%"></i></div><em>${b}</em></div>`).join('');
-  $('frows').innerHTML=[1,2,3,4,5].map(i=>`<div class="row"><b>${FX[i]}</b><div class="tr"><i style="width:${i*20}%;background:var(--co)"></i></div><em>${['','มือใหม่','ทั่วไป','ทั่วไป–สูง','ขั้นสูง','มืออาชีพ'][i]}</em></div>`).join('');
-  const T=[['มือใหม่','18–22',40],['ทั่วไป','22–25',58],['ขั้นสูง','25–28',76],['มืออาชีพ','28–32+',94]];
-  $('trows').innerHTML=T.map(([a,b,p])=>`<div class="row"><b>${a}</b><div class="tr"><i style="width:${p}%;background:var(--acc)"></i></div><em>${b} ปอนด์</em></div>`).join('');
-  $('parts').innerHTML=PARTS.map(([a,b],i)=>`<div><h4><span>${i+1}</span>${a}</h4><p>${b}</p></div>`).join('');
-  $('blist').innerHTML=BR.map(([n,m,d,s])=>`<div class="panel brand"><span class="bn">${n}</span><span class="meta">${m} · ${RK.filter(r=>r.b===n).length} รุ่นในคลัง</span><p>${d}</p><div class="rows">${s.map(([a,b])=>`<div class="row" style="grid-template-columns:minmax(0,1fr) auto"><b>${a}</b><em>${b}</em></div>`).join('')}</div></div>`).join('');
-  $('stbl').tBodies[0].innerHTML=STR.map(([n,g,r,c,d,t])=>`<tr><td><b>${n}</b></td><td>${g} มม.</td><td><span class="mb" style="--c:var(--at)"><i style="width:${r*20}%"></i></span> ${r}</td><td><span class="mb" style="--c:var(--co)"><i style="width:${c*20}%"></i></span> ${c}</td><td><span class="mb" style="--c:var(--sp)"><i style="width:${d*20}%"></i></span> ${d}</td><td>${t}</td></tr>`).join('');
-  $('shtbl').tBodies[0].innerHTML=SH.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join('');
-  $('shoeF').innerHTML=SHF.map(([a,b])=>`<div class="panel"><h3>${a}</h3><p class="small">${b}</p></div>`).join('');
-  $('shoeT').tBodies[0].innerHTML=SHT.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join('');
-  $('glist').innerHTML=GEAR.map(([a,b,c])=>`<div class="panel"><h3>${a}</h3><p>${b}</p><p class="small">${c}</p></div>`).join('');
-  $('clist').innerHTML=CARE.map(([a,b])=>`<div class="panel"><h3>${a}</h3><p class="small">${b}</p></div>`).join('');
+  $('fbrand').innerHTML='<option value="all">ทุกแบรนด์</option>'+[...new Set(RK.map(r=>r.b))].map(b=>`<option>${b}</option>`).join('');
+  $('nR').textContent=RK.length;$('nB').textContent=BR.length;
+  $('parts').innerHTML=[0,4,5,1,2,3,7,6].map(i=>PARTS[i]).map(([a,b])=>`<li><h4>${a}</h4><p>${b}</p></li>`).join('');
+  $('wrows').innerHTML=[['2U','90–94',94],['3U','85–89',89],['4U','80–84',84],['5U','75–79',79],['6U','70–74',74],['7U','65–69',69]].map(([a,b,p])=>`<div class="wr"><b>${a}</b><div class="bar2"><i style="width:${p}%"></i></div><span>${b} กรัม</span></div>`).join('');
+  $('flex').innerHTML=[60,42,26,13,3].map((k,i)=>{const y=150;return `<path d="M${22+i*48} ${y}Q${22+i*48} 90 ${22+i*48+k*.62} 34" fill="none" stroke="${['#4fc3ff','#ffd02e','#b79bff','#ff5a2b','currentColor'][i]}" stroke-width="7" stroke-linecap="round"/>`}).join('')+'<text x="4" y="168">อ่อน</text><text x="256" y="168" text-anchor="end">แข็งมาก</text>';
+  $('grip').innerHTML=[['G4',44],['G5',38],['G6',32]].map(([t,r],i)=>{const x=[46,134,214][i],y=74;let d='';for(let j=0;j<8;j++){const a=Math.PI/8+j*Math.PI/4;d+=(j?'L':'M')+(x+Math.cos(a)*r).toFixed(1)+' '+(y+Math.sin(a)*r*.88).toFixed(1)}return `<path d="${d}Z" fill="${['#ff5a2b','#ffd02e','#4fc3ff'][i]}" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><text x="${x}" y="146" text-anchor="middle" style="font-size:18px">${t}</text>`}).join('');
+  const sh=(x,n,t,c,r)=>`<g transform="translate(${x} 10) scale(.43)"><path d="${arc(0,Math.PI*2,1,n)}Z" fill="none" stroke="currentColor" stroke-width="12"/><ellipse cx="115" cy="${HEAD.cy}" rx="${r}" ry="${r*1.25}" fill="${c}"/></g><text x="${x+53}" y="162" text-anchor="middle">${t}</text>`;
+  $('shape').innerHTML=sh(10,2.6,'Isometric','#b79bff',62)+sh(142,1.9,'Oval','#b79bff',42);
+  $('tens').innerHTML=[['มือใหม่',18,22],['ทั่วไป',22,25],['ขั้นสูง',25,28],['มืออาชีพ',28,32]].map(([a,l,h])=>`<div>${a}<div class="t"><i style="left:${(l-17)/16*78}%;min-width:52px;width:${(h-l)/16*78}%">${l}–${h}${h===32?'+':''}</i></div></div>`).join('');
+  $('blist').innerHTML=BR.map(([n,m,d,s])=>`<button class="bl" data-brand="${n}"><b>${n}</b><span><span class="sm">${m}</span><br>${d}</span><span class="sm">${s.map(([a,b])=>`<strong style="color:var(--ink);font-weight:600">${a}</strong> ${b}`).join('<br>')}</span><span class="n">${RK.filter(r=>r.b===n).length} รุ่น →</span></button>`).join('');
+  $('shtbl').tBodies[0].innerHTML=SH.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('');
+  $('shoeT').tBodies[0].innerHTML=SHT.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('');
+  $('shoeF').innerHTML=SHF.map(([a,b])=>`<div class="it"><h3>${a}</h3><p>${b}</p></div>`).join('');
+  $('glist').innerHTML=GEAR.map(([a,b,c],i)=>`<div><svg class="ic" viewBox="0 0 72 72" aria-hidden="true">${IC[i].replaceAll('#111214','currentColor')}</svg><h3>${a}</h3><p style="margin-top:6px">${b}</p><p class="sm" style="margin-top:8px">${c}</p></div>`).join('');
+  $('clist').innerHTML=CARE.map(([a,b])=>`<div class="it"><h3>${a}</h3><p>${b}</p></div>`).join('');
   $('gl').innerHTML=GL.map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('');
-  $('nR').textContent=RK.length;$('nB').textContent=BR.length;$('nT').textContent=TE.length;$('nS').textContent=STR.length;
+  $('qf').innerHTML=QZ.map(([k,t,o])=>`<fieldset><legend>${t}</legend><div class="pills">${o.map(([v,l])=>`<label class="pill opt"><input type="radio" id="q-${k}-${v}" name="${k}" value="${v}" ${S.quiz[k]===v?'checked':''}>${l}</label>`).join('')}</div></fieldset>`).join('');
+  const s=22,a=48,q=[];for(let i=0;i<16;i++)q.push(i);                                   // big feather shuttle
+  const F=[];for(const back of [1,0])for(let i=0;i<9;i++){const t=(i-4)/4,x0=210+t*(back?46:54),x1=210+t*(back?150:172),y1=back?74+Math.abs(t)*10:44+(1-Math.abs(t))*34,w=30*(1-Math.abs(t)*.45);
+    F.push(`<path d="M${x0} 350L${x1-w*.35} ${y1+130}Q${x1-w} ${y1+40} ${x1-w*.7} ${y1+6}Q${x1} ${y1-12} ${x1+w*.7} ${y1+6}Q${x1+w} ${y1+40} ${x1+w*.35} ${y1+130}Z" fill="${back?'#cfe9f8':'#fff'}" stroke="#111214" stroke-opacity="${back?.25:.55}" stroke-width="1.500"/><path d="M${x0} 350L${x1} ${y1+4}" stroke="#111214" stroke-opacity="${back?.2:.45}" stroke-width="2"/>`)}
+  $('bigsh').innerHTML=`<g transform="translate(24 62) scale(.86) rotate(24 210 260)">${F.join('')}<path d="M121 240Q210 268 299 240M138 285Q210 308 282 285" fill="none" stroke="#e0300d" stroke-width="5"/><path d="M150 346H270V372A60 62 0 0 1 150 372Z" fill="#fff" stroke="#111214" stroke-width="3"/><path d="M150 346H270V362Q210 380 150 362Z" fill="#ff5a2b" stroke="#111214" stroke-width="3"/><path d="M250 380Q244 414 216 426" stroke="#111214" stroke-opacity=".25" stroke-width="7" fill="none" stroke-linecap="round"/></g>`;
 }
-
+function leaders(){                                                                          // anatomy callouts
+  const A=$('ana'),b=A.getBoundingClientRect(),r=A.firstElementChild.getBoundingClientRect(),k=r.height/695,ox=r.left-b.left;
+  const P=[[190,60],[165,120],[221,175],[119,300],[119,400],[124,545],[128,610],[130,668]];
+  $('ana').querySelector('.ld').innerHTML=[...$('parts').children].map((li,i)=>{const q=li.getBoundingClientRect(),p=P[i],x=ox+(p[0]+10)*k,y=(p[1]+10)*k,ty=q.top-b.top+13,tx=q.left-b.left-8;
+    return `<path d="M${x} ${y}L${Math.max(x+6,tx-16)} ${ty}H${tx}" fill="none" stroke="var(--ink)" stroke-width="1.500"/><circle cx="${x}" cy="${y}" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="2.500"/>`}).join('')}
 function renderTech(){
-  chips($('fTech'),'tb',[['all','ทั้งหมด'],...[...new Set(TE.map(t=>t[0]))].map(b=>[b,b])]);
-  $('tlist').innerHTML=TE.filter(t=>S.tb==='all'||t[0]===S.tb).map(([b,n,d])=>`<div><small>${b}</small><b>${n}</b><p>${d}</p></div>`).join('');
-}
+  $('fTech').innerHTML=[['all','ทั้งหมด'],...[...new Set(TE.map(t=>t[0]))].map(b=>[b,b])].map(([v,t])=>`<button class="pill" data-tb="${v}" aria-pressed="${S.tb===v}">${t}</button>`).join('');
+  $('tlist').innerHTML=TE.filter(t=>S.tb==='all'||t[0]===S.tb).map(([b,n,d])=>`<div><small>${b}</small><h3>${n}</h3><p>${d}</p></div>`).join('')}
+function renderStr(){
+  const K={r:['ดีดสุดก่อน',2],c:['คุมดีสุดก่อน',3],d:['ทนสุดก่อน',4]},i=K[S.ss][1],m=n=>`<span class="mb" aria-hidden="true">${[1,2,3,4,5].map(j=>`<i class="${j<=n?'y':''}"></i>`).join('')}</span> ${n}`;
+  $('sso').innerHTML=Object.entries(K).map(([k,[t]])=>`<button class="pill" data-ss="${k}" aria-pressed="${S.ss===k}">${t}</button>`).join('');
+  $('stbl').tBodies[0].innerHTML=[...STR].sort((a,b)=>b[i]-a[i]).map(([n,g,r,c,d,t])=>`<tr><td>${n}</td><td><span class="th" style="height:${Math.round((parseFloat(g.replace('≈',''))-.55)*90)}px"></span>${g} มม.</td><td>${m(r)}</td><td>${m(c)}</td><td>${m(d)}</td><td>${t}</td></tr>`).join('')}
+function renderCourt(){
+  const A={s:['ตีเดี่ยว',[[20,41,600,231]]],d:['ตีคู่',[[20,20,600,273]]],ss:['รับเสิร์ฟเดี่ยว',[[409,41,211,115.500],[20,156.500,211,115.500]]],sd:['รับเสิร์ฟคู่',[[409,20,177,136.500],[54,156.500,177,136.500]]]};
+  $('carea').innerHTML=Object.entries(A).map(([k,[t]])=>`<button class="pill" data-ca="${k}" aria-pressed="${S.ca===k}">${t}</button>`).join('');
+  $('hl').innerHTML=A[S.ca][1].map(([x,y,w,h])=>`<rect x="${x}" y="${y}" width="${w}" height="${h}"/>`).join('');
+  $('ctx').innerHTML=S.ca[0]==='s'&&S.ca[1]||S.ca==='sd'?'<text x="142" y="221">คอร์ทขวา</text><text x="498" y="96">คอร์ทขวา</text>':'<text x="275" y="162">1.98 ม.</text><text x="365" y="162">1.98 ม.</text>'}
 
-function toggleCmp(id){
-  const i=S.cmp.indexOf(id);
-  if(i>=0)S.cmp.splice(i,1);else{if(S.cmp.length>=3)S.cmp.shift();S.cmp.push(id)}
-  renderList();renderCmp();quiz();save();
-}
-
+/* ---------- state and events ---------- */
 function save(){try{window.claude?.hot?.snapshot?.(()=>S)}catch(e){}}
-
+function refilter(){show=PG;renderFilters();renderList();save()}
 function start(d){
-  if(d&&typeof d==='object'){for(const k of ['q','brand','style','bal','lv','sort','tb'])if(typeof d[k]==='string')S[k]=d[k];
-    if(Array.isArray(d.cmp))S.cmp=d.cmp.filter(i=>RK[i]).slice(0,3);if(typeof d.bp==='number')S.bp=d.bp;if(d.quiz)Object.assign(S.quiz,d.quiz)}
-  renderStatic();renderRuler();renderFilters();renderTech();
-  $('q').value=S.q;$('sort').value=S.sort;$('bpr').value=S.bp;
-  $('qLv').value=S.quiz.lv;$('qSt').value=S.quiz.st;$('qFm').value=S.quiz.fm;$('qPw').value=S.quiz.pw;
-  setBp(S.bp,false);renderList();renderCmp();quiz();
-
-  $('more').addEventListener('click',()=>{show+=36;renderList()});
-  $('bpr').addEventListener('input',e=>{setBp(+e.target.value,true);save()});
-  $('q').addEventListener('input',e=>{S.q=e.target.value;show=36;renderList();save()});
-  $('sort').addEventListener('change',e=>{S.sort=e.target.value;renderList();save()});
-  document.addEventListener('click',e=>{
-    const c=e.target.closest('[data-k]');
-    if(c){S[c.dataset.k]=c.dataset.v;show=36;if(c.dataset.k==='tb')renderTech();else{renderFilters();renderList()}save();return}
-    const b=e.target.closest('.cmpb');if(b){toggleCmp(+b.dataset.id);return}
-    const a=e.target.closest('[data-add]');if(a){toggleCmp(+a.dataset.add);return}
-    const x=e.target.closest('[data-rm]');if(x){toggleCmp(+x.dataset.rm)}
-  });
-  $('qf').addEventListener('change',()=>{S.quiz={lv:$('qLv').value,st:$('qSt').value,fm:$('qFm').value,pw:$('qPw').value};quiz();save()});
+  if(d&&typeof d==='object'){for(const k of ['q','brand','style','bal','lv','sort','tb','view','hs','ss','ca'])if(typeof d[k]==='string')S[k]=d[k];
+    if(Array.isArray(d.cmp))S.cmp=d.cmp.filter(i=>RK[i]).slice(0,3);if(typeof d.bp==='number')S.bp=Math.max(X0,Math.min(X1,d.bp));if(d.quiz)Object.assign(S.quiz,d.quiz)}
+  if(!ST[S.hs])S.hs='attack';
+  renderStatic();renderFilters();renderTech();renderStr();renderCourt();setStyle(S.hs);setBp(S.bp);renderList();renderCmp();quiz();leaders();
+  const ro=new ResizeObserver(()=>{leaders();if(S.view==='map')drawMap(filtered())});ro.observe($('ana'));ro.observe($('rackets'));
+  document.fonts?.ready.then(leaders);
+  $('more').addEventListener('click',()=>{show+=PG;renderList()});
+  $('bpr').addEventListener('input',e=>{setBp(+e.target.value);save()});
+  $('q').addEventListener('input',e=>{S.q=e.target.value;show=PG;renderList();save()});
+  for(const [i,k] of [['fbrand','brand'],['fbal','bal'],['flv','lv'],['sort','sort']])$(i).addEventListener('change',e=>{S[k]=e.target.value;refilter()});
+  $('clr').addEventListener('click',()=>{Object.assign(S,{q:'',brand:'all',style:'any',bal:'all',lv:'all'});refilter()});
+  $('cadd').addEventListener('change',e=>{if(e.target.value)toggleCmp(+e.target.value)});
+  $('qf').addEventListener('change',e=>{S.quiz[e.target.name]=e.target.value;quiz();save()});
   $('qf').addEventListener('submit',e=>e.preventDefault());
+  document.addEventListener('click',e=>{
+    if(e.target===$('dlg')||e.target.closest('[data-close]')){$('dlg').close();return}
+    const t=e.target.closest('[data-cmp],[data-open],[data-hs],[data-style],[data-view],[data-tb],[data-ss],[data-ca],[data-brand]');if(!t)return;const D=t.dataset;
+    if(D.cmp){toggleCmp(+D.cmp);if('dc' in D)t.textContent=S.cmp.includes(+D.cmp)?'เอาออกจากการเทียบ':'เพิ่มในการเทียบ'}
+    else if(D.open)openR(+D.open);
+    else if(D.hs){setStyle(D.hs);setBp(DEF[D.hs]);save();$('sty').querySelector('[aria-pressed=true]').focus()}
+    else if(D.style){S.style=D.style;refilter()}
+    else if(D.view){S.view=D.view;renderList();save()}
+    else if(D.tb){S.tb=D.tb;renderTech();save()}
+    else if(D.ss){S.ss=D.ss;renderStr();save()}
+    else if(D.ca){S.ca=D.ca;renderCourt();save()}
+    else if(D.brand){Object.assign(S,{q:'',brand:D.brand,style:'any',bal:'all',lv:'all'});refilter();$('rackets').scrollIntoView()}
+  });
+  const tip=$('tip'),mp=$('map');
+  mp.addEventListener('pointermove',e=>{const c=e.target.closest('circle');if(!c){tip.style.opacity=0;return}const r=RK[c.dataset.open],b=mp.getBoundingClientRect(),x=e.clientX-b.left;
+    tip.innerHTML=`<b>${esc(r.b)} ${esc(r.n)}</b><br>≈${r.bp} มม. ก้าน${FX[r.fx]}`;tip.style.opacity=1;tip.style.left=Math.max(0,Math.min(b.width-tip.offsetWidth,x-tip.offsetWidth/2))+'px';tip.style.top=e.clientY-b.top-tip.offsetHeight-14+'px'});
+  mp.addEventListener('pointerleave',()=>tip.style.opacity=0);
   save();
 }
+window.BG={HEAD,headPt,strings,hero3};
 
-addEventListener('claude:export',e=>e.detail.setRows('#list',RK.map(r=>({'แบรนด์':r.b,'รุ่น':r.n,'สไตล์':ST[r.s].t,'จุดบาลานซ์ (มม.)':r.bp,'โซน':BCT[r.c],'ก้าน':FX[r.fx],'น้ำหนัก':r.w,'เอ็นสูงสุด (ปอนด์)':r.t,'ระดับ':LV[r.lv],'ราคา':TIER[r.tr],'เทคโนโลยี':r.tech.join(', '),'รายละเอียด':r.d+(r.old?' (เลิกผลิต)':'')}))));
-
+addEventListener('claude:export',e=>e.detail.setRows('#list',RK.map(r=>({'แบรนด์':r.b,'รุ่น':r.n,'สไตล์':ST[r.s].t,'จุดบาลานซ์ (มม. โดยประมาณ)':r.bp,'โซน':BCT[r.c],'ก้าน':FX[r.fx],'น้ำหนัก':r.w,'เอ็นสูงสุด (ปอนด์)':r.t,'ระดับ':LV[r.lv],'ราคา':TIER[r.tr],'เทคโนโลยี':r.tech.join(', '),'รายละเอียด':r.d+(r.old?' (เลิกผลิต)':''),'เลือกเทียบ':S.cmp.includes(r.id)?'ใช่':''}))));
 window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
 }
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+/* 3D racket: one renderer, moved between the hero and the detail dialog. Without WebGL the SVG drawing stays. */
+if(window.THREE&&window.BG)try{
+  const T=THREE,{headPt,strings}=BG,U=.01;                       // 1 unit = 100 mm, x = distance from the butt
+  const ren=new T.WebGLRenderer({antialias:true,alpha:true});
+  ren.outputEncoding=T.sRGBEncoding;ren.shadowMap.enabled=true;ren.shadowMap.type=T.PCFSoftShadowMap;ren.setPixelRatio(Math.min(2,devicePixelRatio||1));
+  const scene=new T.Scene(),cam=new T.PerspectiveCamera(26,1,.1,80);
+  { // softbox studio for reflections
+    const r=new T.Scene(),box=(w,h,x,y,z,c)=>{const m=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({color:new T.Color(c,c,c),side:T.DoubleSide}));m.position.set(x,y,z);m.lookAt(0,0,0);r.add(m)};
+    r.add(new T.Mesh(new T.SphereGeometry(20,16,12),new T.MeshBasicMaterial({color:0x6c6c70,side:T.BackSide})));
+    box(14,5,0,12,4,5);box(4,14,-12,1,6,3.500);box(3,12,12,2,5,2);box(10,3,0,-11,6,1);
+    const p=new T.PMREMGenerator(ren);scene.environment=p.fromScene(r,.03).texture;p.dispose();
+  }
+  const sun=new T.DirectionalLight(0xffffff,1.500);sun.position.set(-4,6,10);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);sun.shadow.radius=3;sun.shadow.bias=-.0008;
+  Object.assign(sun.shadow.camera,{left:-7,right:7,top:7,bottom:-7,near:1,far:26});scene.add(sun,sun.target);
+  const wall=new T.Mesh(new T.PlaneGeometry(60,40),new T.ShadowMaterial({opacity:.2}));wall.position.z=-1.500;wall.receiveShadow=true;scene.add(wall);
+
+  const mat=(o)=>new T.MeshPhysicalMaterial({roughness:.3,metalness:.05,clearcoat:1,clearcoatRoughness:.06,...o});
+  const M={f:mat({}),a:mat({}),g:new T.MeshStandardMaterial({roughness:.85}),gd:new T.MeshStandardMaterial({roughness:.9}),s:new T.MeshStandardMaterial({color:0xffffff,roughness:.45}),k:new T.MeshStandardMaterial({color:0x08090a,roughness:.4}),w:new T.MeshStandardMaterial({color:0xffffff,roughness:.7,side:T.DoubleSide}),r:new T.MeshStandardMaterial({color:0xc02008,roughness:.6})};
+  const add=(g,geo,m,p)=>{const o=new T.Mesh(geo,m);o.castShadow=true;if(p)o.position.set(...p);g.add(o);return o};
+  const cyl=(g,x0,x1,r0,r1,m,seg=24)=>{const o=add(g,new T.CylinderGeometry(r1,r0,x1-x0,seg),m,[(x0+x1)/2,0,0]);o.rotation.z=-Math.PI/2;return o};
+
+  const HX=6.750-1.420-.02,rk=new T.Group();
+  const curve=(a,b,closed)=>{const n=closed?140:50,p=[];for(let i=0;i<(closed?n:n+1);i++){const [l,w]=headPt(a+(b-a)*i/n);p.push(new T.Vector3(HX+l*U,w*U,0))}return new T.CatmullRomCurve3(p,!!closed)};
+  const fr=new T.Group();fr.scale.z=1.700;rk.add(fr);
+  add(fr,new T.TubeGeometry(curve(0,Math.PI*2,true),260,.056,14,true),M.f);
+  for(const [a,b] of [[.55,1.15],[-1.15,-.55],[2.5,2.95],[-2.95,-2.5]])add(fr,new T.TubeGeometry(curve(a,b),50,.0585,14,false),M.a);
+  { // strings and grommets
+    const inst=(geo,m,n)=>{const o=new T.InstancedMesh(geo,m,n);o.castShadow=true;rk.add(o);return o},st=inst(new T.CylinderGeometry(.0085,.0085,1,6),M.s,strings.length),gr=inst(new T.SphereGeometry(.02,8,6),M.k,strings.length*2);
+    const o=new T.Object3D();strings.forEach(([a,b,c,d],i)=>{const p=new T.Vector3(HX+a*U,b*U,i%2?.006:-.006),q=new T.Vector3(HX+c*U,d*U,i%2?.006:-.006);
+      o.position.copy(p).add(q).multiplyScalar(.5);o.scale.set(1,p.distanceTo(q),1);o.quaternion.setFromUnitVectors(new T.Vector3(0,1,0),q.clone().sub(p).normalize());o.updateMatrix();st.setMatrixAt(i,o.matrix);
+      [p,q].forEach((v,j)=>{o.position.set(HX+(v.x-HX)*.985,v.y*.985,0);o.scale.set(1,1,1);o.quaternion.identity();o.updateMatrix();gr.setMatrixAt(i*2+j,o.matrix)})})}
+  const X=HX-1.380;                                                // throat
+  for(const s of [1,-1])add(fr,new T.TubeGeometry(new T.CatmullRomCurve3([new T.Vector3(X-.2,s*.012,0),new T.Vector3(X-.06,s*.05,0),new T.Vector3(X+.05,s*.24,0),new T.Vector3(X+.115,s*.42,0)]),24,.045,10,false),M.f);
+  cyl(rk,X-.3,X-.02,.036,.06,M.f);cyl(rk,1.950,X-.28,.036,.036,M.f);cyl(rk,X-.75,X-.35,.0375,.0375,M.a);
+  cyl(rk,1.840,2.080,.125,.045,M.a);
+  const h=cyl(rk,.1,1.860,.14,.132,M.g,8);h.scale.z=.88;
+  {const p=[];for(let i=0;i<=260;i++){const t=i/260,a=t*Math.PI*2*12;p.push(new T.Vector3(.14+t*1.690,Math.cos(a)*.137,Math.sin(a)*.124))}add(rk,new T.TubeGeometry(new T.CatmullRomCurve3(p),700,.012,6,false),M.gd)}
+  cyl(rk,0,.12,.158,.148,M.f,32).scale.z=.9;
+
+  const spin=new T.Group(),tilt=new T.Group();spin.add(rk);tilt.add(spin);scene.add(tilt);
+  const ring=add(tilt,new T.TorusGeometry(.17,.036,14,48),M.k);ring.rotation.y=Math.PI/2;
+
+  const bird=new T.Group();{ // shuttle: 16 overlapping feathers on a cork
+    const b=new T.Shape();b.moveTo(-.012,0);b.lineTo(-.03,.3);b.bezierCurveTo(-.1,.42,-.095,.6,-.05,.66);b.quadraticCurveTo(0,.69,.05,.66);b.bezierCurveTo(.095,.6,.1,.42,.03,.3);b.lineTo(.012,0);
+    const fg=new T.ShapeGeometry(b,10),sg=new T.CylinderGeometry(.006,.009,.66,6);
+    for(let i=0;i<16;i++){const g=new T.Group(),q=new T.Group();add(q,fg,M.w).rotation.y=.22;add(q,sg,M.s,[0,.33,.006]);q.position.z=.115;q.rotation.x=.31;g.add(q);g.rotation.y=i/16*Math.PI*2;bird.add(g)}
+    for(const [y,r] of [[.17,.172],[.26,.2]]){const t=add(bird,new T.TorusGeometry(r,.007,8,48),M.r,[0,y,0]);t.rotation.x=Math.PI/2}
+    add(bird,new T.CylinderGeometry(.135,.135,.1,32),M.r,[0,-.03,0]);add(bird,new T.SphereGeometry(.135,32,16,0,Math.PI*2,Math.PI/2,Math.PI/2),M.w,[0,-.08,0]);
+    bird.scale.setScalar(1.500);bird.rotation.set(.5,0,-2.300);scene.add(bird)}
+
+  const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  let host,opt={},vis=true,bp=3.020,want=3.020,kick=0,vel=0,drag=0,dragT=0,ay=0,ayT=0,cx=0,t0=performance.now();
+  const lin=c=>new T.Color(c).convertSRGBToLinear();
+  function paint(c){M.f.color.copy(lin(c[0]));M.a.color.copy(lin(c[1]));M.g.color.copy(lin(c[2]));M.gd.color.copy(lin(c[2])).multiplyScalar(.55)}
+  function size(){if(!host)return;const w=host.clientWidth,hh=host.clientHeight;if(!w||!hh)return;ren.setSize(w,hh,false);cam.aspect=w/hh;
+    const wide=opt.hero&&w>860,free=wide?.5:1,tan=Math.tan(cam.fov*Math.PI/360);
+    const D=Math.max(6.500/2/tan,5/2/(tan*cam.aspect*free));cam.position.set(0,0,D);cam.updateProjectionMatrix();
+    cx=wide?D*tan*cam.aspect*.42:0;bird.visible=!!opt.hero;frame(performance.now(),true)}
+  const ro=new ResizeObserver(size),io=new IntersectionObserver(e=>{vis=e[e.length-1].isIntersecting});
+  const v=new T.Vector3();
+  function frame(now,once){
+    const t=calm?1.200:(now-t0)/1000;
+    vel+=(-(kick)*.05-vel*.09);kick+=vel;bp+=(want-bp)*(once&&calm?1:.12);drag+=(dragT-drag)*.14;ay+=(ayT-ay)*.14;
+    const an=1.030-(bp-2.940)*1.200+(calm?0:kick),mid=3.420;
+    tilt.rotation.z=an;tilt.position.set(cx+Math.cos(an)*(bp-mid),Math.sin(an)*(bp-mid),0);rk.position.x=-bp;
+    spin.rotation.x=.42+Math.sin(t*.5)*.5+drag;tilt.rotation.y=ay;
+    bird.position.set(cx-1.750,1.750+Math.sin(t*1.100)*.12,.6);bird.rotation.y=t*.7;
+    ren.render(scene,cam);
+    const p=host.querySelector('.pin');if(p){v.setFromMatrixPosition(ring.matrixWorld).project(cam);p.style.transform=`translate(${(v.x+1)/2*host.clientWidth+66}px,${(1-v.y)/2*host.clientHeight}px) translateY(-50%)`}
+  }
+  function loop(n){requestAnimationFrame(loop);if(vis&&!calm&&host&&!document.hidden)frame(n)}
+  function set(o){if(o.c)paint(o.c);if(o.bp){const n=o.bp/100;if(n!==want)kick+=(want-n)*.6;want=n;const s=host?.querySelector('.pin span');if(s)s.textContent=`≈${o.bp} มม.`}if(calm){bp=want;if(host)frame(0,true)}}
+  function mount(h,o){if(host){ro.disconnect();io.disconnect();host.classList.remove('has3d')}
+    host=h;opt=o;vis=true;h.prepend(ren.domElement);h.classList.add('has3d');dragT=drag=ayT=ay=0;set(o);ro.observe(h);io.observe(h);size()}
+  let px=null,py=0;
+  addEventListener('pointerdown',e=>{if(e.target===ren.domElement){px=e.clientX;py=e.clientY;try{ren.domElement.setPointerCapture(e.pointerId)}catch(_){}}});
+  addEventListener('pointermove',e=>{if(px===null)return;dragT+=(e.clientX-px)*.012;ayT=Math.max(-.7,Math.min(.7,ayT+(e.clientY-py)*.004));px=e.clientX;py=e.clientY;if(calm){drag=dragT;ay=ayT;frame(0,true)}});
+  for(const k of ['pointerup','pointercancel'])addEventListener(k,()=>px=null);
+  window.R3={mount,set};BG.hero3();requestAnimationFrame(loop);
+}catch(e){console.warn('3D ใช้ไม่ได้ ใช้ภาพวาดแทน',e)}
 </script>
 </body>
 </html>
